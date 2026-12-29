@@ -1,0 +1,13 @@
+# Python 3.11. Cài trong môi trường ảo riêng: pip install -r requirements.txt
+# Đọc/ghi GeoTIFF (kèm GDAL 3.x), đổi hệ tọa độ, tính hình học
+rasterio==1.4.4
+pyproj==3.7.2
+shapely==2.2.0
+numpy==2.4.6
+opencv-python==5.1.0.95
+pillow==13.0.0
+
+# YOLO
+ultralytics==8.4.220
+torch==2.16.0
+torchvision==0.29.2

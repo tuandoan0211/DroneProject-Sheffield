@@ -1,0 +1,62 @@
+{
+  "nguon": {
+    "thu_muc_anh": "data/anh_goc",
+    "file_gcp": "gcp_file.txt",
+    "so_anh_mong_doi": 172,
+    "co_anh_mong_doi": [
+      4000,
+      3000
+    ]
+  },
+  "vari": {
+    "mau_toi_thieu": 1,
+    "nodata": -9999
+  },
+  "phan_loai": {
+    "ghi_chu": "Bản trình diễn dùng --nguong 0.02 --exg 35 --ket-cau.",
+    "nguong_vari_tay": null,
+    "hue_thuc_vat_toi_da": 55,
+    "sat_thuc_vat_toi_thieu": 65,
+    "hsv_dat_thap": [
+      5,
+      40,
+      70
+    ],
+    "hsv_dat_cao": [
+      25,
+      255,
+      255
+    ],
+    "ban_kinh_lam_sach_m": 0.15
+  },
+  "mau_kiem": {
+    "so_diem": 100,
+    "seed": 42,
+    "nua_khung_m": 5
+  },
+  "yolo": {
+    "ghi_chu": "Giá trị khởi đầu, tính theo ô tô dài 4,5-6 m ở 5 cm/px (90-120 px). Xem lại theo độ phân giải thật khi có ảnh trực giao.",
+    "lop": [
+      "vehicle"
+    ],
+    "canh_o": 640,
+    "buoc": 480,
+    "ti_le_val": 0.3,
+    "dem_m": 10,
+    "ti_le_hop_le_toi_thieu": 0.2,
+    "imgsz": 640,
+    "conf": 0.25,
+    "iou_nms": 0.5,
+    "iou_ghep_nhan": 0.5,
+    "ti_le_trong_anh": 0.5,
+    "lop_bo_manh": [
+      "vehicle"
+    ],
+    "ti_le_manh": 0.7,
+    "vat_dai_nhat_m": 7
+  },
+  "web": {
+    "cong_web": 5510,
+    "cong_titiler": 8090
+  }
+}

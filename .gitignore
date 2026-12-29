@@ -1,0 +1,41 @@
+# Ảnh gốc (chỉ đọc, 849 MB, tải lại được từ nguồn)
+drone_dataset_sheffield_cross-master/
+
+# Ảnh gốc 849 MB không đưa lên, chỉ giữ giấy phép và file GCP
+/data/anh_goc/*
+!/data/anh_goc/LICENSE
+!/data/anh_goc/gcp_file.txt
+/runs/
+*.aux.xml
+*.pth
+*.onnx
+*.zip
+
+# Python, môi trường ảo, cache
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+venv/
+.venv/
+env/
+
+# Bí mật và cấu hình riêng của máy
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+
+# File tạm, nhật ký
+*.log
+*.tmp
+.playwright-mcp/
+test-results/
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+desktop.ini
+
+/.vscode/

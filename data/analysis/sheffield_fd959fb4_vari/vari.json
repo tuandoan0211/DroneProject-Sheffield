@@ -1,0 +1,17 @@
+{
+  "nguon": {
+    "ten": "odm_orthophoto.tif",
+    "byte": 39964588,
+    "sha256": "46af75f0cb1fb97147b26ce0d72f2cd23d9f5faa1a74925456c4c469fa737221"
+  },
+  "tham_so": {
+    "mau_toi_thieu": 1,
+    "nodata": -9999
+  },
+  "min": -1.0,
+  "max": 1.0,
+  "p2": -0.148,
+  "p98": 0.323,
+  "pixel_hop_le": 14018560,
+  "pixel_mau_gan_0": 719
+}

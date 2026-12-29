@@ -1,0 +1,2190 @@
+[INFO] Fast orthophoto is turned on, automatically setting --skip-3dmodel
+[INFO] Initializing ODX 3.8.9 - Mon Dec 28 20:14:12  2026
+[INFO] ==============
+[INFO] 3d_tiles: False
+[INFO] align: None
+[INFO] auto_boundary: True
+[INFO] auto_boundary_distance: 0
+[INFO] bg_removal: False
+[INFO] boundary: {}
+[INFO] camera_lens: auto
+[INFO] cameras: {}
+[INFO] cog: True
+[INFO] copy_to: None
+[INFO] crop: 3
+[INFO] dem_decimation: 1
+[INFO] dem_euclidean_map: False
+[INFO] dem_gapfill_steps: 3
+[INFO] dem_resolution: 5
+[INFO] dsm: False
+[INFO] dtm: False
+[INFO] end_with: odm_postprocess
+[INFO] fast_orthophoto: True
+[INFO] feature_quality: low
+[INFO] feature_type: dspsift
+[INFO] force_gps: False
+[INFO] gcp: /var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/gcp/gcp_file.txt
+[INFO] geo: None
+[INFO] gltf: True
+[INFO] gps_accuracy: 3
+[INFO] gps_z_offset: 0
+[INFO] ignore_gsd: False
+[INFO] matcher_neighbors: 0
+[INFO] matcher_order: 0
+[INFO] matcher_type: auto
+[INFO] max_concurrency: 1
+[INFO] merge: all
+[INFO] mesh_octree_depth: 11
+[INFO] mesh_size: 200000
+[INFO] min_num_features: 10000
+[INFO] name: c2aa1be4-d84a-428f-b8bb-a618ba20f07f
+[INFO] no_gpu: False
+[INFO] optimize_disk_space: False
+[INFO] orthophoto_compression: DEFLATE
+[INFO] orthophoto_cutline: False
+[INFO] orthophoto_kmz: False
+[INFO] orthophoto_no_tiled: False
+[INFO] orthophoto_png: False
+[INFO] orthophoto_resolution: 5
+[INFO] pc_classify: False
+[INFO] pc_copc: False
+[INFO] pc_csv: False
+[INFO] pc_ept: True
+[INFO] pc_filter: 5
+[INFO] pc_las: False
+[INFO] pc_quality: medium
+[INFO] pc_sample: 0
+[INFO] pc_skip_geometric: False
+[INFO] primary_band: auto
+[INFO] project_path: /var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f
+[INFO] radiometric_calibration: none
+[INFO] report_units: m
+[INFO] rerun: None
+[INFO] rerun_all: False
+[INFO] rerun_from: None
+[INFO] rolling_shutter: False
+[INFO] rolling_shutter_readout: 0
+[INFO] sfm_algorithm: incremental
+[INFO] sfm_no_partial: False
+[INFO] skip_3dmodel: True
+[INFO] skip_band_alignment: False
+[INFO] skip_orthophoto: False
+[INFO] skip_report: False
+[INFO] sky_removal: False
+[INFO] sm_cluster: None
+[INFO] sm_no_align: False
+[INFO] smrf_scalar: 1.25
+[INFO] smrf_slope: 0.15
+[INFO] smrf_threshold: 0.5
+[INFO] smrf_window: 18.0
+[INFO] split: 999999
+[INFO] split_image_groups: None
+[INFO] split_overlap: 150
+[INFO] texturing_keep_unseen_faces: False
+[INFO] texturing_single_material: False
+[INFO] texturing_skip_global_seam_leveling: False
+[INFO] tiles: False
+[INFO] use_3dmesh: False
+[INFO] use_exif: False
+[INFO] use_fixed_camera_params: False
+[INFO] use_hybrid_bundle_adjustment: False
+[INFO] video_limit: 500
+[INFO] video_resolution: 4000
+[INFO] ==============
+[INFO] Running dataset stage
+[INFO] Loading dataset from: /var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/images
+[INFO] Loading 172 images
+[INFO] Wrote images database: /var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/images.json
+[INFO] Found 172 usable images
+[INFO] 25 GCP points will be used for georeferencing
+[INFO] Generated coords file from GCP: WGS84 UTM 17N
+[INFO] Wrote /var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_georeferencing/odm_georeferencing_model_geo.txt
+[INFO] Finished dataset stage
+[INFO] Running split stage
+[INFO] Normal dataset, will process all at once.
+[INFO] Finished split stage
+[INFO] Running merge stage
+[INFO] Normal dataset, nothing to merge.
+[INFO] Finished merge stage
+[INFO] Running opensfm stage
+[INFO] Maximum photo dimensions: 4000px
+[INFO] Photo dimensions for feature extraction: 500px
+[INFO] No nvidia-smi detected
+[INFO] Altitude data detected, enabling it for GPS alignment
+[INFO] ['report_name: ODX', 'report_version: 3.8.9', 'report_unit_system: m', 'use_exif_size: no', 'flann_algorithm: KDTREE', 'feature_process_size: 500', 'feature_min_frames: 10000', 'processes: 1', 'matching_gps_neighbors: 0', 'matching_gps_distance: 0', 'matching_graph_rounds: 20', 'optimize_camera_parameters: yes', 'undistorted_image_format: tif', 'bundle_outlier_filtering_type: AUTO', 'sift_peak_threshold: 0.066', 'align_orientation_prior: vertical', 'triangulation_type: ROBUST', 'retriangulation_ratio: 2', 'matcher_type: FLANN', 'feature_type: DSPSIFT', 'use_altitude_tag: yes', 'align_method: auto', 'bundle_use_gcp: yes', 'bundle_use_gps: no']
+[INFO] Wrote reference_lla.json
+[INFO] running "/code/SuperBuild/install/bin/opensfm/bin/opensfm" detect_features "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/opensfm"
+[INFO] Found 680 features for DJI_0222.JPG (DSPSIFT)
+[INFO] Found 670 features for DJI_0117.JPG (DSPSIFT)
+[INFO] Found 728 features for DJI_0063.JPG (DSPSIFT)
+[INFO] Found 750 features for DJI_0107.JPG (DSPSIFT)
+[INFO] Found 671 features for DJI_0223.JPG (DSPSIFT)
+[INFO] Found 734 features for DJI_0066.JPG (DSPSIFT)
+[INFO] Found 770 features for DJI_0084.JPG (DSPSIFT)
+[INFO] Found 759 features for DJI_0098.JPG (DSPSIFT)
+[INFO] Found 723 features for DJI_0093.JPG (DSPSIFT)
+[INFO] Found 746 features for DJI_0133.JPG (DSPSIFT)
+[INFO] Found 724 features for DJI_0168.JPG (DSPSIFT)
+[INFO] Found 711 features for DJI_0178.JPG (DSPSIFT)
+[INFO] Found 716 features for DJI_0187.JPG (DSPSIFT)
+[INFO] Found 686 features for DJI_0184.JPG (DSPSIFT)
+[INFO] Found 697 features for DJI_0193.JPG (DSPSIFT)
+[INFO] Found 689 features for DJI_0059.JPG (DSPSIFT)
+[INFO] Found 647 features for DJI_0118.JPG (DSPSIFT)
+[INFO] Found 725 features for DJI_0067.JPG (DSPSIFT)
+[INFO] Found 727 features for DJI_0150.JPG (DSPSIFT)
+[INFO] Found 756 features for DJI_0106.JPG (DSPSIFT)
+[INFO] Found 710 features for DJI_0148.JPG (DSPSIFT)
+[INFO] Found 749 features for DJI_0081.JPG (DSPSIFT)
+[INFO] Found 702 features for DJI_0155.JPG (DSPSIFT)
+[INFO] Found 608 features for DJI_0217.JPG (DSPSIFT)
+[INFO] Found 682 features for DJI_0208.JPG (DSPSIFT)
+[INFO] Found 659 features for DJI_0214.JPG (DSPSIFT)
+[INFO] Found 767 features for DJI_0147.JPG (DSPSIFT)
+[INFO] Found 730 features for DJI_0079.JPG (DSPSIFT)
+[INFO] Found 721 features for DJI_0055.JPG (DSPSIFT)
+[INFO] Found 735 features for DJI_0085.JPG (DSPSIFT)
+[INFO] Found 683 features for DJI_0165.JPG (DSPSIFT)
+[INFO] Found 720 features for DJI_0149.JPG (DSPSIFT)
+[INFO] Found 749 features for DJI_0104.JPG (DSPSIFT)
+[INFO] Found 695 features for DJI_0138.JPG (DSPSIFT)
+[INFO] Found 720 features for DJI_0097.JPG (DSPSIFT)
+[INFO] Found 661 features for DJI_0182.JPG (DSPSIFT)
+[INFO] Found 672 features for DJI_0115.JPG (DSPSIFT)
+[INFO] Found 732 features for DJI_0082.JPG (DSPSIFT)
+[INFO] Found 709 features for DJI_0090.JPG (DSPSIFT)
+[INFO] Found 723 features for DJI_0154.JPG (DSPSIFT)
+[INFO] Found 741 features for DJI_0123.JPG (DSPSIFT)
+[INFO] Found 682 features for DJI_0183.JPG (DSPSIFT)
+[INFO] Found 702 features for DJI_0071.JPG (DSPSIFT)
+[INFO] Found 721 features for DJI_0191.JPG (DSPSIFT)
+[INFO] Found 724 features for DJI_0125.JPG (DSPSIFT)
+[INFO] Found 712 features for DJI_0122.JPG (DSPSIFT)
+[INFO] Found 690 features for DJI_0188.JPG (DSPSIFT)
+[INFO] Found 673 features for DJI_0074.JPG (DSPSIFT)
+[INFO] Found 707 features for DJI_0076.JPG (DSPSIFT)
+[INFO] Found 695 features for DJI_0140.JPG (DSPSIFT)
+[INFO] Found 690 features for DJI_0185.JPG (DSPSIFT)
+[INFO] Found 758 features for DJI_0144.JPG (DSPSIFT)
+[INFO] Found 707 features for DJI_0089.JPG (DSPSIFT)
+[INFO] Found 651 features for DJI_0221.JPG (DSPSIFT)
+[INFO] Found 726 features for DJI_0078.JPG (DSPSIFT)
+[INFO] Found 712 features for DJI_0197.JPG (DSPSIFT)
+[INFO] Found 693 features for DJI_0198.JPG (DSPSIFT)
+[INFO] Found 780 features for DJI_0124.JPG (DSPSIFT)
+[INFO] Found 709 features for DJI_0075.JPG (DSPSIFT)
+[INFO] Found 731 features for DJI_0130.JPG (DSPSIFT)
+[INFO] Found 724 features for DJI_0127.JPG (DSPSIFT)
+[INFO] Found 701 features for DJI_0180.JPG (DSPSIFT)
+[INFO] Found 667 features for DJI_0206.JPG (DSPSIFT)
+[INFO] Found 741 features for DJI_0064.JPG (DSPSIFT)
+[INFO] Found 743 features for DJI_0142.JPG (DSPSIFT)
+[INFO] Found 679 features for DJI_0072.JPG (DSPSIFT)
+[INFO] Found 714 features for DJI_0203.JPG (DSPSIFT)
+[INFO] Found 686 features for DJI_0162.JPG (DSPSIFT)
+[INFO] Found 752 features for DJI_0151.JPG (DSPSIFT)
+[INFO] Found 697 features for DJI_0200.JPG (DSPSIFT)
+[INFO] Found 662 features for DJI_0219.JPG (DSPSIFT)
+[INFO] Found 624 features for DJI_0215.JPG (DSPSIFT)
+[INFO] Found 730 features for DJI_0086.JPG (DSPSIFT)
+[INFO] Found 656 features for DJI_0116.JPG (DSPSIFT)
+[INFO] Found 701 features for DJI_0167.JPG (DSPSIFT)
+[INFO] Found 739 features for DJI_0195.JPG (DSPSIFT)
+[INFO] Found 694 features for DJI_0054.JPG (DSPSIFT)
+[INFO] Found 677 features for DJI_0209.JPG (DSPSIFT)
+[INFO] Found 691 features for DJI_0176.JPG (DSPSIFT)
+[INFO] Found 750 features for DJI_0100.JPG (DSPSIFT)
+[INFO] Found 708 features for DJI_0065.JPG (DSPSIFT)
+[INFO] Found 749 features for DJI_0131.JPG (DSPSIFT)
+[INFO] Found 657 features for DJI_0157.JPG (DSPSIFT)
+[INFO] Found 703 features for DJI_0174.JPG (DSPSIFT)
+[INFO] Found 728 features for DJI_0196.JPG (DSPSIFT)
+[INFO] Found 718 features for DJI_0068.JPG (DSPSIFT)
+[INFO] Found 719 features for DJI_0213.JPG (DSPSIFT)
+[INFO] Found 658 features for DJI_0112.JPG (DSPSIFT)
+[INFO] Found 660 features for DJI_0204.JPG (DSPSIFT)
+[INFO] Found 662 features for DJI_0163.JPG (DSPSIFT)
+[INFO] Found 730 features for DJI_0088.JPG (DSPSIFT)
+[INFO] Found 742 features for DJI_0152.JPG (DSPSIFT)
+[INFO] Found 671 features for DJI_0137.JPG (DSPSIFT)
+[INFO] Found 636 features for DJI_0216.JPG (DSPSIFT)
+[INFO] Found 703 features for DJI_0096.JPG (DSPSIFT)
+[INFO] Found 685 features for DJI_0070.JPG (DSPSIFT)
+[INFO] Found 705 features for DJI_0224.JPG (DSPSIFT)
+[INFO] Found 661 features for DJI_0113.JPG (DSPSIFT)
+[INFO] Found 644 features for DJI_0158.JPG (DSPSIFT)
+[INFO] Found 629 features for DJI_0136.JPG (DSPSIFT)
+[INFO] Found 754 features for DJI_0102.JPG (DSPSIFT)
+[INFO] Found 748 features for DJI_0134.JPG (DSPSIFT)
+[INFO] Found 720 features for DJI_0061.JPG (DSPSIFT)
+[INFO] Found 741 features for DJI_0080.JPG (DSPSIFT)
+[INFO] Found 697 features for DJI_0181.JPG (DSPSIFT)
+[INFO] Found 630 features for DJI_0218.JPG (DSPSIFT)
+[INFO] Found 751 features for DJI_0128.JPG (DSPSIFT)
+[INFO] Found 779 features for DJI_0143.JPG (DSPSIFT)
+[INFO] Found 713 features for DJI_0190.JPG (DSPSIFT)
+[INFO] Found 676 features for DJI_0111.JPG (DSPSIFT)
+[INFO] Found 722 features for DJI_0091.JPG (DSPSIFT)
+[INFO] Found 672 features for DJI_0077.JPG (DSPSIFT)
+[INFO] Found 756 features for DJI_0129.JPG (DSPSIFT)
+[INFO] Found 662 features for DJI_0159.JPG (DSPSIFT)
+[INFO] Found 693 features for DJI_0179.JPG (DSPSIFT)
+[INFO] Found 723 features for DJI_0126.JPG (DSPSIFT)
+[INFO] Found 725 features for DJI_0169.JPG (DSPSIFT)
+[INFO] Found 761 features for DJI_0146.JPG (DSPSIFT)
+[INFO] Found 665 features for DJI_0109.JPG (DSPSIFT)
+[INFO] Found 663 features for DJI_0160.JPG (DSPSIFT)
+[INFO] Found 722 features for DJI_0171.JPG (DSPSIFT)
+[INFO] Found 668 features for DJI_0210.JPG (DSPSIFT)
+[INFO] Found 658 features for DJI_0220.JPG (DSPSIFT)
+[INFO] Found 694 features for DJI_0161.JPG (DSPSIFT)
+[INFO] Found 700 features for DJI_0201.JPG (DSPSIFT)
+[INFO] Found 730 features for DJI_0087.JPG (DSPSIFT)
+[INFO] Found 743 features for DJI_0105.JPG (DSPSIFT)
+[INFO] Found 676 features for DJI_0062.JPG (DSPSIFT)
+[INFO] Found 728 features for DJI_0225.JPG (DSPSIFT)
+[INFO] Found 674 features for DJI_0156.JPG (DSPSIFT)
+[INFO] Found 699 features for DJI_0166.JPG (DSPSIFT)
+[INFO] Found 669 features for DJI_0114.JPG (DSPSIFT)
+[INFO] Found 676 features for DJI_0212.JPG (DSPSIFT)
+[INFO] Found 668 features for DJI_0119.JPG (DSPSIFT)
+[INFO] Found 675 features for DJI_0205.JPG (DSPSIFT)
+[INFO] Found 743 features for DJI_0153.JPG (DSPSIFT)
+[INFO] Found 724 features for DJI_0173.JPG (DSPSIFT)
+[INFO] Found 700 features for DJI_0057.JPG (DSPSIFT)
+[INFO] Found 718 features for DJI_0095.JPG (DSPSIFT)
+[INFO] Found 692 features for DJI_0207.JPG (DSPSIFT)
+[INFO] Found 651 features for DJI_0211.JPG (DSPSIFT)
+[INFO] Found 702 features for DJI_0170.JPG (DSPSIFT)
+[INFO] Found 703 features for DJI_0120.JPG (DSPSIFT)
+[INFO] Found 675 features for DJI_0073.JPG (DSPSIFT)
+[INFO] Found 671 features for DJI_0060.JPG (DSPSIFT)
+[INFO] Found 704 features for DJI_0056.JPG (DSPSIFT)
+[INFO] Found 684 features for DJI_0108.JPG (DSPSIFT)
+[INFO] Found 692 features for DJI_0164.JPG (DSPSIFT)
+[INFO] Found 743 features for DJI_0083.JPG (DSPSIFT)
+[INFO] Found 735 features for DJI_0172.JPG (DSPSIFT)
+[INFO] Found 672 features for DJI_0139.JPG (DSPSIFT)
+[INFO] Found 671 features for DJI_0110.JPG (DSPSIFT)
+[INFO] Found 745 features for DJI_0099.JPG (DSPSIFT)
+[INFO] Found 702 features for DJI_0094.JPG (DSPSIFT)
+[INFO] Found 685 features for DJI_0175.JPG (DSPSIFT)
+[INFO] Found 732 features for DJI_0132.JPG (DSPSIFT)
+[INFO] Found 681 features for DJI_0121.JPG (DSPSIFT)
+[INFO] Found 716 features for DJI_0141.JPG (DSPSIFT)
+[INFO] Found 728 features for DJI_0189.JPG (DSPSIFT)
+[INFO] Found 751 features for DJI_0145.JPG (DSPSIFT)
+[INFO] Found 716 features for DJI_0192.JPG (DSPSIFT)
+[INFO] Found 769 features for DJI_0101.JPG (DSPSIFT)
+[INFO] Found 739 features for DJI_0103.JPG (DSPSIFT)
+[INFO] Found 706 features for DJI_0199.JPG (DSPSIFT)
+[INFO] Found 709 features for DJI_0177.JPG (DSPSIFT)
+[INFO] Found 680 features for DJI_0202.JPG (DSPSIFT)
+[INFO] Found 699 features for DJI_0069.JPG (DSPSIFT)
+[INFO] Found 626 features for DJI_0135.JPG (DSPSIFT)
+[INFO] Found 666 features for DJI_0058.JPG (DSPSIFT)
+[INFO] Found 720 features for DJI_0092.JPG (DSPSIFT)
+[INFO] Found 717 features for DJI_0186.JPG (DSPSIFT)
+[INFO] Found 722 features for DJI_0194.JPG (DSPSIFT)
+[INFO] running "/code/SuperBuild/install/bin/opensfm/bin/opensfm" match_features "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/opensfm"
+[INFO] GPS split: 172 ref with GPS, 0 ref without GPS, 172 cand with GPS, 0 cand without GPS
+[INFO] Using EXIF relative_altitude for orientation based matching
+[INFO] Matching 1418 image pairs
+[INFO] Using 1 processes for matching
+[INFO] Computing pair matching with 1 processes
+[INFO] Matching DJI_0138.JPG <=> DJI_0092.JPG: 74 OK
+[INFO] Matching DJI_0165.JPG <=> DJI_0086.JPG: 157 OK
+[INFO] Matching DJI_0218.JPG <=> DJI_0207.JPG: 164 OK
+[INFO] Matching DJI_0065.JPG <=> DJI_0188.JPG: 102 OK
+[INFO] Matching DJI_0171.JPG <=> DJI_0103.JPG: 149 OK
+[INFO] Matching DJI_0090.JPG <=> DJI_0092.JPG: 246 OK
+[INFO] Matching DJI_0209.JPG <=> DJI_0208.JPG: 345 OK
+[INFO] Matching DJI_0122.JPG <=> DJI_0106.JPG: 181 OK
+[INFO] Matching DJI_0061.JPG <=> DJI_0062.JPG: 382 OK
+[INFO] Matching DJI_0173.JPG <=> DJI_0147.JPG: 145 OK
+[INFO] Matching DJI_0058.JPG <=> DJI_0138.JPG: 129 OK
+[INFO] Matching DJI_0071.JPG <=> DJI_0210.JPG: 157 OK
+[INFO] Matching DJI_0186.JPG <=> DJI_0211.JPG: 84 OK
+[INFO] Matching DJI_0081.JPG <=> DJI_0080.JPG: 347 OK
+[INFO] Matching DJI_0192.JPG <=> DJI_0065.JPG: 146 OK
+[INFO] Matching DJI_0094.JPG <=> DJI_0091.JPG: 139 OK
+[INFO] Matching DJI_0100.JPG <=> DJI_0127.JPG: 251 OK
+[INFO] Matching DJI_0092.JPG <=> DJI_0093.JPG: 364 OK
+[INFO] Matching DJI_0224.JPG <=> DJI_0115.JPG: 89 OK
+[INFO] Matching DJI_0118.JPG <=> DJI_0198.JPG: 135 OK
+[INFO] Matching DJI_0216.JPG <=> DJI_0221.JPG: 57 OK
+[INFO] Matching DJI_0189.JPG <=> DJI_0183.JPG: 221 OK
+[INFO] Matching DJI_0081.JPG <=> DJI_0195.JPG: 175 OK
+[INFO] Matching DJI_0109.JPG <=> DJI_0197.JPG: 94 OK
+[INFO] Matching DJI_0133.JPG <=> DJI_0094.JPG: 275 OK
+[INFO] Matching DJI_0100.JPG <=> DJI_0126.JPG: 236 OK
+[INFO] Matching DJI_0212.JPG <=> DJI_0185.JPG: 82 OK
+[INFO] Matching DJI_0072.JPG <=> DJI_0217.JPG: 64 OK
+[INFO] Matching DJI_0072.JPG <=> DJI_0208.JPG: 102 OK
+[INFO] Matching DJI_0054.JPG <=> DJI_0134.JPG: 30 OK
+[INFO] Matching DJI_0153.JPG <=> DJI_0099.JPG: 172 OK
+[INFO] Matching DJI_0184.JPG <=> DJI_0066.JPG: 158 OK
+[INFO] Matching DJI_0192.JPG <=> DJI_0206.JPG: 204 OK
+[INFO] Matching DJI_0194.JPG <=> DJI_0109.JPG: 180 OK
+[INFO] Matching DJI_0167.JPG <=> DJI_0180.JPG: 228 OK
+[INFO] Matching DJI_0191.JPG <=> DJI_0080.JPG: 186 OK
+[INFO] Matching DJI_0116.JPG <=> DJI_0224.JPG: 84 OK
+[INFO] Matching DJI_0143.JPG <=> DJI_0096.JPG: 154 OK
+[INFO] Matching DJI_0062.JPG <=> DJI_0182.JPG: 150 OK
+[INFO] Matching DJI_0164.JPG <=> DJI_0163.JPG: 354 OK
+[INFO] Matching DJI_0104.JPG <=> DJI_0178.JPG: 200 OK
+[INFO] Matching DJI_0078.JPG <=> DJI_0208.JPG: 110 OK
+[INFO] Matching DJI_0057.JPG <=> DJI_0089.JPG: 187 OK
+[INFO] Matching DJI_0168.JPG <=> DJI_0151.JPG: 172 OK
+[INFO] Matching DJI_0092.JPG <=> DJI_0139.JPG: 86 OK
+[INFO] Matching DJI_0205.JPG <=> DJI_0078.JPG: 115 OK
+[INFO] Matching DJI_0059.JPG <=> DJI_0057.JPG: 242 OK
+[INFO] Matching DJI_0062.JPG <=> DJI_0183.JPG: 121 OK
+[INFO] Matching DJI_0112.JPG <=> DJI_0116.JPG: 118 OK
+[INFO] Matching DJI_0077.JPG <=> DJI_0109.JPG: 175 OK
+[INFO] Matching DJI_0152.JPG <=> DJI_0085.JPG: 145 OK
+[INFO] Matching DJI_0210.JPG <=> DJI_0070.JPG: 126 OK
+[INFO] Matching DJI_0223.JPG <=> DJI_0220.JPG: 141 OK
+[INFO] Matching DJI_0161.JPG <=> DJI_0213.JPG: 9 NO
+[INFO] Matching DJI_0138.JPG <=> DJI_0140.JPG: 225 OK
+[INFO] Matching DJI_0104.JPG <=> DJI_0124.JPG: 212 OK
+[INFO] Matching DJI_0094.JPG <=> DJI_0143.JPG: 124 OK
+[INFO] Matching DJI_0207.JPG <=> DJI_0069.JPG: 94 OK
+[INFO] Matching DJI_0096.JPG <=> DJI_0141.JPG: 119 OK
+[INFO] Matching DJI_0208.JPG <=> DJI_0073.JPG: 81 OK
+[INFO] Matching DJI_0060.JPG <=> DJI_0087.JPG: 215 OK
+[INFO] Matching DJI_0165.JPG <=> DJI_0167.JPG: 257 OK
+[INFO] Matching DJI_0113.JPG <=> DJI_0224.JPG: 63 OK
+[INFO] Matching DJI_0162.JPG <=> DJI_0064.JPG: 196 OK
+[INFO] Matching DJI_0173.JPG <=> DJI_0125.JPG: 153 OK
+[INFO] Matching DJI_0219.JPG <=> DJI_0074.JPG: 89 OK
+[INFO] Matching DJI_0096.JPG <=> DJI_0097.JPG: 403 OK
+[INFO] Matching DJI_0098.JPG <=> DJI_0149.JPG: 126 OK
+[INFO] Matching DJI_0173.JPG <=> DJI_0124.JPG: 180 OK
+[INFO] Matching DJI_0203.JPG <=> DJI_0108.JPG: 116 OK
+[INFO] Matching DJI_0112.JPG <=> DJI_0203.JPG: 120 OK
+[INFO] Matching DJI_0092.JPG <=> DJI_0096.JPG: 167 OK
+[INFO] Matching DJI_0181.JPG <=> DJI_0183.JPG: 244 OK
+[INFO] Matching DJI_0127.JPG <=> DJI_0171.JPG: 138 OK
+[INFO] Matching DJI_0147.JPG <=> DJI_0127.JPG: 148 OK
+[INFO] Matching DJI_0094.JPG <=> DJI_0134.JPG: 272 OK
+[INFO] Matching DJI_0085.JPG <=> DJI_0153.JPG: 160 OK
+[INFO] Matching DJI_0087.JPG <=> DJI_0102.JPG: 197 OK
+[INFO] Matching DJI_0212.JPG <=> DJI_0210.JPG: 278 OK
+[INFO] Matching DJI_0102.JPG <=> DJI_0103.JPG: 402 OK
+[INFO] Matching DJI_0179.JPG <=> DJI_0105.JPG: 185 OK
+[INFO] Matching DJI_0153.JPG <=> DJI_0089.JPG: 116 OK
+[INFO] Matching DJI_0184.JPG <=> DJI_0183.JPG: 362 OK
+[INFO] Matching DJI_0070.JPG <=> DJI_0072.JPG: 231 OK
+[INFO] Matching DJI_0098.JPG <=> DJI_0144.JPG: 163 OK
+[INFO] Matching DJI_0088.JPG <=> DJI_0087.JPG: 421 OK
+[INFO] Matching DJI_0169.JPG <=> DJI_0100.JPG: 142 OK
+[INFO] Matching DJI_0177.JPG <=> DJI_0175.JPG: 224 OK
+[INFO] Matching DJI_0147.JPG <=> DJI_0129.JPG: 189 OK
+[INFO] Matching DJI_0088.JPG <=> DJI_0152.JPG: 150 OK
+[INFO] Matching DJI_0170.JPG <=> DJI_0125.JPG: 176 OK
+[INFO] Matching DJI_0104.JPG <=> DJI_0175.JPG: 135 OK
+[INFO] Matching DJI_0138.JPG <=> DJI_0090.JPG: 139 OK
+[INFO] Matching DJI_0058.JPG <=> DJI_0136.JPG: 139 OK
+[INFO] Matching DJI_0148.JPG <=> DJI_0125.JPG: 155 OK
+[INFO] Matching DJI_0071.JPG <=> DJI_0207.JPG: 95 OK
+[INFO] Matching DJI_0086.JPG <=> DJI_0101.JPG: 280 OK
+[INFO] Matching DJI_0204.JPG <=> DJI_0219.JPG: 144 OK
+[INFO] Matching DJI_0188.JPG <=> DJI_0187.JPG: 317 OK
+[INFO] Matching DJI_0062.JPG <=> DJI_0063.JPG: 377 OK
+[INFO] Matching DJI_0143.JPG <=> DJI_0145.JPG: 297 OK
+[INFO] Matching DJI_0170.JPG <=> DJI_0124.JPG: 208 OK
+[INFO] Matching DJI_0147.JPG <=> DJI_0172.JPG: 107 OK
+[INFO] Matching DJI_0159.JPG <=> DJI_0057.JPG: 54 OK
+[INFO] Matching DJI_0217.JPG <=> DJI_0074.JPG: 107 OK
+[INFO] Matching DJI_0181.JPG <=> DJI_0190.JPG: 178 OK
+[INFO] Matching DJI_0067.JPG <=> DJI_0187.JPG: 131 OK
+[INFO] Matching DJI_0222.JPG <=> DJI_0110.JPG: 72 OK
+[INFO] Matching DJI_0192.JPG <=> DJI_0194.JPG: 265 OK
+[INFO] Matching DJI_0145.JPG <=> DJI_0130.JPG: 196 OK
+[INFO] Matching DJI_0064.JPG <=> DJI_0083.JPG: 262 OK
+[INFO] Matching DJI_0060.JPG <=> DJI_0155.JPG: 105 OK
+[INFO] Matching DJI_0195.JPG <=> DJI_0105.JPG: 171 OK
+[INFO] Matching DJI_0105.JPG <=> DJI_0197.JPG: 109 OK
+[INFO] Matching DJI_0191.JPG <=> DJI_0066.JPG: 124 OK
+[INFO] Matching DJI_0198.JPG <=> DJI_0120.JPG: 137 OK
+[INFO] Matching DJI_0138.JPG <=> DJI_0055.JPG: 73 OK
+[INFO] Matching DJI_0139.JPG <=> DJI_0140.JPG: 344 OK
+[INFO] Matching DJI_0143.JPG <=> DJI_0095.JPG: 126 OK
+[INFO] Matching DJI_0142.JPG <=> DJI_0096.JPG: 126 OK
+[INFO] Matching DJI_0198.JPG <=> DJI_0117.JPG: 118 OK
+[INFO] Matching DJI_0161.JPG <=> DJI_0062.JPG: 109 OK
+[INFO] Matching DJI_0205.JPG <=> DJI_0111.JPG: 140 OK
+[INFO] Matching DJI_0130.JPG <=> DJI_0144.JPG: 194 OK
+[INFO] Matching DJI_0185.JPG <=> DJI_0159.JPG: 82 OK
+[INFO] Matching DJI_0114.JPG <=> DJI_0224.JPG: 108 OK
+[INFO] Matching DJI_0126.JPG <=> DJI_0171.JPG: 176 OK
+[INFO] Matching DJI_0191.JPG <=> DJI_0207.JPG: 223 OK
+[INFO] Matching DJI_0164.JPG <=> DJI_0085.JPG: 192 OK
+[INFO] Matching DJI_0079.JPG <=> DJI_0190.JPG: 180 OK
+[INFO] Matching DJI_0074.JPG <=> DJI_0224.JPG: 22 NO
+[INFO] Matching DJI_0152.JPG <=> DJI_0169.JPG: 214 OK
+[INFO] Matching DJI_0129.JPG <=> DJI_0151.JPG: 156 OK
+[INFO] Matching DJI_0167.JPG <=> DJI_0166.JPG: 365 OK
+[INFO] Matching DJI_0216.JPG <=> DJI_0073.JPG: 86 OK
+[INFO] Matching DJI_0070.JPG <=> DJI_0188.JPG: 134 OK
+[INFO] Matching DJI_0060.JPG <=> DJI_0165.JPG: 110 OK
+[INFO] Matching DJI_0128.JPG <=> DJI_0099.JPG: 254 OK
+[INFO] Matching DJI_0079.JPG <=> DJI_0204.JPG: 96 OK
+[INFO] Matching DJI_0071.JPG <=> DJI_0215.JPG: 81 OK
+[INFO] Matching DJI_0152.JPG <=> DJI_0101.JPG: 226 OK
+[INFO] Matching DJI_0195.JPG <=> DJI_0109.JPG: 154 OK
+[INFO] Matching DJI_0165.JPG <=> DJI_0182.JPG: 214 OK
+[INFO] Matching DJI_0116.JPG <=> DJI_0200.JPG: 108 OK
+[INFO] Matching DJI_0157.JPG <=> DJI_0061.JPG: 160 OK
+[INFO] Matching DJI_0058.JPG <=> DJI_0059.JPG: 389 OK
+[INFO] Matching DJI_0209.JPG <=> DJI_0189.JPG: 203 OK
+[INFO] Matching DJI_0223.JPG <=> DJI_0217.JPG: 29 OK
+[INFO] Matching DJI_0110.JPG <=> DJI_0109.JPG: 319 OK
+[INFO] Matching DJI_0088.JPG <=> DJI_0155.JPG: 153 OK
+[INFO] Matching DJI_0120.JPG <=> DJI_0122.JPG: 238 OK
+[INFO] Matching DJI_0167.JPG <=> DJI_0086.JPG: 160 OK
+[INFO] Matching DJI_0143.JPG <=> DJI_0151.JPG: 280 OK
+[INFO] Matching DJI_0215.JPG <=> DJI_0218.JPG: 93 OK
+[INFO] Matching DJI_0212.JPG <=> DJI_0189.JPG: 132 OK
+[INFO] Matching DJI_0062.JPG <=> DJI_0083.JPG: 229 OK
+[INFO] Matching DJI_0213.JPG <=> DJI_0074.JPG: 43 OK
+[INFO] Matching DJI_0085.JPG <=> DJI_0155.JPG: 191 OK
+[INFO] Matching DJI_0135.JPG <=> DJI_0054.JPG: 26 OK
+[INFO] Matching DJI_0093.JPG <=> DJI_0133.JPG: 126 OK
+[INFO] Matching DJI_0196.JPG <=> DJI_0110.JPG: 117 OK
+[INFO] Matching DJI_0202.JPG <=> DJI_0112.JPG: 107 OK
+[INFO] Matching DJI_0063.JPG <=> DJI_0182.JPG: 170 OK
+[INFO] Matching DJI_0163.JPG <=> DJI_0184.JPG: 200 OK
+[INFO] Matching DJI_0199.JPG <=> DJI_0147.JPG: 24 NO
+[INFO] Matching DJI_0210.JPG <=> DJI_0072.JPG: 152 OK
+[INFO] Matching DJI_0092.JPG <=> DJI_0095.JPG: 213 OK
+[INFO] Matching DJI_0145.JPG <=> DJI_0132.JPG: 150 OK
+[INFO] Matching DJI_0161.JPG <=> DJI_0212.JPG: 30 OK
+[INFO] Matching DJI_0130.JPG <=> DJI_0146.JPG: 180 OK
+[INFO] Matching DJI_0173.JPG <=> DJI_0132.JPG: 38 OK
+[INFO] Matching DJI_0063.JPG <=> DJI_0183.JPG: 144 OK
+[INFO] Matching DJI_0107.JPG <=> DJI_0196.JPG: 163 OK
+[INFO] Matching DJI_0058.JPG <=> DJI_0089.JPG: 201 OK
+[INFO] Matching DJI_0060.JPG <=> DJI_0058.JPG: 261 OK
+[INFO] Matching DJI_0187.JPG <=> DJI_0213.JPG: 67 OK
+[INFO] Matching DJI_0104.JPG <=> DJI_0103.JPG: 424 OK
+[INFO] Matching DJI_0081.JPG <=> DJI_0190.JPG: 125 OK
+[INFO] Matching DJI_0070.JPG <=> DJI_0068.JPG: 227 OK
+[INFO] Matching DJI_0192.JPG <=> DJI_0191.JPG: 373 OK
+[INFO] Matching DJI_0158.JPG <=> DJI_0136.JPG: 152 OK
+[INFO] Matching DJI_0139.JPG <=> DJI_0055.JPG: 85 OK
+[INFO] Matching DJI_0067.JPG <=> DJI_0184.JPG: 155 OK
+[INFO] Matching DJI_0160.JPG <=> DJI_0213.JPG: 4 NO
+[INFO] Matching DJI_0218.JPG <=> DJI_0075.JPG: 76 OK
+[INFO] Matching DJI_0106.JPG <=> DJI_0194.JPG: 149 OK
+[INFO] Matching DJI_0164.JPG <=> DJI_0181.JPG: 208 OK
+[INFO] Matching DJI_0139.JPG <=> DJI_0154.JPG: 172 OK
+[INFO] Matching DJI_0207.JPG <=> DJI_0078.JPG: 120 OK
+[INFO] Matching DJI_0176.JPG <=> DJI_0196.JPG: 245 OK
+[INFO] Matching DJI_0223.JPG <=> DJI_0218.JPG: 62 OK
+[INFO] Matching DJI_0084.JPG <=> DJI_0064.JPG: 221 OK
+[INFO] Matching DJI_0143.JPG <=> DJI_0128.JPG: 229 OK
+[INFO] Matching DJI_0102.JPG <=> DJI_0100.JPG: 282 OK
+[INFO] Matching DJI_0142.JPG <=> DJI_0095.JPG: 105 OK
+[INFO] Matching DJI_0112.JPG <=> DJI_0221.JPG: 87 OK
+[INFO] Matching DJI_0191.JPG <=> DJI_0082.JPG: 111 OK
+[INFO] Matching DJI_0191.JPG <=> DJI_0190.JPG: 399 OK
+[INFO] Matching DJI_0141.JPG <=> DJI_0099.JPG: 219 OK
+[INFO] Matching DJI_0061.JPG <=> DJI_0159.JPG: 148 OK
+[INFO] Matching DJI_0221.JPG <=> DJI_0110.JPG: 66 OK
+[INFO] Matching DJI_0058.JPG <=> DJI_0057.JPG: 363 OK
+[INFO] Matching DJI_0163.JPG <=> DJI_0158.JPG: 151 OK
+[INFO] Matching DJI_0213.JPG <=> DJI_0159.JPG: 7 NO
+[INFO] Matching DJI_0058.JPG <=> DJI_0088.JPG: 203 OK
+[INFO] Matching DJI_0165.JPG <=> DJI_0063.JPG: 168 OK
+[INFO] Matching DJI_0125.JPG <=> DJI_0171.JPG: 200 OK
+[INFO] Matching DJI_0175.JPG <=> DJI_0105.JPG: 117 OK
+[INFO] Matching DJI_0164.JPG <=> DJI_0086.JPG: 140 OK
+[INFO] Matching DJI_0158.JPG <=> DJI_0059.JPG: 90 OK
+[INFO] Matching DJI_0077.JPG <=> DJI_0205.JPG: 108 OK
+[INFO] Matching DJI_0215.JPG <=> DJI_0211.JPG: 81 OK
+[INFO] Matching DJI_0173.JPG <=> DJI_0225.JPG: 18 NO
+[INFO] Matching DJI_0070.JPG <=> DJI_0069.JPG: 328 OK
+[INFO] Matching DJI_0123.JPG <=> DJI_0105.JPG: 209 OK
+[INFO] Matching DJI_0102.JPG <=> DJI_0084.JPG: 280 OK
+[INFO] Matching DJI_0170.JPG <=> DJI_0103.JPG: 144 OK
+[INFO] Matching DJI_0090.JPG <=> DJI_0093.JPG: 155 OK
+[INFO] Matching DJI_0177.JPG <=> DJI_0105.JPG: 208 OK
+[INFO] Matching DJI_0206.JPG <=> DJI_0109.JPG: 114 OK
+[INFO] Matching DJI_0058.JPG <=> DJI_0156.JPG: 111 OK
+[INFO] Matching DJI_0222.JPG <=> DJI_0113.JPG: 96 OK
+[INFO] Matching DJI_0147.JPG <=> DJI_0130.JPG: 155 OK
+[INFO] Matching DJI_0141.JPG <=> DJI_0098.JPG: 223 OK
+[INFO] Matching DJI_0084.JPG <=> DJI_0178.JPG: 173 OK
+[INFO] Matching DJI_0120.JPG <=> DJI_0176.JPG: 200 OK
+[INFO] Matching DJI_0145.JPG <=> DJI_0134.JPG: 123 OK
+[INFO] Matching DJI_0182.JPG <=> DJI_0064.JPG: 164 OK
+[INFO] Matching DJI_0114.JPG <=> DJI_0200.JPG: 94 OK
+[INFO] Matching DJI_0219.JPG <=> DJI_0073.JPG: 52 OK
+[INFO] Matching DJI_0218.JPG <=> DJI_0111.JPG: 75 OK
+[INFO] Matching DJI_0083.JPG <=> DJI_0166.JPG: 223 OK
+[INFO] Matching DJI_0141.JPG <=> DJI_0091.JPG: 122 OK
+[INFO] Matching DJI_0169.JPG <=> DJI_0170.JPG: 335 OK
+[INFO] Matching DJI_0222.JPG <=> DJI_0201.JPG: 154 OK
+[INFO] Matching DJI_0178.JPG <=> DJI_0103.JPG: 183 OK
+[INFO] Matching DJI_0076.JPG <=> DJI_0077.JPG: 379 OK
+[INFO] Matching DJI_0162.JPG <=> DJI_0061.JPG: 101 OK
+[INFO] Matching DJI_0210.JPG <=> DJI_0189.JPG: 183 OK
+[INFO] Matching DJI_0057.JPG <=> DJI_0155.JPG: 90 OK
+[INFO] Matching DJI_0192.JPG <=> DJI_0069.JPG: 80 OK
+[INFO] Matching DJI_0210.JPG <=> DJI_0068.JPG: 94 OK
+[INFO] Matching DJI_0196.JPG <=> DJI_0119.JPG: 169 OK
+[INFO] Matching DJI_0077.JPG <=> DJI_0217.JPG: 75 OK
+[INFO] Matching DJI_0077.JPG <=> DJI_0208.JPG: 135 OK
+[INFO] Matching DJI_0225.JPG <=> DJI_0113.JPG: 47 OK
+[INFO] Matching DJI_0150.JPG <=> DJI_0097.JPG: 137 OK
+[INFO] Matching DJI_0121.JPG <=> DJI_0105.JPG: 220 OK
+[INFO] Matching DJI_0090.JPG <=> DJI_0139.JPG: 154 OK
+[INFO] Matching DJI_0135.JPG <=> DJI_0159.JPG: 128 OK
+[INFO] Matching DJI_0165.JPG <=> DJI_0083.JPG: 232 OK
+[INFO] Matching DJI_0198.JPG <=> DJI_0225.JPG: 66 OK
+[INFO] Matching DJI_0121.JPG <=> DJI_0122.JPG: 357 OK
+[INFO] Matching DJI_0064.JPG <=> DJI_0065.JPG: 369 OK
+[INFO] Matching DJI_0113.JPG <=> DJI_0220.JPG: 134 OK
+[INFO] Matching DJI_0133.JPG <=> DJI_0147.JPG: 120 OK
+[INFO] Matching DJI_0141.JPG <=> DJI_0089.JPG: 146 OK
+[INFO] Matching DJI_0094.JPG <=> DJI_0144.JPG: 120 OK
+[INFO] Matching DJI_0091.JPG <=> DJI_0056.JPG: 186 OK
+[INFO] Matching DJI_0202.JPG <=> DJI_0110.JPG: 116 OK
+[INFO] Matching DJI_0152.JPG <=> DJI_0151.JPG: 381 OK
+[INFO] Matching DJI_0094.JPG <=> DJI_0131.JPG: 184 OK
+[INFO] Matching DJI_0178.JPG <=> DJI_0082.JPG: 173 OK
+[INFO] Matching DJI_0063.JPG <=> DJI_0083.JPG: 274 OK
+[INFO] Matching DJI_0222.JPG <=> DJI_0115.JPG: 127 OK
+[INFO] Matching DJI_0143.JPG <=> DJI_0141.JPG: 249 OK
+[INFO] Matching DJI_0099.JPG <=> DJI_0144.JPG: 164 OK
+[INFO] Matching DJI_0225.JPG <=> DJI_0223.JPG: 246 OK
+[INFO] Matching DJI_0168.JPG <=> DJI_0154.JPG: 197 OK
+[INFO] Matching DJI_0104.JPG <=> DJI_0083.JPG: 282 OK
+[INFO] Matching DJI_0196.JPG <=> DJI_0201.JPG: 167 OK
+[INFO] Matching DJI_0158.JPG <=> DJI_0057.JPG: 56 OK
+[INFO] Matching DJI_0127.JPG <=> DJI_0125.JPG: 279 OK
+[INFO] Matching DJI_0064.JPG <=> DJI_0184.JPG: 165 OK
+[INFO] Matching DJI_0076.JPG <=> DJI_0219.JPG: 57 OK
+[INFO] Matching DJI_0081.JPG <=> DJI_0107.JPG: 247 OK
+[INFO] Matching DJI_0076.JPG <=> DJI_0217.JPG: 70 OK
+[INFO] Matching DJI_0118.JPG <=> DJI_0196.JPG: 188 OK
+[INFO] Matching DJI_0076.JPG <=> DJI_0208.JPG: 151 OK
+[INFO] Matching DJI_0116.JPG <=> DJI_0222.JPG: 103 OK
+[INFO] Matching DJI_0054.JPG <=> DJI_0093.JPG: 139 OK
+[INFO] Matching DJI_0101.JPG <=> DJI_0170.JPG: 135 OK
+[INFO] Matching DJI_0173.JPG <=> DJI_0200.JPG: 47 OK
+[INFO] Matching DJI_0165.JPG <=> DJI_0084.JPG: 236 OK
+[INFO] Matching DJI_0078.JPG <=> DJI_0190.JPG: 200 OK
+[INFO] Matching DJI_0184.JPG <=> DJI_0187.JPG: 144 OK
+[INFO] Matching DJI_0189.JPG <=> DJI_0184.JPG: 183 OK
+[INFO] Matching DJI_0225.JPG <=> DJI_0115.JPG: 69 OK
+[INFO] Matching DJI_0071.JPG <=> DJI_0075.JPG: 179 OK
+[INFO] Matching DJI_0092.JPG <=> DJI_0094.JPG: 182 OK
+[INFO] Matching DJI_0078.JPG <=> DJI_0204.JPG: 94 OK
+[INFO] Matching DJI_0158.JPG <=> DJI_0156.JPG: 176 OK
+[INFO] Matching DJI_0093.JPG <=> DJI_0096.JPG: 133 OK
+[INFO] Matching DJI_0182.JPG <=> DJI_0191.JPG: 213 OK
+[INFO] Matching DJI_0108.JPG <=> DJI_0109.JPG: 332 OK
+[INFO] Matching DJI_0141.JPG <=> DJI_0088.JPG: 143 OK
+[INFO] Matching DJI_0138.JPG <=> DJI_0056.JPG: 94 OK
+[INFO] Matching DJI_0203.JPG <=> DJI_0076.JPG: 62 OK
+[INFO] Matching DJI_0186.JPG <=> DJI_0213.JPG: 21 OK
+[INFO] Matching DJI_0157.JPG <=> DJI_0162.JPG: 154 OK
+[INFO] Matching DJI_0110.JPG <=> DJI_0205.JPG: 133 OK
+[INFO] Matching DJI_0198.JPG <=> DJI_0119.JPG: 146 OK
+[INFO] Matching DJI_0222.JPG <=> DJI_0111.JPG: 84 OK
+[INFO] Matching DJI_0213.JPG <=> DJI_0073.JPG: 136 OK
+[INFO] Matching DJI_0101.JPG <=> DJI_0126.JPG: 263 OK
+[INFO] Matching DJI_0194.JPG <=> DJI_0080.JPG: 156 OK
+[INFO] Matching DJI_0189.JPG <=> DJI_0185.JPG: 155 OK
+[INFO] Matching DJI_0191.JPG <=> DJI_0067.JPG: 116 OK
+[INFO] Matching DJI_0092.JPG <=> DJI_0141.JPG: 101 OK
+[INFO] Matching DJI_0054.JPG <=> DJI_0139.JPG: 68 OK
+[INFO] Matching DJI_0184.JPG <=> DJI_0186.JPG: 314 OK
+[INFO] Matching DJI_0062.JPG <=> DJI_0184.JPG: 120 OK
+[INFO] Matching DJI_0198.JPG <=> DJI_0199.JPG: 413 OK
+[INFO] Matching DJI_0161.JPG <=> DJI_0159.JPG: 146 OK
+[INFO] Matching DJI_0222.JPG <=> DJI_0114.JPG: 167 OK
+[INFO] Matching DJI_0148.JPG <=> DJI_0200.JPG: 31 OK
+[INFO] Matching DJI_0168.JPG <=> DJI_0085.JPG: 176 OK
+[INFO] Matching DJI_0147.JPG <=> DJI_0225.JPG: 8 NO
+[INFO] Matching DJI_0198.JPG <=> DJI_0200.JPG: 169 OK
+[INFO] Matching DJI_0209.JPG <=> DJI_0214.JPG: 134 OK
+[INFO] Matching DJI_0175.JPG <=> DJI_0171.JPG: 264 OK
+[INFO] Matching DJI_0076.JPG <=> DJI_0218.JPG: 82 OK
+[INFO] Matching DJI_0207.JPG <=> DJI_0205.JPG: 244 OK
+[INFO] Matching DJI_0110.JPG <=> DJI_0219.JPG: 75 OK
+[INFO] Matching DJI_0184.JPG <=> DJI_0065.JPG: 166 OK
+[INFO] Matching DJI_0094.JPG <=> DJI_0142.JPG: 83 OK
+[INFO] Matching DJI_0212.JPG <=> DJI_0214.JPG: 144 OK
+[INFO] Matching DJI_0170.JPG <=> DJI_0100.JPG: 116 OK
+[INFO] Matching DJI_0135.JPG <=> DJI_0057.JPG: 110 OK
+[INFO] Matching DJI_0121.JPG <=> DJI_0176.JPG: 188 OK
+[INFO] Matching DJI_0199.JPG <=> DJI_0224.JPG: 66 OK
+[INFO] Matching DJI_0177.JPG <=> DJI_0171.JPG: 174 OK
+[INFO] Matching DJI_0113.JPG <=> DJI_0219.JPG: 142 OK
+[INFO] Matching DJI_0059.JPG <=> DJI_0086.JPG: 172 OK
+[INFO] Matching DJI_0113.JPG <=> DJI_0217.JPG: 67 OK
+[INFO] Matching DJI_0147.JPG <=> DJI_0134.JPG: 105 OK
+[INFO] Matching DJI_0108.JPG <=> DJI_0197.JPG: 116 OK
+[INFO] Matching DJI_0225.JPG <=> DJI_0114.JPG: 94 OK
+[INFO] Matching DJI_0087.JPG <=> DJI_0153.JPG: 147 OK
+[INFO] Matching DJI_0092.JPG <=> DJI_0140.JPG: 104 OK
+[INFO] Matching DJI_0198.JPG <=> DJI_0197.JPG: 343 OK
+[INFO] Matching DJI_0122.JPG <=> DJI_0196.JPG: 136 OK
+[INFO] Matching DJI_0192.JPG <=> DJI_0109.JPG: 124 OK
+[INFO] Matching DJI_0102.JPG <=> DJI_0127.JPG: 163 OK
+[INFO] Matching DJI_0163.JPG <=> DJI_0059.JPG: 61 OK
+[INFO] Matching DJI_0202.JPG <=> DJI_0119.JPG: 114 OK
+[INFO] Matching DJI_0142.JPG <=> DJI_0141.JPG: 367 OK
+[INFO] Matching DJI_0164.JPG <=> DJI_0182.JPG: 238 OK
+[INFO] Matching DJI_0137.JPG <=> DJI_0139.JPG: 183 OK
+[INFO] Matching DJI_0220.JPG <=> DJI_0205.JPG: 168 OK
+[INFO] Matching DJI_0072.JPG <=> DJI_0214.JPG: 105 OK
+[INFO] Matching DJI_0139.JPG <=> DJI_0056.JPG: 90 OK
+[INFO] Matching DJI_0144.JPG <=> DJI_0149.JPG: 209 OK
+[INFO] Matching DJI_0138.JPG <=> DJI_0136.JPG: 177 OK
+[INFO] Matching DJI_0079.JPG <=> DJI_0206.JPG: 111 OK
+[INFO] Matching DJI_0090.JPG <=> DJI_0095.JPG: 151 OK
+[INFO] Matching DJI_0221.JPG <=> DJI_0115.JPG: 121 OK
+[INFO] Matching DJI_0112.JPG <=> DJI_0223.JPG: 68 OK
+[INFO] Matching DJI_0192.JPG <=> DJI_0078.JPG: 160 OK
+[INFO] Matching DJI_0058.JPG <=> DJI_0155.JPG: 104 OK
+[INFO] Matching DJI_0199.JPG <=> DJI_0225.JPG: 72 OK
+[INFO] Matching DJI_0133.JPG <=> DJI_0130.JPG: 187 OK
+[INFO] Matching DJI_0161.JPG <=> DJI_0183.JPG: 140 OK
+[INFO] Matching DJI_0202.JPG <=> DJI_0200.JPG: 207 OK
+[INFO] Matching DJI_0165.JPG <=> DJI_0180.JPG: 248 OK
+[INFO] Matching DJI_0068.JPG <=> DJI_0206.JPG: 75 OK
+[INFO] Matching DJI_0176.JPG <=> DJI_0169.JPG: 180 OK
+[INFO] Matching DJI_0093.JPG <=> DJI_0095.JPG: 174 OK
+[INFO] Matching DJI_0112.JPG <=> DJI_0115.JPG: 175 OK
+[INFO] Matching DJI_0202.JPG <=> DJI_0201.JPG: 376 OK
+[INFO] Matching DJI_0096.JPG <=> DJI_0145.JPG: 137 OK
+[INFO] Matching DJI_0177.JPG <=> DJI_0121.JPG: 184 OK
+[INFO] Matching DJI_0142.JPG <=> DJI_0140.JPG: 236 OK
+[INFO] Matching DJI_0081.JPG <=> DJI_0065.JPG: 242 OK
+[INFO] Matching DJI_0096.JPG <=> DJI_0130.JPG: 232 OK
+[INFO] Matching DJI_0077.JPG <=> DJI_0079.JPG: 226 OK
+[INFO] Matching DJI_0179.JPG <=> DJI_0178.JPG: 398 OK
+[INFO] Matching DJI_0145.JPG <=> DJI_0149.JPG: 273 OK
+[INFO] Matching DJI_0113.JPG <=> DJI_0218.JPG: 99 OK
+[INFO] Matching DJI_0063.JPG <=> DJI_0186.JPG: 105 OK
+[INFO] Matching DJI_0072.JPG <=> DJI_0075.JPG: 186 OK
+[INFO] Matching DJI_0078.JPG <=> DJI_0108.JPG: 210 OK
+[INFO] Matching DJI_0215.JPG <=> DJI_0073.JPG: 104 OK
+[INFO] Matching DJI_0182.JPG <=> DJI_0183.JPG: 352 OK
+[INFO] Matching DJI_0114.JPG <=> DJI_0219.JPG: 70 OK
+[INFO] Matching DJI_0221.JPG <=> DJI_0220.JPG: 322 OK
+[INFO] Matching DJI_0114.JPG <=> DJI_0217.JPG: 29 OK
+[INFO] Matching DJI_0099.JPG <=> DJI_0101.JPG: 305 OK
+[INFO] Matching DJI_0168.JPG <=> DJI_0169.JPG: 313 OK
+[INFO] Matching DJI_0142.JPG <=> DJI_0153.JPG: 231 OK
+[INFO] Matching DJI_0106.JPG <=> DJI_0105.JPG: 409 OK
+[INFO] Matching DJI_0138.JPG <=> DJI_0059.JPG: 120 OK
+[INFO] Matching DJI_0221.JPG <=> DJI_0111.JPG: 78 OK
+[INFO] Matching DJI_0078.JPG <=> DJI_0075.JPG: 155 OK
+[INFO] Matching DJI_0216.JPG <=> DJI_0072.JPG: 76 OK
+[INFO] Matching DJI_0167.JPG <=> DJI_0083.JPG: 201 OK
+[INFO] Matching DJI_0087.JPG <=> DJI_0154.JPG: 167 OK
+[INFO] Matching DJI_0065.JPG <=> DJI_0185.JPG: 143 OK
+[INFO] Matching DJI_0092.JPG <=> DJI_0055.JPG: 172 OK
+[INFO] Matching DJI_0126.JPG <=> DJI_0151.JPG: 224 OK
+[INFO] Matching DJI_0202.JPG <=> DJI_0108.JPG: 92 OK
+[INFO] Matching DJI_0128.JPG <=> DJI_0144.JPG: 255 OK
+[INFO] Matching DJI_0168.JPG <=> DJI_0101.JPG: 173 OK
+[INFO] Matching DJI_0063.JPG <=> DJI_0065.JPG: 271 OK
+[INFO] Matching DJI_0154.JPG <=> DJI_0085.JPG: 184 OK
+[INFO] Matching DJI_0140.JPG <=> DJI_0055.JPG: 73 OK
+[INFO] Matching DJI_0168.JPG <=> DJI_0086.JPG: 166 OK
+[INFO] Matching DJI_0141.JPG <=> DJI_0152.JPG: 197 OK
+[INFO] Matching DJI_0195.JPG <=> DJI_0080.JPG: 148 OK
+[INFO] Matching DJI_0097.JPG <=> DJI_0151.JPG: 149 OK
+[INFO] Matching DJI_0173.JPG <=> DJI_0131.JPG: 48 OK
+[INFO] Matching DJI_0191.JPG <=> DJI_0065.JPG: 116 OK
+[INFO] Matching DJI_0125.JPG <=> DJI_0124.JPG: 400 OK
+[INFO] Matching DJI_0167.JPG <=> DJI_0100.JPG: 135 OK
+[INFO] Matching DJI_0084.JPG <=> DJI_0063.JPG: 286 OK
+[INFO] Matching DJI_0209.JPG <=> DJI_0187.JPG: 112 OK
+[INFO] Matching DJI_0163.JPG <=> DJI_0161.JPG: 200 OK
+[INFO] Matching DJI_0060.JPG <=> DJI_0061.JPG: 390 OK
+[INFO] Matching DJI_0112.JPG <=> DJI_0111.JPG: 305 OK
+[INFO] Matching DJI_0199.JPG <=> DJI_0119.JPG: 136 OK
+[INFO] Matching DJI_0188.JPG <=> DJI_0190.JPG: 241 OK
+[INFO] Matching DJI_0142.JPG <=> DJI_0152.JPG: 272 OK
+[INFO] Matching DJI_0210.JPG <=> DJI_0214.JPG: 162 OK
+[INFO] Matching DJI_0067.JPG <=> DJI_0190.JPG: 141 OK
+[INFO] Matching DJI_0164.JPG <=> DJI_0063.JPG: 199 OK
+[INFO] Matching DJI_0212.JPG <=> DJI_0187.JPG: 190 OK
+[INFO] Matching DJI_0161.JPG <=> DJI_0063.JPG: 149 OK
+[INFO] Matching DJI_0110.JPG <=> DJI_0076.JPG: 172 OK
+[INFO] Matching DJI_0176.JPG <=> DJI_0124.JPG: 142 OK
+[INFO] Matching DJI_0225.JPG <=> DJI_0174.JPG: 34 OK
+[INFO] Matching DJI_0152.JPG <=> DJI_0153.JPG: 419 OK
+[INFO] Matching DJI_0180.JPG <=> DJI_0178.JPG: 282 OK
+[INFO] Matching DJI_0063.JPG <=> DJI_0184.JPG: 138 OK
+[INFO] Matching DJI_0168.JPG <=> DJI_0178.JPG: 252 OK
+[INFO] Matching DJI_0096.JPG <=> DJI_0132.JPG: 182 OK
+[INFO] Matching DJI_0081.JPG <=> DJI_0106.JPG: 280 OK
+[INFO] Matching DJI_0079.JPG <=> DJI_0194.JPG: 124 OK
+[INFO] Matching DJI_0167.JPG <=> DJI_0084.JPG: 197 OK
+[INFO] Matching DJI_0199.JPG <=> DJI_0200.JPG: 176 OK
+[INFO] Matching DJI_0178.JPG <=> DJI_0193.JPG: 205 OK
+[INFO] Matching DJI_0110.JPG <=> DJI_0117.JPG: 184 OK
+[INFO] Matching DJI_0128.JPG <=> DJI_0146.JPG: 194 OK
+[INFO] Matching DJI_0218.JPG <=> DJI_0074.JPG: 106 OK
+[INFO] Matching DJI_0107.JPG <=> DJI_0175.JPG: 81 OK
+[INFO] Matching DJI_0136.JPG <=> DJI_0055.JPG: 60 OK
+[INFO] Matching DJI_0122.JPG <=> DJI_0170.JPG: 176 OK
+[INFO] Matching DJI_0212.JPG <=> DJI_0186.JPG: 87 OK
+[INFO] Matching DJI_0076.JPG <=> DJI_0207.JPG: 146 OK
+[INFO] Matching DJI_0087.JPG <=> DJI_0085.JPG: 279 OK
+[INFO] Matching DJI_0189.JPG <=> DJI_0066.JPG: 113 OK
+[INFO] Matching DJI_0089.JPG <=> DJI_0155.JPG: 122 OK
+[INFO] Matching DJI_0199.JPG <=> DJI_0201.JPG: 167 OK
+[INFO] Matching DJI_0210.JPG <=> DJI_0067.JPG: 81 OK
+[INFO] Matching DJI_0196.JPG <=> DJI_0106.JPG: 169 OK
+[INFO] Matching DJI_0173.JPG <=> DJI_0127.JPG: 132 OK
+[INFO] Matching DJI_0172.JPG <=> DJI_0146.JPG: 137 OK
+[INFO] Matching DJI_0168.JPG <=> DJI_0104.JPG: 217 OK
+[INFO] Matching DJI_0095.JPG <=> DJI_0144.JPG: 127 OK
+[INFO] Matching DJI_0128.JPG <=> DJI_0126.JPG: 291 OK
+[INFO] Matching DJI_0138.JPG <=> DJI_0057.JPG: 126 OK
+[INFO] Matching DJI_0199.JPG <=> DJI_0197.JPG: 271 OK
+[INFO] Matching DJI_0131.JPG <=> DJI_0145.JPG: 180 OK
+[INFO] Matching DJI_0223.JPG <=> DJI_0113.JPG: 72 OK
+[INFO] Matching DJI_0190.JPG <=> DJI_0206.JPG: 126 OK
+[INFO] Matching DJI_0165.JPG <=> DJI_0166.JPG: 374 OK
+[INFO] Matching DJI_0104.JPG <=> DJI_0106.JPG: 277 OK
+[INFO] Matching DJI_0203.JPG <=> DJI_0204.JPG: 332 OK
+[INFO] Matching DJI_0078.JPG <=> DJI_0193.JPG: 137 OK
+[INFO] Matching DJI_0177.JPG <=> DJI_0081.JPG: 151 OK
+[INFO] Matching DJI_0204.JPG <=> DJI_0075.JPG: 65 OK
+[INFO] Matching DJI_0164.JPG <=> DJI_0083.JPG: 219 OK
+[INFO] Matching DJI_0143.JPG <=> DJI_0129.JPG: 216 OK
+[INFO] Matching DJI_0063.JPG <=> DJI_0181.JPG: 163 OK
+[INFO] Matching DJI_0176.JPG <=> DJI_0175.JPG: 333 OK
+[INFO] Matching DJI_0172.JPG <=> DJI_0126.JPG: 154 OK
+[INFO] Matching DJI_0098.JPG <=> DJI_0097.JPG: 383 OK
+[INFO] Matching DJI_0195.JPG <=> DJI_0079.JPG: 129 OK
+[INFO] Matching DJI_0131.JPG <=> DJI_0095.JPG: 223 OK
+[INFO] Matching DJI_0150.JPG <=> DJI_0101.JPG: 161 OK
+[INFO] Matching DJI_0217.JPG <=> DJI_0219.JPG: 191 OK
+[INFO] Matching DJI_0217.JPG <=> DJI_0208.JPG: 145 OK
+[INFO] Matching DJI_0194.JPG <=> DJI_0082.JPG: 99 OK
+[INFO] Matching DJI_0173.JPG <=> DJI_0174.JPG: 228 OK
+[INFO] Matching DJI_0135.JPG <=> DJI_0055.JPG: 51 OK
+[INFO] Matching DJI_0167.JPG <=> DJI_0168.JPG: 392 OK
+[INFO] Matching DJI_0063.JPG <=> DJI_0166.JPG: 170 OK
+[INFO] Matching DJI_0132.JPG <=> DJI_0144.JPG: 135 OK
+[INFO] Matching DJI_0138.JPG <=> DJI_0156.JPG: 232 OK
+[INFO] Matching DJI_0194.JPG <=> DJI_0204.JPG: 215 OK
+[INFO] Matching DJI_0122.JPG <=> DJI_0174.JPG: 144 OK
+[INFO] Matching DJI_0173.JPG <=> DJI_0172.JPG: 461 OK
+[INFO] Matching DJI_0172.JPG <=> DJI_0174.JPG: 232 OK
+[INFO] Matching DJI_0133.JPG <=> DJI_0134.JPG: 609 OK
+[INFO] Matching DJI_0170.JPG <=> DJI_0127.JPG: 122 OK
+[INFO] Matching DJI_0081.JPG <=> DJI_0194.JPG: 109 OK
+[INFO] Matching DJI_0117.JPG <=> DJI_0200.JPG: 105 OK
+[INFO] Matching DJI_0137.JPG <=> DJI_0159.JPG: 100 OK
+[INFO] Matching DJI_0148.JPG <=> DJI_0127.JPG: 165 OK
+[INFO] Matching DJI_0061.JPG <=> DJI_0085.JPG: 252 OK
+[INFO] Matching DJI_0159.JPG <=> DJI_0136.JPG: 118 OK
+[INFO] Matching DJI_0068.JPG <=> DJI_0188.JPG: 163 OK
+[INFO] Matching DJI_0196.JPG <=> DJI_0203.JPG: 176 OK
+[INFO] Matching DJI_0154.JPG <=> DJI_0101.JPG: 221 OK
+[INFO] Matching DJI_0160.JPG <=> DJI_0135.JPG: 115 OK
+[INFO] Matching DJI_0158.JPG <=> DJI_0058.JPG: 72 OK
+[INFO] Matching DJI_0059.JPG <=> DJI_0089.JPG: 186 OK
+[INFO] Matching DJI_0101.JPG <=> DJI_0151.JPG: 196 OK
+[INFO] Matching DJI_0077.JPG <=> DJI_0204.JPG: 80 OK
+[INFO] Matching DJI_0120.JPG <=> DJI_0175.JPG: 149 OK
+[INFO] Matching DJI_0130.JPG <=> DJI_0097.JPG: 256 OK
+[INFO] Matching DJI_0202.JPG <=> DJI_0118.JPG: 125 OK
+[INFO] Matching DJI_0147.JPG <=> DJI_0149.JPG: 204 OK
+[INFO] Matching DJI_0220.JPG <=> DJI_0074.JPG: 83 OK
+[INFO] Matching DJI_0207.JPG <=> DJI_0079.JPG: 114 OK
+[INFO] Matching DJI_0164.JPG <=> DJI_0084.JPG: 215 OK
+[INFO] Matching DJI_0207.JPG <=> DJI_0068.JPG: 91 OK
+[INFO] Matching DJI_0214.JPG <=> DJI_0213.JPG: 317 OK
+[INFO] Matching DJI_0180.JPG <=> DJI_0066.JPG: 148 OK
+[INFO] Matching DJI_0148.JPG <=> DJI_0129.JPG: 125 OK
+[INFO] Matching DJI_0223.JPG <=> DJI_0115.JPG: 110 OK
+[INFO] Matching DJI_0093.JPG <=> DJI_0094.JPG: 205 OK
+[INFO] Matching DJI_0215.JPG <=> DJI_0213.JPG: 153 OK
+[INFO] Matching DJI_0204.JPG <=> DJI_0111.JPG: 114 OK
+[INFO] Matching DJI_0202.JPG <=> DJI_0222.JPG: 196 OK
+[INFO] Matching DJI_0070.JPG <=> DJI_0217.JPG: 58 OK
+[INFO] Matching DJI_0170.JPG <=> DJI_0172.JPG: 234 OK
+[INFO] Matching DJI_0131.JPG <=> DJI_0132.JPG: 421 OK
+[INFO] Matching DJI_0070.JPG <=> DJI_0208.JPG: 102 OK
+[INFO] Matching DJI_0205.JPG <=> DJI_0109.JPG: 134 OK
+[INFO] Matching DJI_0210.JPG <=> DJI_0187.JPG: 145 OK
+[INFO] Matching DJI_0198.JPG <=> DJI_0174.JPG: 205 OK
+[INFO] Matching DJI_0090.JPG <=> DJI_0141.JPG: 138 OK
+[INFO] Matching DJI_0116.JPG <=> DJI_0110.JPG: 153 OK
+[INFO] Matching DJI_0099.JPG <=> DJI_0151.JPG: 195 OK
+[INFO] Matching DJI_0139.JPG <=> DJI_0057.JPG: 114 OK
+[INFO] Matching DJI_0132.JPG <=> DJI_0146.JPG: 131 OK
+[INFO] Matching DJI_0162.JPG <=> DJI_0185.JPG: 184 OK
+[INFO] Matching DJI_0179.JPG <=> DJI_0103.JPG: 172 OK
+[INFO] Matching DJI_0208.JPG <=> DJI_0190.JPG: 217 OK
+[INFO] Matching DJI_0087.JPG <=> DJI_0166.JPG: 114 OK
+[INFO] Matching DJI_0075.JPG <=> DJI_0111.JPG: 153 OK
+[INFO] Matching DJI_0201.JPG <=> DJI_0117.JPG: 134 OK
+[INFO] Matching DJI_0118.JPG <=> DJI_0117.JPG: 304 OK
+[INFO] Matching DJI_0178.JPG <=> DJI_0106.JPG: 224 OK
+[INFO] Matching DJI_0221.JPG <=> DJI_0218.JPG: 133 OK
+[INFO] Matching DJI_0159.JPG <=> DJI_0059.JPG: 95 OK
+[INFO] Matching DJI_0093.JPG <=> DJI_0141.JPG: 77 OK
+[INFO] Matching DJI_0178.JPG <=> DJI_0081.JPG: 173 OK
+[INFO] Matching DJI_0071.JPG <=> DJI_0211.JPG: 160 OK
+[INFO] Matching DJI_0175.JPG <=> DJI_0124.JPG: 166 OK
+[INFO] Matching DJI_0087.JPG <=> DJI_0101.JPG: 221 OK
+[INFO] Matching DJI_0076.JPG <=> DJI_0204.JPG: 74 OK
+[INFO] Matching DJI_0139.JPG <=> DJI_0156.JPG: 180 OK
+[INFO] Matching DJI_0123.JPG <=> DJI_0124.JPG: 440 OK
+[INFO] Matching DJI_0189.JPG <=> DJI_0190.JPG: 396 OK
+[INFO] Matching DJI_0192.JPG <=> DJI_0208.JPG: 141 OK
+[INFO] Matching DJI_0087.JPG <=> DJI_0086.JPG: 402 OK
+[INFO] Matching DJI_0203.JPG <=> DJI_0201.JPG: 228 OK
+[INFO] Matching DJI_0221.JPG <=> DJI_0203.JPG: 192 OK
+[INFO] Matching DJI_0177.JPG <=> DJI_0124.JPG: 155 OK
+[INFO] Matching DJI_0193.JPG <=> DJI_0206.JPG: 193 OK
+[INFO] Matching DJI_0065.JPG <=> DJI_0066.JPG: 361 OK
+[INFO] Matching DJI_0225.JPG <=> DJI_0074.JPG: 19 NO
+[INFO] Matching DJI_0223.JPG <=> DJI_0111.JPG: 75 OK
+[INFO] Matching DJI_0054.JPG <=> DJI_0092.JPG: 125 OK
+[INFO] Matching DJI_0090.JPG <=> DJI_0140.JPG: 150 OK
+[INFO] Matching DJI_0153.JPG <=> DJI_0151.JPG: 278 OK
+[INFO] Matching DJI_0081.JPG <=> DJI_0191.JPG: 120 OK
+[INFO] Matching DJI_0116.JPG <=> DJI_0225.JPG: 65 OK
+[INFO] Matching DJI_0180.JPG <=> DJI_0182.JPG: 264 OK
+[INFO] Matching DJI_0090.JPG <=> DJI_0153.JPG: 103 OK
+[INFO] Matching DJI_0135.JPG <=> DJI_0137.JPG: 168 OK
+[INFO] Matching DJI_0147.JPG <=> DJI_0146.JPG: 552 OK
+[INFO] Matching DJI_0223.JPG <=> DJI_0114.JPG: 145 OK
+[INFO] Matching DJI_0054.JPG <=> DJI_0094.JPG: 53 OK
+[INFO] Matching DJI_0215.JPG <=> DJI_0070.JPG: 69 OK
+[INFO] Matching DJI_0061.JPG <=> DJI_0166.JPG: 136 OK
+[INFO] Matching DJI_0079.JPG <=> DJI_0069.JPG: 180 OK
+[INFO] Matching DJI_0168.JPG <=> DJI_0103.JPG: 223 OK
+[INFO] Matching DJI_0107.JPG <=> DJI_0105.JPG: 283 OK
+[INFO] Matching DJI_0121.JPG <=> DJI_0120.JPG: 367 OK
+[INFO] Matching DJI_0157.JPG <=> DJI_0159.JPG: 187 OK
+[INFO] Matching DJI_0137.JPG <=> DJI_0057.JPG: 145 OK
+[INFO] Matching DJI_0202.JPG <=> DJI_0116.JPG: 174 OK
+[INFO] Matching DJI_0222.JPG <=> DJI_0221.JPG: 348 OK
+[INFO] Matching DJI_0147.JPG <=> DJI_0126.JPG: 111 OK
+[INFO] Matching DJI_0203.JPG <=> DJI_0115.JPG: 198 OK
+[INFO] Matching DJI_0086.JPG <=> DJI_0166.JPG: 158 OK
+[INFO] Matching DJI_0068.JPG <=> DJI_0069.JPG: 371 OK
+[INFO] Matching DJI_0194.JPG <=> DJI_0108.JPG: 177 OK
+[INFO] Matching DJI_0061.JPG <=> DJI_0086.JPG: 260 OK
+[INFO] Matching DJI_0060.JPG <=> DJI_0162.JPG: 69 OK
+[INFO] Matching DJI_0173.JPG <=> DJI_0123.JPG: 162 OK
+[INFO] Matching DJI_0147.JPG <=> DJI_0174.JPG: 52 OK
+[INFO] Matching DJI_0092.JPG <=> DJI_0056.JPG: 125 OK
+[INFO] Matching DJI_0164.JPG <=> DJI_0180.JPG: 180 OK
+[INFO] Matching DJI_0110.JPG <=> DJI_0204.JPG: 114 OK
+[INFO] Matching DJI_0204.JPG <=> DJI_0206.JPG: 235 OK
+[INFO] Matching DJI_0122.JPG <=> DJI_0123.JPG: 437 OK
+[INFO] Matching DJI_0172.JPG <=> DJI_0123.JPG: 200 OK
+[INFO] Matching DJI_0176.JPG <=> DJI_0105.JPG: 156 OK
+[INFO] Matching DJI_0107.JPG <=> DJI_0109.JPG: 232 OK
+[INFO] Matching DJI_0140.JPG <=> DJI_0056.JPG: 77 OK
+[INFO] Matching DJI_0163.JPG <=> DJI_0165.JPG: 243 OK
+[INFO] Matching DJI_0143.JPG <=> DJI_0130.JPG: 180 OK
+[INFO] Matching DJI_0180.JPG <=> DJI_0082.JPG: 209 OK
+[INFO] Matching DJI_0150.JPG <=> DJI_0151.JPG: 407 OK
+[INFO] Matching DJI_0225.JPG <=> DJI_0221.JPG: 102 OK
+[INFO] Matching DJI_0114.JPG <=> DJI_0215.JPG: 16 NO
+[INFO] Matching DJI_0129.JPG <=> DJI_0099.JPG: 205 OK
+[INFO] Matching DJI_0202.JPG <=> DJI_0203.JPG: 374 OK
+[INFO] Matching DJI_0209.JPG <=> DJI_0211.JPG: 225 OK
+[INFO] Matching DJI_0131.JPG <=> DJI_0148.JPG: 82 OK
+[INFO] Matching DJI_0104.JPG <=> DJI_0177.JPG: 205 OK
+[INFO] Matching DJI_0084.JPG <=> DJI_0085.JPG: 444 OK
+[INFO] Matching DJI_0065.JPG <=> DJI_0183.JPG: 176 OK
+[INFO] Matching DJI_0127.JPG <=> DJI_0149.JPG: 197 OK
+[INFO] Matching DJI_0066.JPG <=> DJI_0183.JPG: 170 OK
+[INFO] Matching DJI_0075.JPG <=> DJI_0206.JPG: 112 OK
+[INFO] Matching DJI_0218.JPG <=> DJI_0073.JPG: 65 OK
+[INFO] Matching DJI_0077.JPG <=> DJI_0075.JPG: 255 OK
+[INFO] Matching DJI_0199.JPG <=> DJI_0146.JPG: 27 OK
+[INFO] Matching DJI_0212.JPG <=> DJI_0211.JPG: 429 OK
+[INFO] Matching DJI_0121.JPG <=> DJI_0175.JPG: 152 OK
+[INFO] Matching DJI_0087.JPG <=> DJI_0167.JPG: 129 OK
+[INFO] Matching DJI_0135.JPG <=> DJI_0158.JPG: 116 OK
+[INFO] Matching DJI_0203.JPG <=> DJI_0111.JPG: 120 OK
+[INFO] Matching DJI_0186.JPG <=> DJI_0183.JPG: 198 OK
+[INFO] Matching DJI_0188.JPG <=> DJI_0186.JPG: 169 OK
+[INFO] Matching DJI_0143.JPG <=> DJI_0099.JPG: 185 OK
+[INFO] Matching DJI_0090.JPG <=> DJI_0154.JPG: 113 OK
+[INFO] Matching DJI_0156.JPG <=> DJI_0154.JPG: 259 OK
+[INFO] Matching DJI_0093.JPG <=> DJI_0055.JPG: 102 OK
+[INFO] Matching DJI_0071.JPG <=> DJI_0069.JPG: 212 OK
+[INFO] Matching DJI_0180.JPG <=> DJI_0063.JPG: 153 OK
+[INFO] Matching DJI_0119.JPG <=> DJI_0109.JPG: 136 OK
+[INFO] Matching DJI_0152.JPG <=> DJI_0086.JPG: 152 OK
+[INFO] Matching DJI_0199.JPG <=> DJI_0174.JPG: 217 OK
+[INFO] Matching DJI_0136.JPG <=> DJI_0056.JPG: 98 OK
+[INFO] Matching DJI_0208.JPG <=> DJI_0075.JPG: 177 OK
+[INFO] Matching DJI_0088.JPG <=> DJI_0154.JPG: 132 OK
+[INFO] Matching DJI_0199.JPG <=> DJI_0172.JPG: 98 OK
+[INFO] Matching DJI_0161.JPG <=> DJI_0184.JPG: 169 OK
+[INFO] Matching DJI_0116.JPG <=> DJI_0201.JPG: 160 OK
+[INFO] Matching DJI_0143.JPG <=> DJI_0098.JPG: 180 OK
+[INFO] Matching DJI_0145.JPG <=> DJI_0098.JPG: 141 OK
+[INFO] Matching DJI_0076.JPG <=> DJI_0075.JPG: 359 OK
+[INFO] Matching DJI_0191.JPG <=> DJI_0069.JPG: 97 OK
+[INFO] Matching DJI_0087.JPG <=> DJI_0099.JPG: 236 OK
+[INFO] Matching DJI_0150.JPG <=> DJI_0128.JPG: 175 OK
+[INFO] Matching DJI_0175.JPG <=> DJI_0103.JPG: 131 OK
+[INFO] Matching DJI_0217.JPG <=> DJI_0207.JPG: 169 OK
+[INFO] Matching DJI_0060.JPG <=> DJI_0062.JPG: 254 OK
+[INFO] Matching DJI_0123.JPG <=> DJI_0103.JPG: 240 OK
+[INFO] Matching DJI_0194.JPG <=> DJI_0193.JPG: 400 OK
+[INFO] Matching DJI_0157.JPG <=> DJI_0160.JPG: 168 OK
+[INFO] Matching DJI_0161.JPG <=> DJI_0185.JPG: 213 OK
+[INFO] Matching DJI_0177.JPG <=> DJI_0103.JPG: 193 OK
+[INFO] Matching DJI_0185.JPG <=> DJI_0183.JPG: 244 OK
+[INFO] Matching DJI_0157.JPG <=> DJI_0057.JPG: 81 OK
+[INFO] Matching DJI_0135.JPG <=> DJI_0056.JPG: 92 OK
+[INFO] Matching DJI_0182.JPG <=> DJI_0184.JPG: 244 OK
+[INFO] Matching DJI_0178.JPG <=> DJI_0177.JPG: 355 OK
+[INFO] Matching DJI_0133.JPG <=> DJI_0144.JPG: 114 OK
+[INFO] Matching DJI_0084.JPG <=> DJI_0181.JPG: 180 OK
+[INFO] Matching DJI_0120.JPG <=> DJI_0199.JPG: 130 OK
+[INFO] Matching DJI_0215.JPG <=> DJI_0072.JPG: 84 OK
+[INFO] Matching DJI_0133.JPG <=> DJI_0131.JPG: 271 OK
+[INFO] Matching DJI_0216.JPG <=> DJI_0214.JPG: 157 OK
+[INFO] Matching DJI_0180.JPG <=> DJI_0083.JPG: 192 OK
+[INFO] Matching DJI_0195.JPG <=> DJI_0197.JPG: 237 OK
+[INFO] Matching DJI_0168.JPG <=> DJI_0083.JPG: 182 OK
+[INFO] Matching DJI_0190.JPG <=> DJI_0069.JPG: 120 OK
+[INFO] Matching DJI_0162.JPG <=> DJI_0159.JPG: 148 OK
+[INFO] Matching DJI_0054.JPG <=> DJI_0055.JPG: 297 OK
+[INFO] Matching DJI_0062.JPG <=> DJI_0084.JPG: 267 OK
+[INFO] Matching DJI_0087.JPG <=> DJI_0059.JPG: 207 OK
+[INFO] Matching DJI_0084.JPG <=> DJI_0166.JPG: 219 OK
+[INFO] Matching DJI_0164.JPG <=> DJI_0060.JPG: 124 OK
+[INFO] Matching DJI_0079.JPG <=> DJI_0109.JPG: 161 OK
+[INFO] Matching DJI_0116.JPG <=> DJI_0115.JPG: 324 OK
+[INFO] Matching DJI_0157.JPG <=> DJI_0156.JPG: 363 OK
+[INFO] Matching DJI_0076.JPG <=> DJI_0071.JPG: 203 OK
+[INFO] Matching DJI_0164.JPG <=> DJI_0166.JPG: 267 OK
+[INFO] Matching DJI_0192.JPG <=> DJI_0079.JPG: 162 OK
+[INFO] Matching DJI_0195.JPG <=> DJI_0108.JPG: 180 OK
+[INFO] Matching DJI_0168.JPG <=> DJI_0100.JPG: 126 OK
+[INFO] Matching DJI_0144.JPG <=> DJI_0134.JPG: 121 OK
+[INFO] Matching DJI_0096.JPG <=> DJI_0131.JPG: 236 OK
+[INFO] Matching DJI_0192.JPG <=> DJI_0068.JPG: 109 OK
+[INFO] Matching DJI_0161.JPG <=> DJI_0158.JPG: 123 OK
+[INFO] Matching DJI_0092.JPG <=> DJI_0091.JPG: 375 OK
+[INFO] Matching DJI_0153.JPG <=> DJI_0097.JPG: 103 OK
+[INFO] Matching DJI_0076.JPG <=> DJI_0111.JPG: 171 OK
+[INFO] Matching DJI_0110.JPG <=> DJI_0108.JPG: 225 OK
+[INFO] Matching DJI_0054.JPG <=> DJI_0133.JPG: 29 OK
+[INFO] Matching DJI_0084.JPG <=> DJI_0086.JPG: 302 OK
+[INFO] Matching DJI_0105.JPG <=> DJI_0193.JPG: 142 OK
+[INFO] Matching DJI_0182.JPG <=> DJI_0081.JPG: 185 OK
+[INFO] Matching DJI_0209.JPG <=> DJI_0069.JPG: 113 OK
+[INFO] Matching DJI_0200.JPG <=> DJI_0224.JPG: 176 OK
+[INFO] Matching DJI_0127.JPG <=> DJI_0172.JPG: 140 OK
+[INFO] Matching DJI_0079.JPG <=> DJI_0078.JPG: 384 OK
+[INFO] Matching DJI_0120.JPG <=> DJI_0197.JPG: 152 OK
+[INFO] Matching DJI_0215.JPG <=> DJI_0209.JPG: 148 OK
+[INFO] Matching DJI_0212.JPG <=> DJI_0215.JPG: 83 OK
+[INFO] Matching DJI_0110.JPG <=> DJI_0075.JPG: 127 OK
+[INFO] Matching DJI_0059.JPG <=> DJI_0155.JPG: 102 OK
+[INFO] Matching DJI_0106.JPG <=> DJI_0080.JPG: 240 OK
+[INFO] Matching DJI_0182.JPG <=> DJI_0181.JPG: 370 OK
+[INFO] Matching DJI_0142.JPG <=> DJI_0099.JPG: 194 OK
+[INFO] Matching DJI_0081.JPG <=> DJI_0105.JPG: 259 OK
+[INFO] Matching DJI_0087.JPG <=> DJI_0089.JPG: 291 OK
+[INFO] Matching DJI_0168.JPG <=> DJI_0153.JPG: 225 OK
+[INFO] Matching DJI_0100.JPG <=> DJI_0151.JPG: 201 OK
+[INFO] Matching DJI_0101.JPG <=> DJI_0171.JPG: 144 OK
+[INFO] Matching DJI_0133.JPG <=> DJI_0146.JPG: 117 OK
+[INFO] Matching DJI_0225.JPG <=> DJI_0073.JPG: 11 NO
+[INFO] Matching DJI_0205.JPG <=> DJI_0219.JPG: 198 OK
+[INFO] Matching DJI_0201.JPG <=> DJI_0109.JPG: 72 OK
+[INFO] Matching DJI_0118.JPG <=> DJI_0109.JPG: 183 OK
+[INFO] Matching DJI_0189.JPG <=> DJI_0187.JPG: 229 OK
+[INFO] Matching DJI_0153.JPG <=> DJI_0140.JPG: 170 OK
+[INFO] Matching DJI_0071.JPG <=> DJI_0073.JPG: 246 OK
+[INFO] Matching DJI_0061.JPG <=> DJI_0059.JPG: 260 OK
+[INFO] Matching DJI_0116.JPG <=> DJI_0111.JPG: 176 OK
+[INFO] Matching DJI_0137.JPG <=> DJI_0055.JPG: 61 OK
+[INFO] Matching DJI_0114.JPG <=> DJI_0113.JPG: 175 OK
+[INFO] Matching DJI_0214.JPG <=> DJI_0074.JPG: 65 OK
+[INFO] Matching DJI_0196.JPG <=> DJI_0105.JPG: 161 OK
+[INFO] Matching DJI_0162.JPG <=> DJI_0183.JPG: 180 OK
+[INFO] Matching DJI_0135.JPG <=> DJI_0136.JPG: 269 OK
+[INFO] Matching DJI_0215.JPG <=> DJI_0074.JPG: 72 OK
+[INFO] Matching DJI_0142.JPG <=> DJI_0098.JPG: 203 OK
+[INFO] Matching DJI_0218.JPG <=> DJI_0213.JPG: 38 OK
+[INFO] Matching DJI_0202.JPG <=> DJI_0221.JPG: 141 OK
+[INFO] Matching DJI_0168.JPG <=> DJI_0152.JPG: 234 OK
+[INFO] Matching DJI_0116.JPG <=> DJI_0114.JPG: 194 OK
+[INFO] Matching DJI_0142.JPG <=> DJI_0091.JPG: 107 OK
+[INFO] Matching DJI_0073.JPG <=> DJI_0074.JPG: 173 OK
+[INFO] Matching DJI_0136.JPG <=> DJI_0059.JPG: 100 OK
+[INFO] Matching DJI_0152.JPG <=> DJI_0099.JPG: 178 OK
+[INFO] Matching DJI_0057.JPG <=> DJI_0154.JPG: 93 OK
+[INFO] Matching DJI_0148.JPG <=> DJI_0225.JPG: 10 NO
+[INFO] Matching DJI_0212.JPG <=> DJI_0135.JPG: 8 NO
+[INFO] Matching DJI_0222.JPG <=> DJI_0223.JPG: 342 OK
+[INFO] Matching DJI_0097.JPG <=> DJI_0129.JPG: 222 OK
+[INFO] Matching DJI_0175.JPG <=> DJI_0199.JPG: 176 OK
+[INFO] Matching DJI_0060.JPG <=> DJI_0157.JPG: 128 OK
+[INFO] Matching DJI_0075.JPG <=> DJI_0074.JPG: 318 OK
+[INFO] Matching DJI_0182.JPG <=> DJI_0080.JPG: 165 OK
+[INFO] Matching DJI_0169.JPG <=> DJI_0126.JPG: 150 OK
+[INFO] Matching DJI_0108.JPG <=> DJI_0204.JPG: 115 OK
+[INFO] Matching DJI_0102.JPG <=> DJI_0168.JPG: 200 OK
+[INFO] Matching DJI_0113.JPG <=> DJI_0111.JPG: 214 OK
+[INFO] Matching DJI_0158.JPG <=> DJI_0061.JPG: 163 OK
+[INFO] Matching DJI_0128.JPG <=> DJI_0148.JPG: 155 OK
+[INFO] Matching DJI_0150.JPG <=> DJI_0100.JPG: 173 OK
+[INFO] Matching DJI_0189.JPG <=> DJI_0065.JPG: 108 OK
+[INFO] Matching DJI_0148.JPG <=> DJI_0134.JPG: 57 OK
+[INFO] Matching DJI_0162.JPG <=> DJI_0160.JPG: 107 OK
+[INFO] Matching DJI_0142.JPG <=> DJI_0089.JPG: 129 OK
+[INFO] Matching DJI_0087.JPG <=> DJI_0156.JPG: 168 OK
+[INFO] Matching DJI_0054.JPG <=> DJI_0137.JPG: 44 OK
+[INFO] Matching DJI_0062.JPG <=> DJI_0165.JPG: 165 OK
+[INFO] Matching DJI_0195.JPG <=> DJI_0193.JPG: 265 OK
+[INFO] Matching DJI_0113.JPG <=> DJI_0216.JPG: 37 OK
+[INFO] Matching DJI_0116.JPG <=> DJI_0118.JPG: 187 OK
+[INFO] Matching DJI_0156.JPG <=> DJI_0086.JPG: 212 OK
+[INFO] Matching DJI_0211.JPG <=> DJI_0214.JPG: 145 OK
+[INFO] Matching DJI_0121.JPG <=> DJI_0119.JPG: 242 OK
+[INFO] Matching DJI_0106.JPG <=> DJI_0175.JPG: 116 OK
+[INFO] Matching DJI_0179.JPG <=> DJI_0085.JPG: 130 OK
+[INFO] Matching DJI_0114.JPG <=> DJI_0115.JPG: 322 OK
+[INFO] Matching DJI_0223.JPG <=> DJI_0074.JPG: 37 OK
+[INFO] Matching DJI_0076.JPG <=> DJI_0206.JPG: 105 OK
+[INFO] Matching DJI_0191.JPG <=> DJI_0078.JPG: 173 OK
+[INFO] Matching DJI_0160.JPG <=> DJI_0212.JPG: 13 NO
+[INFO] Matching DJI_0067.JPG <=> DJI_0209.JPG: 93 OK
+[INFO] Matching DJI_0077.JPG <=> DJI_0192.JPG: 118 OK
+[INFO] Matching DJI_0188.JPG <=> DJI_0211.JPG: 163 OK
+[INFO] Matching DJI_0083.JPG <=> DJI_0178.JPG: 185 OK
+[INFO] Matching DJI_0121.JPG <=> DJI_0199.JPG: 121 OK
+[INFO] Matching DJI_0221.JPG <=> DJI_0073.JPG: 34 OK
+[INFO] Matching DJI_0154.JPG <=> DJI_0140.JPG: 227 OK
+[INFO] Matching DJI_0162.JPG <=> DJI_0063.JPG: 190 OK
+[INFO] Matching DJI_0157.JPG <=> DJI_0163.JPG: 207 OK
+[INFO] Matching DJI_0160.JPG <=> DJI_0185.JPG: 66 OK
+[INFO] Matching DJI_0067.JPG <=> DJI_0188.JPG: 141 OK
+[INFO] Matching DJI_0195.JPG <=> DJI_0118.JPG: 169 OK
+[INFO] Matching DJI_0210.JPG <=> DJI_0215.JPG: 129 OK
+[INFO] Matching DJI_0128.JPG <=> DJI_0097.JPG: 168 OK
+[INFO] Matching DJI_0154.JPG <=> DJI_0153.JPG: 402 OK
+[INFO] Matching DJI_0108.JPG <=> DJI_0119.JPG: 219 OK
+[INFO] Matching DJI_0152.JPG <=> DJI_0089.JPG: 135 OK
+[INFO] Matching DJI_0168.JPG <=> DJI_0180.JPG: 187 OK
+[INFO] Matching DJI_0136.JPG <=> DJI_0057.JPG: 129 OK
+[INFO] Matching DJI_0142.JPG <=> DJI_0088.JPG: 130 OK
+[INFO] Matching DJI_0199.JPG <=> DJI_0173.JPG: 99 OK
+[INFO] Matching DJI_0104.JPG <=> DJI_0084.JPG: 249 OK
+[INFO] Matching DJI_0219.JPG <=> DJI_0075.JPG: 73 OK
+[INFO] Matching DJI_0121.JPG <=> DJI_0197.JPG: 136 OK
+[INFO] Matching DJI_0217.JPG <=> DJI_0214.JPG: 97 OK
+[INFO] Matching DJI_0074.JPG <=> DJI_0111.JPG: 124 OK
+[INFO] Matching DJI_0093.JPG <=> DJI_0056.JPG: 88 OK
+[INFO] Matching DJI_0114.JPG <=> DJI_0213.JPG: 12 NO
+[INFO] Matching DJI_0098.JPG <=> DJI_0150.JPG: 147 OK
+[INFO] Matching DJI_0154.JPG <=> DJI_0152.JPG: 283 OK
+[INFO] Matching DJI_0087.JPG <=> DJI_0100.JPG: 266 OK
+[INFO] Matching DJI_0114.JPG <=> DJI_0216.JPG: 13 NO
+[INFO] Matching DJI_0223.JPG <=> DJI_0221.JPG: 205 OK
+[INFO] Matching DJI_0179.JPG <=> DJI_0081.JPG: 169 OK
+[INFO] Matching DJI_0108.JPG <=> DJI_0201.JPG: 80 OK
+[INFO] Matching DJI_0102.JPG <=> DJI_0170.JPG: 158 OK
+[INFO] Matching DJI_0125.JPG <=> DJI_0172.JPG: 191 OK
+[INFO] Matching DJI_0216.JPG <=> DJI_0219.JPG: 102 OK
+[INFO] Matching DJI_0182.JPG <=> DJI_0066.JPG: 145 OK
+[INFO] Matching DJI_0098.JPG <=> DJI_0151.JPG: 167 OK
+[INFO] Matching DJI_0105.JPG <=> DJI_0194.JPG: 116 OK
+[INFO] Matching DJI_0216.JPG <=> DJI_0217.JPG: 303 OK
+[INFO] Matching DJI_0131.JPG <=> DJI_0129.JPG: 304 OK
+[INFO] Matching DJI_0130.JPG <=> DJI_0095.JPG: 177 OK
+[INFO] Matching DJI_0220.JPG <=> DJI_0077.JPG: 64 OK
+[INFO] Matching DJI_0071.JPG <=> DJI_0213.JPG: 84 OK
+[INFO] Matching DJI_0195.JPG <=> DJI_0202.JPG: 176 OK
+[INFO] Matching DJI_0084.JPG <=> DJI_0182.JPG: 140 OK
+[INFO] Matching DJI_0217.JPG <=> DJI_0075.JPG: 82 OK
+[INFO] Matching DJI_0079.JPG <=> DJI_0205.JPG: 104 OK
+[INFO] Matching DJI_0122.JPG <=> DJI_0176.JPG: 175 OK
+[INFO] Matching DJI_0095.JPG <=> DJI_0097.JPG: 262 OK
+[INFO] Matching DJI_0165.JPG <=> DJI_0155.JPG: 251 OK
+[INFO] Matching DJI_0131.JPG <=> DJI_0147.JPG: 154 OK
+[INFO] Matching DJI_0195.JPG <=> DJI_0106.JPG: 182 OK
+[INFO] Matching DJI_0070.JPG <=> DJI_0214.JPG: 75 OK
+[INFO] Matching DJI_0084.JPG <=> DJI_0103.JPG: 289 OK
+[INFO] Matching DJI_0207.JPG <=> DJI_0208.JPG: 361 OK
+[INFO] Matching DJI_0101.JPG <=> DJI_0169.JPG: 156 OK
+[INFO] Matching DJI_0137.JPG <=> DJI_0158.JPG: 109 OK
+[INFO] Matching DJI_0060.JPG <=> DJI_0159.JPG: 133 OK
+[INFO] Matching DJI_0054.JPG <=> DJI_0056.JPG: 167 OK
+[INFO] Matching DJI_0087.JPG <=> DJI_0152.JPG: 144 OK
+[INFO] Matching DJI_0129.JPG <=> DJI_0149.JPG: 153 OK
+[INFO] Matching DJI_0116.JPG <=> DJI_0203.JPG: 172 OK
+[INFO] Matching DJI_0178.JPG <=> DJI_0107.JPG: 176 OK
+[INFO] Matching DJI_0141.JPG <=> DJI_0097.JPG: 186 OK
+[INFO] Matching DJI_0185.JPG <=> DJI_0187.JPG: 174 OK
+[INFO] Matching DJI_0193.JPG <=> DJI_0109.JPG: 166 OK
+[INFO] Matching DJI_0180.JPG <=> DJI_0081.JPG: 195 OK
+[INFO] Matching DJI_0137.JPG <=> DJI_0138.JPG: 324 OK
+[INFO] Matching DJI_0188.JPG <=> DJI_0069.JPG: 172 OK
+[INFO] Matching DJI_0086.JPG <=> DJI_0100.JPG: 256 OK
+[INFO] Matching DJI_0106.JPG <=> DJI_0082.JPG: 216 OK
+[INFO] Matching DJI_0130.JPG <=> DJI_0132.JPG: 281 OK
+[INFO] Matching DJI_0067.JPG <=> DJI_0069.JPG: 245 OK
+[INFO] Matching DJI_0079.JPG <=> DJI_0208.JPG: 101 OK
+[INFO] Matching DJI_0172.JPG <=> DJI_0171.JPG: 368 OK
+[INFO] Matching DJI_0180.JPG <=> DJI_0181.JPG: 386 OK
+[INFO] Matching DJI_0220.JPG <=> DJI_0219.JPG: 301 OK
+[INFO] Matching DJI_0179.JPG <=> DJI_0080.JPG: 156 OK
+[INFO] Matching DJI_0220.JPG <=> DJI_0217.JPG: 122 OK
+[INFO] Matching DJI_0216.JPG <=> DJI_0218.JPG: 167 OK
+[INFO] Matching DJI_0062.JPG <=> DJI_0064.JPG: 252 OK
+[INFO] Matching DJI_0098.JPG <=> DJI_0128.JPG: 228 OK
+[INFO] Matching DJI_0087.JPG <=> DJI_0168.JPG: 117 OK
+[INFO] Matching DJI_0180.JPG <=> DJI_0192.JPG: 249 OK
+[INFO] Matching DJI_0084.JPG <=> DJI_0082.JPG: 295 OK
+[INFO] Matching DJI_0214.JPG <=> DJI_0073.JPG: 131 OK
+[INFO] Matching DJI_0070.JPG <=> DJI_0075.JPG: 139 OK
+[INFO] Matching DJI_0164.JPG <=> DJI_0061.JPG: 152 OK
+[INFO] Matching DJI_0195.JPG <=> DJI_0203.JPG: 211 OK
+[INFO] Matching DJI_0171.JPG <=> DJI_0123.JPG: 195 OK
+[INFO] Matching DJI_0082.JPG <=> DJI_0193.JPG: 145 OK
+[INFO] Matching DJI_0185.JPG <=> DJI_0186.JPG: 455 OK
+[INFO] Matching DJI_0157.JPG <=> DJI_0058.JPG: 95 OK
+[INFO] Matching DJI_0168.JPG <=> DJI_0166.JPG: 281 OK
+[INFO] Matching DJI_0094.JPG <=> DJI_0096.JPG: 234 OK
+[INFO] Matching DJI_0071.JPG <=> DJI_0070.JPG: 342 OK
+[INFO] Matching DJI_0163.JPG <=> DJI_0061.JPG: 129 OK
+[INFO] Matching DJI_0110.JPG <=> DJI_0203.JPG: 117 OK
+[INFO] Matching DJI_0157.JPG <=> DJI_0137.JPG: 220 OK
+[INFO] Matching DJI_0138.JPG <=> DJI_0091.JPG: 108 OK
+[INFO] Matching DJI_0097.JPG <=> DJI_0099.JPG: 255 OK
+[INFO] Matching DJI_0179.JPG <=> DJI_0195.JPG: 189 OK
+[INFO] Matching DJI_0202.JPG <=> DJI_0223.JPG: 194 OK
+[INFO] Matching DJI_0090.JPG <=> DJI_0091.JPG: 365 OK
+[INFO] Matching DJI_0161.JPG <=> DJI_0160.JPG: 135 OK
+[INFO] Matching DJI_0143.JPG <=> DJI_0144.JPG: 421 OK
+[INFO] Matching DJI_0156.JPG <=> DJI_0059.JPG: 111 OK
+[INFO] Matching DJI_0145.JPG <=> DJI_0144.JPG: 406 OK
+[INFO] Matching DJI_0189.JPG <=> DJI_0211.JPG: 153 OK
+[INFO] Matching DJI_0066.JPG <=> DJI_0185.JPG: 153 OK
+[INFO] Matching DJI_0133.JPG <=> DJI_0173.JPG: 41 OK
+[INFO] Matching DJI_0212.JPG <=> DJI_0071.JPG: 140 OK
+[INFO] Matching DJI_0143.JPG <=> DJI_0131.JPG: 166 OK
+[INFO] Matching DJI_0107.JPG <=> DJI_0120.JPG: 237 OK
+[INFO] Matching DJI_0189.JPG <=> DJI_0188.JPG: 366 OK
+[INFO] Matching DJI_0146.JPG <=> DJI_0134.JPG: 115 OK
+[INFO] Matching DJI_0179.JPG <=> DJI_0104.JPG: 204 OK
+[INFO] Matching DJI_0137.JPG <=> DJI_0056.JPG: 104 OK
+[INFO] Matching DJI_0192.JPG <=> DJI_0067.JPG: 118 OK
+[INFO] Matching DJI_0087.JPG <=> DJI_0155.JPG: 171 OK
+[INFO] Matching DJI_0175.JPG <=> DJI_0170.JPG: 183 OK
+[INFO] Matching DJI_0152.JPG <=> DJI_0100.JPG: 204 OK
+[INFO] Matching DJI_0150.JPG <=> DJI_0127.JPG: 208 OK
+[INFO] Matching DJI_0077.JPG <=> DJI_0207.JPG: 136 OK
+[INFO] Matching DJI_0101.JPG <=> DJI_0125.JPG: 236 OK
+[INFO] Matching DJI_0130.JPG <=> DJI_0128.JPG: 268 OK
+[INFO] Matching DJI_0076.JPG <=> DJI_0074.JPG: 220 OK
+[INFO] Matching DJI_0093.JPG <=> DJI_0091.JPG: 242 OK
+[INFO] Matching DJI_0144.JPG <=> DJI_0146.JPG: 277 OK
+[INFO] Matching DJI_0202.JPG <=> DJI_0115.JPG: 189 OK
+[INFO] Matching DJI_0065.JPG <=> DJI_0181.JPG: 164 OK
+[INFO] Matching DJI_0204.JPG <=> DJI_0109.JPG: 121 OK
+[INFO] Matching DJI_0212.JPG <=> DJI_0213.JPG: 176 OK
+[INFO] Matching DJI_0100.JPG <=> DJI_0171.JPG: 133 OK
+[INFO] Matching DJI_0202.JPG <=> DJI_0196.JPG: 218 OK
+[INFO] Matching DJI_0066.JPG <=> DJI_0181.JPG: 151 OK
+[INFO] Matching DJI_0177.JPG <=> DJI_0170.JPG: 203 OK
+[INFO] Matching DJI_0182.JPG <=> DJI_0190.JPG: 221 OK
+[INFO] Matching DJI_0182.JPG <=> DJI_0082.JPG: 191 OK
+[INFO] Matching DJI_0104.JPG <=> DJI_0170.JPG: 133 OK
+[INFO] Matching DJI_0138.JPG <=> DJI_0089.JPG: 184 OK
+[INFO] Matching DJI_0148.JPG <=> DJI_0149.JPG: 352 OK
+[INFO] Matching DJI_0153.JPG <=> DJI_0101.JPG: 251 OK
+[INFO] Matching DJI_0180.JPG <=> DJI_0080.JPG: 176 OK
+[INFO] Matching DJI_0054.JPG <=> DJI_0136.JPG: 34 OK
+[INFO] Matching DJI_0167.JPG <=> DJI_0179.JPG: 279 OK
+[INFO] Matching DJI_0090.JPG <=> DJI_0089.JPG: 374 OK
+[INFO] Matching DJI_0129.JPG <=> DJI_0127.JPG: 292 OK
+[INFO] Matching DJI_0096.JPG <=> DJI_0098.JPG: 248 OK
+[INFO] Matching DJI_0087.JPG <=> DJI_0165.JPG: 101 OK
+[INFO] Matching DJI_0216.JPG <=> DJI_0076.JPG: 75 OK
+[INFO] Matching DJI_0156.JPG <=> DJI_0089.JPG: 117 OK
+[INFO] Matching DJI_0153.JPG <=> DJI_0086.JPG: 175 OK
+[INFO] Matching DJI_0150.JPG <=> DJI_0129.JPG: 161 OK
+[INFO] Matching DJI_0220.JPG <=> DJI_0218.JPG: 205 OK
+[INFO] Matching DJI_0223.JPG <=> DJI_0073.JPG: 26 NO
+[INFO] Matching DJI_0096.JPG <=> DJI_0091.JPG: 230 OK
+[INFO] Matching DJI_0107.JPG <=> DJI_0079.JPG: 233 OK
+[INFO] Matching DJI_0160.JPG <=> DJI_0159.JPG: 420 OK
+[INFO] Matching DJI_0145.JPG <=> DJI_0146.JPG: 407 OK
+[INFO] Matching DJI_0175.JPG <=> DJI_0174.JPG: 319 OK
+[INFO] Matching DJI_0157.JPG <=> DJI_0158.JPG: 283 OK
+[INFO] Matching DJI_0102.JPG <=> DJI_0178.JPG: 146 OK
+[INFO] Matching DJI_0097.JPG <=> DJI_0089.JPG: 207 OK
+[INFO] Matching DJI_0180.JPG <=> DJI_0104.JPG: 158 OK
+[INFO] Matching DJI_0202.JPG <=> DJI_0111.JPG: 115 OK
+[INFO] Matching DJI_0162.JPG <=> DJI_0186.JPG: 147 OK
+[INFO] Matching DJI_0139.JPG <=> DJI_0091.JPG: 129 OK
+[INFO] Matching DJI_0084.JPG <=> DJI_0083.JPG: 441 OK
+[INFO] Matching DJI_0177.JPG <=> DJI_0106.JPG: 204 OK
+[INFO] Matching DJI_0209.JPG <=> DJI_0070.JPG: 123 OK
+[INFO] Matching DJI_0096.JPG <=> DJI_0089.JPG: 146 OK
+[INFO] Matching DJI_0179.JPG <=> DJI_0177.JPG: 265 OK
+[INFO] Matching DJI_0065.JPG <=> DJI_0080.JPG: 191 OK
+[INFO] Matching DJI_0094.JPG <=> DJI_0145.JPG: 117 OK
+[INFO] Matching DJI_0090.JPG <=> DJI_0057.JPG: 192 OK
+[INFO] Matching DJI_0173.JPG <=> DJI_0126.JPG: 138 OK
+[INFO] Matching DJI_0130.JPG <=> DJI_0148.JPG: 102 OK
+[INFO] Matching DJI_0131.JPG <=> DJI_0130.JPG: 454 OK
+[INFO] Matching DJI_0117.JPG <=> DJI_0119.JPG: 193 OK
+[INFO] Matching DJI_0066.JPG <=> DJI_0080.JPG: 256 OK
+[INFO] Matching DJI_0156.JPG <=> DJI_0057.JPG: 94 OK
+[INFO] Matching DJI_0106.JPG <=> DJI_0197.JPG: 122 OK
+[INFO] Matching DJI_0090.JPG <=> DJI_0088.JPG: 259 OK
+[INFO] Matching DJI_0137.JPG <=> DJI_0136.JPG: 288 OK
+[INFO] Matching DJI_0184.JPG <=> DJI_0188.JPG: 197 OK
+[INFO] Matching DJI_0205.JPG <=> DJI_0204.JPG: 339 OK
+[INFO] Matching DJI_0094.JPG <=> DJI_0095.JPG: 371 OK
+[INFO] Matching DJI_0102.JPG <=> DJI_0123.JPG: 203 OK
+[INFO] Matching DJI_0220.JPG <=> DJI_0076.JPG: 59 OK
+[INFO] Matching DJI_0143.JPG <=> DJI_0142.JPG: 380 OK
+[INFO] Matching DJI_0192.JPG <=> DJI_0193.JPG: 375 OK
+[INFO] Matching DJI_0154.JPG <=> DJI_0166.JPG: 256 OK
+[INFO] Matching DJI_0088.JPG <=> DJI_0057.JPG: 157 OK
+[INFO] Matching DJI_0139.JPG <=> DJI_0089.JPG: 181 OK
+[INFO] Matching DJI_0093.JPG <=> DJI_0134.JPG: 130 OK
+[INFO] Matching DJI_0148.JPG <=> DJI_0146.JPG: 263 OK
+[INFO] Matching DJI_0128.JPG <=> DJI_0129.JPG: 431 OK
+[INFO] Matching DJI_0121.JPG <=> DJI_0106.JPG: 266 OK
+[INFO] Matching DJI_0165.JPG <=> DJI_0064.JPG: 169 OK
+[INFO] Matching DJI_0058.JPG <=> DJI_0139.JPG: 110 OK
+[INFO] Matching DJI_0082.JPG <=> DJI_0181.JPG: 220 OK
+[INFO] Matching DJI_0116.JPG <=> DJI_0221.JPG: 106 OK
+[INFO] Matching DJI_0182.JPG <=> DJI_0083.JPG: 153 OK
+[INFO] Matching DJI_0189.JPG <=> DJI_0069.JPG: 159 OK
+[INFO] Matching DJI_0170.JPG <=> DJI_0126.JPG: 154 OK
+[INFO] Matching DJI_0154.JPG <=> DJI_0086.JPG: 185 OK
+[INFO] Matching DJI_0135.JPG <=> DJI_0187.JPG: 7 NO
+[INFO] Matching DJI_0071.JPG <=> DJI_0072.JPG: 374 OK
+[INFO] Matching DJI_0200.JPG <=> DJI_0174.JPG: 86 OK
+[INFO] Matching DJI_0148.JPG <=> DJI_0126.JPG: 161 OK
+[INFO] Matching DJI_0162.JPG <=> DJI_0184.JPG: 221 OK
+[INFO] Matching DJI_0088.JPG <=> DJI_0156.JPG: 136 OK
+[INFO] Matching DJI_0063.JPG <=> DJI_0064.JPG: 402 OK
+[INFO] Matching DJI_0080.JPG <=> DJI_0190.JPG: 177 OK
+[INFO] Matching DJI_0067.JPG <=> DJI_0078.JPG: 184 OK
+[INFO] Matching DJI_0098.JPG <=> DJI_0153.JPG: 138 OK
+[INFO] Matching DJI_0210.JPG <=> DJI_0213.JPG: 111 OK
+[INFO] Matching DJI_0168.JPG <=> DJI_0177.JPG: 204 OK
+[INFO] Matching DJI_0167.JPG <=> DJI_0154.JPG: 225 OK
+[INFO] Matching DJI_0148.JPG <=> DJI_0174.JPG: 121 OK
+[INFO] Matching DJI_0103.JPG <=> DJI_0105.JPG: 277 OK
+[INFO] Matching DJI_0064.JPG <=> DJI_0183.JPG: 185 OK
+[INFO] Matching DJI_0094.JPG <=> DJI_0132.JPG: 234 OK
+[INFO] Matching DJI_0112.JPG <=> DJI_0219.JPG: 112 OK
+[INFO] Matching DJI_0148.JPG <=> DJI_0172.JPG: 244 OK
+[INFO] Matching DJI_0092.JPG <=> DJI_0142.JPG: 99 OK
+[INFO] Matching DJI_0135.JPG <=> DJI_0186.JPG: 24 NO
+[INFO] Matching DJI_0203.JPG <=> DJI_0109.JPG: 110 OK
+[INFO] Matching DJI_0164.JPG <=> DJI_0087.JPG: 106 OK
+[INFO] Matching DJI_0118.JPG <=> DJI_0120.JPG: 224 OK
+[INFO] Matching DJI_0078.JPG <=> DJI_0206.JPG: 117 OK
+[INFO] Matching DJI_0139.JPG <=> DJI_0088.JPG: 175 OK
+[INFO] Matching DJI_0071.JPG <=> DJI_0209.JPG: 146 OK
+[INFO] Matching DJI_0113.JPG <=> DJI_0221.JPG: 105 OK
+[INFO] Matching DJI_0079.JPG <=> DJI_0068.JPG: 243 OK
+[INFO] Matching DJI_0114.JPG <=> DJI_0074.JPG: 66 OK
+[INFO] Matching DJI_0098.JPG <=> DJI_0152.JPG: 170 OK
+[INFO] Matching DJI_0068.JPG <=> DJI_0189.JPG: 166 OK
+[INFO] Matching DJI_0117.JPG <=> DJI_0115.JPG: 201 OK
+[INFO] Matching DJI_0082.JPG <=> DJI_0080.JPG: 269 OK
+[INFO] Matching DJI_0216.JPG <=> DJI_0215.JPG: 292 OK
+[INFO] Matching DJI_0225.JPG <=> DJI_0117.JPG: 57 OK
+[INFO] Matching DJI_0176.JPG <=> DJI_0103.JPG: 146 OK
+[INFO] Matching DJI_0102.JPG <=> DJI_0151.JPG: 181 OK
+[INFO] Matching DJI_0162.JPG <=> DJI_0158.JPG: 183 OK
+[INFO] Matching DJI_0107.JPG <=> DJI_0082.JPG: 165 OK
+[INFO] Matching DJI_0179.JPG <=> DJI_0082.JPG: 181 OK
+[INFO] Matching DJI_0068.JPG <=> DJI_0066.JPG: 232 OK
+[INFO] Matching DJI_0164.JPG <=> DJI_0162.JPG: 229 OK
+[INFO] Matching DJI_0106.JPG <=> DJI_0193.JPG: 151 OK
+[INFO] Matching DJI_0175.JPG <=> DJI_0123.JPG: 177 OK
+[INFO] Matching DJI_0099.JPG <=> DJI_0089.JPG: 220 OK
+[INFO] Matching DJI_0157.JPG <=> DJI_0136.JPG: 133 OK
+[INFO] Matching DJI_0163.JPG <=> DJI_0162.JPG: 370 OK
+[INFO] Matching DJI_0150.JPG <=> DJI_0130.JPG: 138 OK
+[INFO] Matching DJI_0167.JPG <=> DJI_0085.JPG: 183 OK
+[INFO] Matching DJI_0209.JPG <=> DJI_0072.JPG: 129 OK
+[INFO] Matching DJI_0088.JPG <=> DJI_0140.JPG: 154 OK
+[INFO] Matching DJI_0177.JPG <=> DJI_0123.JPG: 178 OK
+[INFO] Matching DJI_0161.JPG <=> DJI_0187.JPG: 66 OK
+[INFO] Matching DJI_0104.JPG <=> DJI_0123.JPG: 261 OK
+[INFO] Matching DJI_0060.JPG <=> DJI_0163.JPG: 85 OK
+[INFO] Matching DJI_0164.JPG <=> DJI_0155.JPG: 213 OK
+[INFO] Matching DJI_0205.JPG <=> DJI_0108.JPG: 110 OK
+[INFO] Matching DJI_0077.JPG <=> DJI_0078.JPG: 337 OK
+[INFO] Matching DJI_0178.JPG <=> DJI_0194.JPG: 212 OK
+[INFO] Matching DJI_0192.JPG <=> DJI_0181.JPG: 224 OK
+[INFO] Matching DJI_0088.JPG <=> DJI_0153.JPG: 133 OK
+[INFO] Matching DJI_0091.JPG <=> DJI_0055.JPG: 151 OK
+[INFO] Matching DJI_0141.JPG <=> DJI_0139.JPG: 224 OK
+[INFO] Matching DJI_0150.JPG <=> DJI_0099.JPG: 163 OK
+[INFO] Matching DJI_0205.JPG <=> DJI_0075.JPG: 94 OK
+[INFO] Matching DJI_0131.JPG <=> DJI_0134.JPG: 285 OK
+[INFO] Matching DJI_0114.JPG <=> DJI_0221.JPG: 153 OK
+[INFO] Matching DJI_0090.JPG <=> DJI_0152.JPG: 114 OK
+[INFO] Matching DJI_0122.JPG <=> DJI_0124.JPG: 310 OK
+[INFO] Matching DJI_0172.JPG <=> DJI_0124.JPG: 204 OK
+[INFO] Matching DJI_0164.JPG <=> DJI_0165.JPG: 374 OK
+[INFO] Matching DJI_0081.JPG <=> DJI_0066.JPG: 261 OK
+[INFO] Matching DJI_0161.JPG <=> DJI_0186.JPG: 199 OK
+[INFO] Matching DJI_0220.JPG <=> DJI_0110.JPG: 73 OK
+[INFO] Matching DJI_0196.JPG <=> DJI_0175.JPG: 174 OK
+[INFO] Matching DJI_0157.JPG <=> DJI_0059.JPG: 112 OK
+[INFO] Matching DJI_0191.JPG <=> DJI_0079.JPG: 178 OK
+[INFO] Matching DJI_0078.JPG <=> DJI_0194.JPG: 123 OK
+[INFO] Matching DJI_0212.JPG <=> DJI_0209.JPG: 190 OK
+[INFO] Matching DJI_0215.JPG <=> DJI_0217.JPG: 166 OK
+[INFO] Matching DJI_0191.JPG <=> DJI_0068.JPG: 97 OK
+[INFO] Matching DJI_0060.JPG <=> DJI_0154.JPG: 97 OK
+[INFO] Matching DJI_0221.JPG <=> DJI_0117.JPG: 86 OK
+[INFO] Matching DJI_0207.JPG <=> DJI_0190.JPG: 179 OK
+[INFO] Matching DJI_0212.JPG <=> DJI_0188.JPG: 149 OK
+[INFO] Matching DJI_0170.JPG <=> DJI_0123.JPG: 209 OK
+[INFO] Matching DJI_0221.JPG <=> DJI_0074.JPG: 61 OK
+[INFO] Matching DJI_0222.JPG <=> DJI_0224.JPG: 205 OK
+[INFO] Matching DJI_0058.JPG <=> DJI_0159.JPG: 79 OK
+[INFO] Matching DJI_0192.JPG <=> DJI_0080.JPG: 172 OK
+[INFO] Matching DJI_0144.JPG <=> DJI_0151.JPG: 259 OK
+[INFO] Matching DJI_0179.JPG <=> DJI_0083.JPG: 202 OK
+[INFO] Matching DJI_0145.JPG <=> DJI_0095.JPG: 131 OK
+[INFO] Matching DJI_0164.JPG <=> DJI_0062.JPG: 189 OK
+[INFO] Matching DJI_0138.JPG <=> DJI_0155.JPG: 181 OK
+[INFO] Matching DJI_0201.JPG <=> DJI_0224.JPG: 156 OK
+[INFO] Matching DJI_0122.JPG <=> DJI_0175.JPG: 172 OK
+[INFO] Matching DJI_0163.JPG <=> DJI_0062.JPG: 162 OK
+[INFO] Matching DJI_0070.JPG <=> DJI_0211.JPG: 131 OK
+[INFO] Matching DJI_0065.JPG <=> DJI_0190.JPG: 130 OK
+[INFO] Matching DJI_0156.JPG <=> DJI_0155.JPG: 381 OK
+[INFO] Matching DJI_0167.JPG <=> DJI_0169.JPG: 274 OK
+[INFO] Matching DJI_0066.JPG <=> DJI_0190.JPG: 130 OK
+[INFO] Matching DJI_0113.JPG <=> DJI_0073.JPG: 74 OK
+[INFO] Matching DJI_0102.JPG <=> DJI_0105.JPG: 200 OK
+[INFO] Matching DJI_0182.JPG <=> DJI_0065.JPG: 155 OK
+[INFO] Matching DJI_0145.JPG <=> DJI_0150.JPG: 235 OK
+[INFO] Matching DJI_0211.JPG <=> DJI_0069.JPG: 112 OK
+[INFO] Matching DJI_0107.JPG <=> DJI_0197.JPG: 112 OK
+[INFO] Matching DJI_0068.JPG <=> DJI_0190.JPG: 135 OK
+[INFO] Matching DJI_0225.JPG <=> DJI_0224.JPG: 427 OK
+[INFO] Matching DJI_0220.JPG <=> DJI_0204.JPG: 175 OK
+[INFO] Matching DJI_0167.JPG <=> DJI_0101.JPG: 180 OK
+[INFO] Matching DJI_0126.JPG <=> DJI_0149.JPG: 189 OK
+[INFO] Matching DJI_0205.JPG <=> DJI_0193.JPG: 212 OK
+[INFO] Matching DJI_0193.JPG <=> DJI_0080.JPG: 147 OK
+[INFO] Matching DJI_0077.JPG <=> DJI_0111.JPG: 148 OK
+[INFO] Matching DJI_0209.JPG <=> DJI_0068.JPG: 104 OK
+[INFO] Matching DJI_0119.JPG <=> DJI_0200.JPG: 94 OK
+[INFO] Matching DJI_0120.JPG <=> DJI_0119.JPG: 352 OK
+[INFO] Matching DJI_0169.JPG <=> DJI_0171.JPG: 242 OK
+[INFO] Matching DJI_0101.JPG <=> DJI_0100.JPG: 437 OK
+[INFO] Matching DJI_0107.JPG <=> DJI_0108.JPG: 389 OK
+[INFO] Matching DJI_0060.JPG <=> DJI_0085.JPG: 195 OK
+[INFO] Matching DJI_0154.JPG <=> DJI_0089.JPG: 121 OK
+[INFO] Matching DJI_0179.JPG <=> DJI_0107.JPG: 146 OK
+[INFO] Matching DJI_0116.JPG <=> DJI_0223.JPG: 109 OK
+[INFO] Matching DJI_0179.JPG <=> DJI_0084.JPG: 183 OK
+[INFO] Matching DJI_0195.JPG <=> DJI_0201.JPG: 135 OK
+[INFO] Matching DJI_0098.JPG <=> DJI_0129.JPG: 240 OK
+[INFO] Matching DJI_0176.JPG <=> DJI_0197.JPG: 209 OK
+[INFO] Matching DJI_0083.JPG <=> DJI_0085.JPG: 309 OK
+[INFO] Matching DJI_0057.JPG <=> DJI_0140.JPG: 90 OK
+[INFO] Matching DJI_0110.JPG <=> DJI_0201.JPG: 70 OK
+[INFO] Matching DJI_0157.JPG <=> DJI_0161.JPG: 83 OK
+[INFO] Matching DJI_0202.JPG <=> DJI_0117.JPG: 157 OK
+[INFO] Matching DJI_0167.JPG <=> DJI_0178.JPG: 222 OK
+[INFO] Matching DJI_0099.JPG <=> DJI_0100.JPG: 447 OK
+[INFO] Matching DJI_0119.JPG <=> DJI_0197.JPG: 164 OK
+[INFO] Matching DJI_0097.JPG <=> DJI_0144.JPG: 162 OK
+[INFO] Matching DJI_0127.JPG <=> DJI_0126.JPG: 399 OK
+[INFO] Matching DJI_0167.JPG <=> DJI_0102.JPG: 200 OK
+[INFO] Matching DJI_0191.JPG <=> DJI_0183.JPG: 157 OK
+[INFO] Matching DJI_0198.JPG <=> DJI_0173.JPG: 92 OK
+[INFO] Matching DJI_0081.JPG <=> DJI_0082.JPG: 390 OK
+[INFO] Matching DJI_0067.JPG <=> DJI_0208.JPG: 97 OK
+[INFO] Matching DJI_0096.JPG <=> DJI_0144.JPG: 135 OK
+[INFO] Matching DJI_0212.JPG <=> DJI_0159.JPG: 14 NO
+[INFO] Matching DJI_0139.JPG <=> DJI_0155.JPG: 205 OK
+[INFO] Matching DJI_0203.JPG <=> DJI_0205.JPG: 234 OK
+[INFO] Matching DJI_0195.JPG <=> DJI_0107.JPG: 196 OK
+[INFO] Matching DJI_0120.JPG <=> DJI_0201.JPG: 97 OK
+[INFO] Matching DJI_0070.JPG <=> DJI_0207.JPG: 96 OK
+[INFO] Matching DJI_0170.JPG <=> DJI_0151.JPG: 196 OK
+[INFO] Matching DJI_0078.JPG <=> DJI_0068.JPG: 223 OK
+[INFO] Matching DJI_0210.JPG <=> DJI_0209.JPG: 335 OK
+[INFO] Matching DJI_0114.JPG <=> DJI_0073.JPG: 33 OK
+[INFO] Matching DJI_0130.JPG <=> DJI_0129.JPG: 399 OK
+[INFO] Matching DJI_0174.JPG <=> DJI_0124.JPG: 127 OK
+[INFO] Matching DJI_0160.JPG <=> DJI_0187.JPG: 30 OK
+[INFO] Matching DJI_0140.JPG <=> DJI_0091.JPG: 128 OK
+[INFO] Matching DJI_0141.JPG <=> DJI_0095.JPG: 94 OK
+[INFO] Matching DJI_0158.JPG <=> DJI_0159.JPG: 289 OK
+[INFO] Matching DJI_0180.JPG <=> DJI_0179.JPG: 358 OK
+[INFO] Matching DJI_0168.JPG <=> DJI_0179.JPG: 221 OK
+[INFO] Matching DJI_0210.JPG <=> DJI_0211.JPG: 345 OK
+[INFO] Matching DJI_0188.JPG <=> DJI_0185.JPG: 181 OK
+[INFO] Matching DJI_0216.JPG <=> DJI_0075.JPG: 90 OK
+[INFO] Matching DJI_0145.JPG <=> DJI_0128.JPG: 230 OK
+[INFO] Matching DJI_0195.JPG <=> DJI_0196.JPG: 381 OK
+[INFO] Matching DJI_0210.JPG <=> DJI_0188.JPG: 169 OK
+[INFO] Matching DJI_0110.JPG <=> DJI_0115.JPG: 120 OK
+[INFO] Matching DJI_0180.JPG <=> DJI_0084.JPG: 168 OK
+[INFO] Matching DJI_0190.JPG <=> DJI_0183.JPG: 200 OK
+[INFO] Matching DJI_0153.JPG <=> DJI_0100.JPG: 215 OK
+[INFO] Matching DJI_0168.JPG <=> DJI_0084.JPG: 171 OK
+[INFO] Matching DJI_0205.JPG <=> DJI_0206.JPG: 362 OK
+[INFO] Matching DJI_0187.JPG <=> DJI_0186.JPG: 191 OK
+[INFO] Matching DJI_0164.JPG <=> DJI_0064.JPG: 174 OK
+[INFO] Matching DJI_0111.JPG <=> DJI_0201.JPG: 84 OK
+[INFO] Matching DJI_0164.JPG <=> DJI_0157.JPG: 196 OK
+[INFO] Matching DJI_0192.JPG <=> DJI_0207.JPG: 190 OK
+[INFO] Matching DJI_0201.JPG <=> DJI_0119.JPG: 112 OK
+[INFO] Matching DJI_0163.JPG <=> DJI_0064.JPG: 185 OK
+[INFO] Matching DJI_0118.JPG <=> DJI_0119.JPG: 318 OK
+[INFO] Matching DJI_0160.JPG <=> DJI_0186.JPG: 70 OK
+[INFO] Matching DJI_0095.JPG <=> DJI_0132.JPG: 255 OK
+[INFO] Matching DJI_0140.JPG <=> DJI_0089.JPG: 156 OK
+[INFO] Matching DJI_0087.JPG <=> DJI_0061.JPG: 200 OK
+[INFO] Matching DJI_0057.JPG <=> DJI_0055.JPG: 205 OK
+[INFO] Matching DJI_0207.JPG <=> DJI_0075.JPG: 146 OK
+[INFO] Matching DJI_0090.JPG <=> DJI_0142.JPG: 135 OK
+[INFO] Matching DJI_0118.JPG <=> DJI_0199.JPG: 112 OK
+[INFO] Matching DJI_0120.JPG <=> DJI_0196.JPG: 182 OK
+[INFO] Matching DJI_0102.JPG <=> DJI_0176.JPG: 125 OK
+[INFO] Matching DJI_0083.JPG <=> DJI_0181.JPG: 193 OK
+[INFO] Matching DJI_0147.JPG <=> DJI_0145.JPG: 347 OK
+[INFO] Matching DJI_0107.JPG <=> DJI_0193.JPG: 166 OK
+[INFO] Matching DJI_0104.JPG <=> DJI_0105.JPG: 389 OK
+[INFO] Matching DJI_0112.JPG <=> DJI_0110.JPG: 186 OK
+[INFO] Matching DJI_0077.JPG <=> DJI_0206.JPG: 111 OK
+[INFO] Matching DJI_0179.JPG <=> DJI_0193.JPG: 231 OK
+[INFO] Matching DJI_0060.JPG <=> DJI_0158.JPG: 118 OK
+[INFO] Matching DJI_0078.JPG <=> DJI_0069.JPG: 242 OK
+[INFO] Matching DJI_0177.JPG <=> DJI_0122.JPG: 187 OK
+[INFO] Matching DJI_0201.JPG <=> DJI_0200.JPG: 321 OK
+[INFO] Matching DJI_0118.JPG <=> DJI_0200.JPG: 93 OK
+[INFO] Matching DJI_0104.JPG <=> DJI_0122.JPG: 242 OK
+[INFO] Matching DJI_0079.JPG <=> DJI_0108.JPG: 241 OK
+[INFO] Matching DJI_0093.JPG <=> DJI_0142.JPG: 88 OK
+[INFO] Matching DJI_0216.JPG <=> DJI_0071.JPG: 71 OK
+[INFO] Matching DJI_0199.JPG <=> DJI_0117.JPG: 115 OK
+[INFO] Matching DJI_0110.JPG <=> DJI_0111.JPG: 337 OK
+[INFO] Matching DJI_0101.JPG <=> DJI_0149.JPG: 125 OK
+[INFO] Matching DJI_0196.JPG <=> DJI_0109.JPG: 130 OK
+[INFO] Matching DJI_0060.JPG <=> DJI_0086.JPG: 221 OK
+[INFO] Matching DJI_0111.JPG <=> DJI_0115.JPG: 164 OK
+[INFO] Matching DJI_0118.JPG <=> DJI_0201.JPG: 114 OK
+[INFO] Matching DJI_0225.JPG <=> DJI_0200.JPG: 193 OK
+[INFO] Matching DJI_0220.JPG <=> DJI_0075.JPG: 60 OK
+[INFO] Matching DJI_0138.JPG <=> DJI_0139.JPG: 347 OK
+[INFO] Matching DJI_0145.JPG <=> DJI_0148.JPG: 212 OK
+[INFO] Matching DJI_0160.JPG <=> DJI_0058.JPG: 72 OK
+[INFO] Matching DJI_0201.JPG <=> DJI_0197.JPG: 215 OK
+[INFO] Matching DJI_0216.JPG <=> DJI_0213.JPG: 109 OK
+[INFO] Matching DJI_0118.JPG <=> DJI_0197.JPG: 170 OK
+[INFO] Matching DJI_0113.JPG <=> DJI_0213.JPG: 18 NO
+[INFO] Matching DJI_0102.JPG <=> DJI_0171.JPG: 151 OK
+[INFO] Matching DJI_0173.JPG <=> DJI_0148.JPG: 260 OK
+[INFO] Matching DJI_0076.JPG <=> DJI_0205.JPG: 97 OK
+[INFO] Matching DJI_0208.JPG <=> DJI_0206.JPG: 221 OK
+[INFO] Matching DJI_0131.JPG <=> DJI_0144.JPG: 163 OK
+[INFO] Matching DJI_0071.JPG <=> DJI_0214.JPG: 90 OK
+[INFO] Matching DJI_0162.JPG <=> DJI_0161.JPG: 321 OK
+[INFO] Matching DJI_0085.JPG <=> DJI_0166.JPG: 191 OK
+[INFO] Matching DJI_0118.JPG <=> DJI_0108.JPG: 187 OK
+[INFO] Matching DJI_0093.JPG <=> DJI_0139.JPG: 71 OK
+[INFO] Matching DJI_0154.JPG <=> DJI_0100.JPG: 196 OK
+[INFO] Matching DJI_0217.JPG <=> DJI_0073.JPG: 68 OK
+[INFO] Matching DJI_0218.JPG <=> DJI_0077.JPG: 72 OK
+[INFO] Matching DJI_0069.JPG <=> DJI_0206.JPG: 77 OK
+[INFO] Matching DJI_0088.JPG <=> DJI_0086.JPG: 288 OK
+[INFO] Matching DJI_0147.JPG <=> DJI_0132.JPG: 121 OK
+[INFO] Matching DJI_0201.JPG <=> DJI_0115.JPG: 156 OK
+[INFO] Matching DJI_0085.JPG <=> DJI_0086.JPG: 422 OK
+[INFO] Matching DJI_0205.JPG <=> DJI_0194.JPG: 193 OK
+[INFO] Matching DJI_0095.JPG <=> DJI_0134.JPG: 213 OK
+[INFO] Matching DJI_0143.JPG <=> DJI_0097.JPG: 183 OK
+[INFO] Matching DJI_0145.JPG <=> DJI_0097.JPG: 151 OK
+[INFO] Matching DJI_0210.JPG <=> DJI_0069.JPG: 102 OK
+[INFO] Matching DJI_0196.JPG <=> DJI_0197.JPG: 356 OK
+[INFO] Matching DJI_0098.JPG <=> DJI_0130.JPG: 196 OK
+[INFO] Matching DJI_0192.JPG <=> DJI_0190.JPG: 247 OK
+[INFO] Matching DJI_0178.JPG <=> DJI_0105.JPG: 219 OK
+[INFO] Matching DJI_0122.JPG <=> DJI_0199.JPG: 127 OK
+[INFO] Matching DJI_0058.JPG <=> DJI_0140.JPG: 88 OK
+[INFO] Matching DJI_0177.JPG <=> DJI_0107.JPG: 166 OK
+[INFO] Matching DJI_0220.JPG <=> DJI_0111.JPG: 92 OK
+[INFO] Matching DJI_0137.JPG <=> DJI_0058.JPG: 148 OK
+[INFO] Matching DJI_0176.JPG <=> DJI_0170.JPG: 241 OK
+[INFO] Matching DJI_0196.JPG <=> DJI_0108.JPG: 148 OK
+[INFO] Matching DJI_0064.JPG <=> DJI_0185.JPG: 125 OK
+[INFO] Matching DJI_0131.JPG <=> DJI_0146.JPG: 152 OK
+[INFO] Matching DJI_0101.JPG <=> DJI_0127.JPG: 215 OK
+[INFO] Matching DJI_0066.JPG <=> DJI_0187.JPG: 93 OK
+[INFO] Matching DJI_0128.JPG <=> DJI_0100.JPG: 218 OK
+[INFO] Matching DJI_0125.JPG <=> DJI_0126.JPG: 407 OK
+[INFO] Matching DJI_0167.JPG <=> DJI_0103.JPG: 228 OK
+[INFO] Matching DJI_0132.JPG <=> DJI_0134.JPG: 417 OK
+[INFO] Matching DJI_0222.JPG <=> DJI_0220.JPG: 220 OK
+[INFO] Matching DJI_0160.JPG <=> DJI_0158.JPG: 223 OK
+[INFO] Matching DJI_0079.JPG <=> DJI_0193.JPG: 136 OK
+[INFO] Matching DJI_0180.JPG <=> DJI_0065.JPG: 146 OK
+[INFO] Matching DJI_0098.JPG <=> DJI_0099.JPG: 435 OK
+[INFO] Matching DJI_0072.JPG <=> DJI_0073.JPG: 363 OK
+[INFO] Matching DJI_0107.JPG <=> DJI_0106.JPG: 408 OK
+[INFO] Matching DJI_0077.JPG <=> DJI_0072.JPG: 125 OK
+[INFO] Matching DJI_0068.JPG <=> DJI_0187.JPG: 150 OK
+[INFO] Matching DJI_0179.JPG <=> DJI_0106.JPG: 189 OK
+[INFO] Matching DJI_0218.JPG <=> DJI_0219.JPG: 330 OK
+[INFO] Matching DJI_0177.JPG <=> DJI_0176.JPG: 355 OK
+[INFO] Matching DJI_0218.JPG <=> DJI_0217.JPG: 296 OK
+[INFO] Matching DJI_0147.JPG <=> DJI_0128.JPG: 173 OK
+[INFO] Matching DJI_0104.JPG <=> DJI_0176.JPG: 145 OK
+[INFO] Matching DJI_0121.JPG <=> DJI_0107.JPG: 194 OK
+[INFO] Matching DJI_0122.JPG <=> DJI_0197.JPG: 132 OK
+[INFO] Matching DJI_0064.JPG <=> DJI_0181.JPG: 176 OK
+[INFO] Matching DJI_0091.JPG <=> DJI_0095.JPG: 196 OK
+[INFO] Matching DJI_0193.JPG <=> DJI_0204.JPG: 163 OK
+[INFO] Matching DJI_0067.JPG <=> DJI_0189.JPG: 138 OK
+[INFO] Matching DJI_0157.JPG <=> DJI_0155.JPG: 240 OK
+[INFO] Matching DJI_0203.JPG <=> DJI_0117.JPG: 145 OK
+[INFO] Matching DJI_0067.JPG <=> DJI_0068.JPG: 378 OK
+[INFO] Matching DJI_0102.JPG <=> DJI_0085.JPG: 274 OK
+[INFO] Matching DJI_0163.JPG <=> DJI_0159.JPG: 108 OK
+[INFO] Matching DJI_0121.JPG <=> DJI_0196.JPG: 158 OK
+[INFO] Matching DJI_0176.JPG <=> DJI_0106.JPG: 151 OK
+[INFO] Matching DJI_0103.JPG <=> DJI_0124.JPG: 268 OK
+[INFO] Matching DJI_0078.JPG <=> DJI_0109.JPG: 204 OK
+[INFO] Matching DJI_0150.JPG <=> DJI_0149.JPG: 385 OK
+[INFO] Matching DJI_0188.JPG <=> DJI_0066.JPG: 104 OK
+[INFO] Matching DJI_0112.JPG <=> DJI_0113.JPG: 343 OK
+[INFO] Matching DJI_0062.JPG <=> DJI_0185.JPG: 86 OK
+[INFO] Matching DJI_0067.JPG <=> DJI_0066.JPG: 357 OK
+[INFO] Matching DJI_0104.JPG <=> DJI_0171.JPG: 129 OK
+[INFO] Matching DJI_0207.JPG <=> DJI_0206.JPG: 344 OK
+[INFO] Matching DJI_0211.JPG <=> DJI_0213.JPG: 158 OK
+[INFO] Matching DJI_0219.JPG <=> DJI_0111.JPG: 97 OK
+[INFO] Matching DJI_0200.JPG <=> DJI_0115.JPG: 104 OK
+[INFO] Matching DJI_0076.JPG <=> DJI_0072.JPG: 160 OK
+[INFO] Matching DJI_0202.JPG <=> DJI_0109.JPG: 115 OK
+[INFO] Matching DJI_0154.JPG <=> DJI_0155.JPG: 382 OK
+[INFO] Matching DJI_0150.JPG <=> DJI_0144.JPG: 280 OK
+[INFO] Matching DJI_0081.JPG <=> DJI_0193.JPG: 142 OK
+[INFO] Matching DJI_0169.JPG <=> DJI_0124.JPG: 186 OK
+[INFO] Matching DJI_0223.JPG <=> DJI_0224.JPG: 338 OK
+[INFO] Matching DJI_0058.JPG <=> DJI_0154.JPG: 97 OK
+[INFO] Matching DJI_0173.JPG <=> DJI_0171.JPG: 296 OK
+[INFO] Matching DJI_0107.JPG <=> DJI_0194.JPG: 160 OK
+[INFO] Matching DJI_0120.JPG <=> DJI_0174.JPG: 137 OK
+[INFO] Matching DJI_0056.JPG <=> DJI_0055.JPG: 338 OK
+[INFO] Matching DJI_0179.JPG <=> DJI_0194.JPG: 212 OK
+[INFO] Matching DJI_0127.JPG <=> DJI_0151.JPG: 194 OK
+[INFO] Matching DJI_0147.JPG <=> DJI_0148.JPG: 267 OK
+[INFO] Matching DJI_0187.JPG <=> DJI_0211.JPG: 182 OK
+[INFO] Matching DJI_0098.JPG <=> DJI_0089.JPG: 257 OK
+[INFO] Matching DJI_0120.JPG <=> DJI_0106.JPG: 230 OK
+[INFO] Matching DJI_0142.JPG <=> DJI_0097.JPG: 172 OK
+[INFO] Matching DJI_0129.JPG <=> DJI_0144.JPG: 260 OK
+[INFO] Matching DJI_0171.JPG <=> DJI_0124.JPG: 210 OK
+[INFO] Matching DJI_0060.JPG <=> DJI_0059.JPG: 379 OK
+[INFO] Matching DJI_0178.JPG <=> DJI_0176.JPG: 247 OK
+[INFO] Matching DJI_0161.JPG <=> DJI_0135.JPG: 49 OK
+[INFO] Matching DJI_0112.JPG <=> DJI_0075.JPG: 141 OK
+[INFO] Matching DJI_0133.JPG <=> DJI_0095.JPG: 209 OK
+[INFO] Matching DJI_0184.JPG <=> DJI_0185.JPG: 389 OK
+[INFO] Matching DJI_0141.JPG <=> DJI_0140.JPG: 374 OK
+[INFO] Matching DJI_0191.JPG <=> DJI_0193.JPG: 256 OK
+[INFO] Matching DJI_0090.JPG <=> DJI_0098.JPG: 214 OK
+[INFO] Matching DJI_0150.JPG <=> DJI_0170.JPG: 222 OK
+[INFO] Matching DJI_0217.JPG <=> DJI_0213.JPG: 55 OK
+[INFO] Matching DJI_0225.JPG <=> DJI_0222.JPG: 151 OK
+[INFO] Matching DJI_0170.JPG <=> DJI_0171.JPG: 374 OK
+[INFO] Matching DJI_0195.JPG <=> DJI_0194.JPG: 319 OK
+[INFO] Matching DJI_0222.JPG <=> DJI_0217.JPG: 49 OK
+[INFO] Matching DJI_0141.JPG <=> DJI_0153.JPG: 213 OK
+[INFO] Matching DJI_0128.JPG <=> DJI_0149.JPG: 172 OK
+[INFO] Matching DJI_0077.JPG <=> DJI_0068.JPG: 155 OK
+[INFO] Matching DJI_0188.JPG <=> DJI_0183.JPG: 164 OK
+[INFO] Matching DJI_0165.JPG <=> DJI_0085.JPG: 205 OK
+[INFO] Matching DJI_0067.JPG <=> DJI_0183.JPG: 153 OK
+[INFO] Matching DJI_0096.JPG <=> DJI_0095.JPG: 365 OK
+[INFO] Matching DJI_0152.JPG <=> DJI_0097.JPG: 125 OK
+[INFO] Matching DJI_0102.JPG <=> DJI_0169.JPG: 188 OK
+[INFO] Matching DJI_0147.JPG <=> DJI_0200.JPG: 16 NO
+[INFO] Matching DJI_0180.JPG <=> DJI_0064.JPG: 153 OK
+[INFO] Matching DJI_0155.JPG <=> DJI_0166.JPG: 212 OK
+[INFO] Matching DJI_0057.JPG <=> DJI_0056.JPG: 344 OK
+[INFO] Matching DJI_0088.JPG <=> DJI_0059.JPG: 221 OK
+[INFO] Matching DJI_0083.JPG <=> DJI_0103.JPG: 273 OK
+[INFO] Matching DJI_0199.JPG <=> DJI_0148.JPG: 68 OK
+[INFO] Matching DJI_0150.JPG <=> DJI_0126.JPG: 221 OK
+[INFO] Matching DJI_0163.JPG <=> DJI_0160.JPG: 88 OK
+[INFO] Matching DJI_0102.JPG <=> DJI_0101.JPG: 436 OK
+[INFO] Matching DJI_0225.JPG <=> DJI_0217.JPG: 15 NO
+[INFO] Matching DJI_0129.JPG <=> DJI_0146.JPG: 197 OK
+[INFO] Matching DJI_0160.JPG <=> DJI_0136.JPG: 102 OK
+[INFO] Matching DJI_0102.JPG <=> DJI_0086.JPG: 236 OK
+[INFO] Matching DJI_0193.JPG <=> DJI_0108.JPG: 176 OK
+[INFO] Matching DJI_0140.JPG <=> DJI_0155.JPG: 190 OK
+[INFO] Matching DJI_0112.JPG <=> DJI_0220.JPG: 107 OK
+[INFO] Matching DJI_0071.JPG <=> DJI_0217.JPG: 65 OK
+[INFO] Matching DJI_0155.JPG <=> DJI_0086.JPG: 202 OK
+[INFO] Matching DJI_0133.JPG <=> DJI_0132.JPG: 398 OK
+[INFO] Matching DJI_0071.JPG <=> DJI_0208.JPG: 113 OK
+[INFO] Matching DJI_0116.JPG <=> DJI_0117.JPG: 329 OK
+[INFO] Matching DJI_0208.JPG <=> DJI_0068.JPG: 95 OK
+[INFO] Matching DJI_0125.JPG <=> DJI_0123.JPG: 286 OK
+[INFO] Matching DJI_0215.JPG <=> DJI_0214.JPG: 272 OK
+[INFO] Matching DJI_0181.JPG <=> DJI_0080.JPG: 176 OK
+[INFO] Matching DJI_0088.JPG <=> DJI_0089.JPG: 415 OK
+[INFO] Matching DJI_0060.JPG <=> DJI_0160.JPG: 117 OK
+[INFO] Matching DJI_0220.JPG <=> DJI_0203.JPG: 151 OK
+[INFO] Matching DJI_0077.JPG <=> DJI_0069.JPG: 202 OK
+[INFO] Matching DJI_0163.JPG <=> DJI_0063.JPG: 185 OK
+[INFO] Matching DJI_0083.JPG <=> DJI_0082.JPG: 416 OK
+[INFO] Matching DJI_0156.JPG <=> DJI_0061.JPG: 149 OK
+[INFO] Matching DJI_0061.JPG <=> DJI_0155.JPG: 126 OK
+[INFO] Matching DJI_0167.JPG <=> DJI_0153.JPG: 243 OK
+[INFO] Matching DJI_0123.JPG <=> DJI_0174.JPG: 149 OK
+[INFO] Matching DJI_0176.JPG <=> DJI_0123.JPG: 170 OK
+[INFO] Matching DJI_0225.JPG <=> DJI_0172.JPG: 11 NO
+[INFO] Matching DJI_0191.JPG <=> DJI_0208.JPG: 205 OK
+[INFO] Matching DJI_0060.JPG <=> DJI_0088.JPG: 177 OK
+[INFO] Matching DJI_0064.JPG <=> DJI_0066.JPG: 252 OK
+[INFO] Matching DJI_0100.JPG <=> DJI_0149.JPG: 140 OK
+[INFO] Matching DJI_0198.JPG <=> DJI_0121.JPG: 124 OK
+[INFO] Matching DJI_0079.JPG <=> DJI_0080.JPG: 380 OK
+[INFO] Matching DJI_0141.JPG <=> DJI_0154.JPG: 207 OK
+[INFO] Matching DJI_0102.JPG <=> DJI_0125.JPG: 255 OK
+[INFO] Matching DJI_0081.JPG <=> DJI_0181.JPG: 215 OK
+[INFO] Matching DJI_0054.JPG <=> DJI_0091.JPG: 109 OK
+[INFO] Matching DJI_0187.JPG <=> DJI_0069.JPG: 155 OK
+[INFO] Matching DJI_0128.JPG <=> DJI_0127.JPG: 425 OK
+[INFO] Matching DJI_0063.JPG <=> DJI_0185.JPG: 114 OK
+[INFO] Matching DJI_0061.JPG <=> DJI_0165.JPG: 138 OK
+[INFO] Matching DJI_0060.JPG <=> DJI_0156.JPG: 123 OK
+[INFO] Matching DJI_0081.JPG <=> DJI_0192.JPG: 158 OK
+[INFO] Matching DJI_0102.JPG <=> DJI_0124.JPG: 223 OK
+[INFO] Matching DJI_0165.JPG <=> DJI_0181.JPG: 296 OK
+[INFO] Matching DJI_0216.JPG <=> DJI_0074.JPG: 95 OK
+[INFO] Matching DJI_0113.JPG <=> DJI_0074.JPG: 173 OK
+[INFO] Matching DJI_0118.JPG <=> DJI_0203.JPG: 114 OK
+[INFO] Matching DJI_0151.JPG <=> DJI_0149.JPG: 258 OK
+[INFO] Matching DJI_0102.JPG <=> DJI_0104.JPG: 285 OK
+[INFO] Matching DJI_0167.JPG <=> DJI_0152.JPG: 236 OK
+[INFO] Matching DJI_0208.JPG <=> DJI_0069.JPG: 95 OK
+[INFO] Matching DJI_0117.JPG <=> DJI_0109.JPG: 156 OK
+[INFO] Matching DJI_0071.JPG <=> DJI_0218.JPG: 60 OK
+[INFO] Matching DJI_0169.JPG <=> DJI_0103.JPG: 183 OK
+[INFO] Matching DJI_0121.JPG <=> DJI_0174.JPG: 138 OK
+[INFO] Matching DJI_0073.JPG <=> DJI_0075.JPG: 134 OK
+[INFO] Matching DJI_0180.JPG <=> DJI_0191.JPG: 189 OK
+[INFO] Matching DJI_0145.JPG <=> DJI_0129.JPG: 246 OK
+[INFO] Matching DJI_0162.JPG <=> DJI_0062.JPG: 151 OK
+[INFO] Matching DJI_0135.JPG <=> DJI_0213.JPG: 7 NO
+[INFO] Matching DJI_0191.JPG <=> DJI_0181.JPG: 208 OK
+[INFO] Matching DJI_0112.JPG <=> DJI_0222.JPG: 78 OK
+[INFO] Matching DJI_0221.JPG <=> DJI_0219.JPG: 184 OK
+[INFO] Matched 1418 pairs (brown-brown: 1418) in 22.28318662499987 seconds (0.015714518309590926 seconds/pair).
+[INFO] running "/code/SuperBuild/install/bin/opensfm/bin/opensfm" create_tracks "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/opensfm"
+[INFO] Reading features
+[INFO] 11506 tracks, 72654 observations, 0 depth priors added to TracksManager
+[INFO] running "/code/SuperBuild/install/bin/opensfm/bin/opensfm" reconstruct --algorithm incremental "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/opensfm"
+[INFO] Starting incremental reconstruction
+[INFO] Loaded 5 ground control points.
+[INFO] Estimated reconstructability of 5765 image pairs.
+[INFO] Starting reconstruction with DJI_0145.JPG and DJI_0147.JPG
+[INFO] Two-view 5-points reconstruction inliers (transposed=False): 278 / 284
+[INFO] Triangulated: 280
+[INFO] DJI_0146.JPG resection inliers: 243 / 247
+[INFO] DJI_0144.JPG resection inliers: 191 / 226
+[INFO] Re-triangulating
+[INFO] DJI_0143.JPG resection inliers: 213 / 229
+[INFO] Reached maximum number of shots: 5
+[INFO] Starting with pair (DJI_0145.JPG, DJI_0147.JPG) with average inliers ratio 0.92 over 3 resected shots.
+[INFO] DJI_0149.JPG resection inliers: 186 / 231
+[INFO] DJI_0150.JPG resection inliers: 197 / 235
+[INFO] DJI_0148.JPG resection inliers: 219 / 273
+[INFO] DJI_0151.JPG resection inliers: 244 / 275
+[INFO] DJI_0128.JPG resection inliers: 187 / 263
+[INFO] DJI_0129.JPG resection inliers: 222 / 290
+[INFO] DJI_0127.JPG resection inliers: 257 / 309
+[INFO] DJI_0130.JPG resection inliers: 245 / 311
+[INFO] DJI_0131.JPG resection inliers: 243 / 314
+[INFO] DJI_0126.JPG resection inliers: 253 / 298
+[INFO] Re-triangulating
+[INFO] DJI_0132.JPG resection inliers: 241 / 266
+[INFO] DJI_0134.JPG resection inliers: 218 / 270
+[INFO] DJI_0133.JPG resection inliers: 307 / 357
+[INFO] DJI_0097.JPG resection inliers: 210 / 260
+[INFO] DJI_0099.JPG resection inliers: 230 / 275
+[INFO] DJI_0142.JPG resection inliers: 264 / 288
+[INFO] DJI_0100.JPG resection inliers: 251 / 288
+[INFO] DJI_0101.JPG resection inliers: 259 / 301
+[INFO] DJI_0096.JPG resection inliers: 226 / 277
+[INFO] DJI_0125.JPG resection inliers: 243 / 285
+[INFO] DJI_0102.JPG resection inliers: 234 / 281
+[INFO] DJI_0124.JPG resection inliers: 248 / 281
+[INFO] DJI_0153.JPG resection inliers: 244 / 282
+[INFO] DJI_0141.JPG resection inliers: 266 / 292
+[INFO] DJI_0154.JPG resection inliers: 235 / 290
+[INFO] DJI_0094.JPG resection inliers: 185 / 270
+[INFO] DJI_0123.JPG resection inliers: 245 / 281
+[INFO] DJI_0103.JPG resection inliers: 231 / 272
+[INFO] DJI_0104.JPG resection inliers: 233 / 282
+[INFO] DJI_0122.JPG resection inliers: 253 / 295
+[INFO] DJI_0172.JPG resection inliers: 193 / 256
+[INFO] DJI_0173.JPG resection inliers: 201 / 271
+[INFO] Re-triangulating
+[INFO] DJI_0086.JPG resection inliers: 215 / 248
+[INFO] DJI_0085.JPG resection inliers: 237 / 263
+[INFO] DJI_0084.JPG resection inliers: 263 / 295
+[INFO] DJI_0087.JPG resection inliers: 253 / 289
+[INFO] DJI_0140.JPG resection inliers: 249 / 265
+[INFO] DJI_0089.JPG resection inliers: 216 / 268
+[INFO] DJI_0090.JPG resection inliers: 221 / 266
+[INFO] DJI_0091.JPG resection inliers: 229 / 271
+[INFO] DJI_0092.JPG resection inliers: 230 / 278
+[INFO] DJI_0155.JPG resection inliers: 236 / 265
+[INFO] DJI_0168.JPG resection inliers: 232 / 263
+[INFO] DJI_0105.JPG resection inliers: 239 / 268
+[INFO] DJI_0139.JPG resection inliers: 218 / 262
+[INFO] DJI_0156.JPG resection inliers: 230 / 270
+[INFO] DJI_0138.JPG resection inliers: 230 / 278
+[INFO] DJI_0157.JPG resection inliers: 215 / 259
+[INFO] DJI_0106.JPG resection inliers: 217 / 260
+[INFO] DJI_0121.JPG resection inliers: 237 / 268
+[INFO] DJI_0164.JPG resection inliers: 212 / 267
+[INFO] DJI_0165.JPG resection inliers: 224 / 271
+[INFO] DJI_0061.JPG resection inliers: 214 / 264
+[INFO] DJI_0081.JPG resection inliers: 223 / 269
+[INFO] DJI_0107.JPG resection inliers: 229 / 278
+[INFO] DJI_0120.JPG resection inliers: 217 / 267
+[INFO] DJI_0176.JPG resection inliers: 201 / 250
+[INFO] DJI_0163.JPG resection inliers: 223 / 266
+[INFO] DJI_0063.JPG resection inliers: 221 / 271
+[INFO] DJI_0064.JPG resection inliers: 230 / 280
+[INFO] DJI_0162.JPG resection inliers: 224 / 279
+[INFO] DJI_0065.JPG resection inliers: 233 / 280
+[INFO] DJI_0059.JPG resection inliers: 194 / 269
+[INFO] DJI_0058.JPG resection inliers: 199 / 271
+[INFO] DJI_0057.JPG resection inliers: 179 / 259
+[INFO] DJI_0137.JPG resection inliers: 205 / 260
+[INFO] DJI_0158.JPG resection inliers: 208 / 270
+[INFO] DJI_0080.JPG resection inliers: 234 / 269
+[INFO] DJI_0066.JPG resection inliers: 239 / 280
+[INFO] DJI_0136.JPG resection inliers: 214 / 262
+[INFO] DJI_0159.JPG resection inliers: 201 / 274
+[INFO] DJI_0160.JPG resection inliers: 215 / 283
+[INFO] DJI_0119.JPG resection inliers: 203 / 252
+[INFO] DJI_0108.JPG resection inliers: 221 / 260
+[INFO] DJI_0079.JPG resection inliers: 227 / 266
+[INFO] DJI_0067.JPG resection inliers: 217 / 260
+[INFO] DJI_0184.JPG resection inliers: 190 / 264
+[INFO] DJI_0183.JPG resection inliers: 216 / 277
+[INFO] DJI_0185.JPG resection inliers: 218 / 281
+[INFO] Re-triangulating
+[INFO] DJI_0186.JPG resection inliers: 252 / 279
+[INFO] DJI_0195.JPG resection inliers: 180 / 224
+[INFO] DJI_0193.JPG resection inliers: 198 / 231
+[INFO] DJI_0196.JPG resection inliers: 194 / 229
+[INFO] DJI_0197.JPG resection inliers: 171 / 223
+[INFO] DJI_0078.JPG resection inliers: 213 / 232
+[INFO] DJI_0068.JPG resection inliers: 220 / 249
+[INFO] DJI_0069.JPG resection inliers: 196 / 241
+[INFO] DJI_0191.JPG resection inliers: 182 / 222
+[INFO] DJI_0190.JPG resection inliers: 196 / 235
+[INFO] DJI_0188.JPG resection inliers: 148 / 246
+[INFO] DJI_0118.JPG resection inliers: 202 / 238
+[INFO] DJI_0109.JPG resection inliers: 217 / 247
+[INFO] DJI_0056.JPG resection inliers: 164 / 190
+[INFO] DJI_0198.JPG resection inliers: 166 / 211
+[INFO] DJI_0199.JPG resection inliers: 175 / 231
+[INFO] DJI_0077.JPG resection inliers: 202 / 222
+[INFO] DJI_0070.JPG resection inliers: 189 / 230
+[INFO] DJI_0117.JPG resection inliers: 175 / 225
+[INFO] DJI_0055.JPG resection inliers: 163 / 193
+[INFO] DJI_0110.JPG resection inliers: 173 / 221
+[INFO] DJI_0076.JPG resection inliers: 193 / 234
+[INFO] DJI_0202.JPG resection inliers: 156 / 223
+[INFO] DJI_0203.JPG resection inliers: 165 / 237
+[INFO] DJI_0201.JPG resection inliers: 185 / 259
+[INFO] DJI_0116.JPG resection inliers: 188 / 266
+[INFO] DJI_0115.JPG resection inliers: 191 / 263
+[INFO] DJI_0111.JPG resection inliers: 191 / 254
+[INFO] DJI_0205.JPG resection inliers: 191 / 254
+[INFO] DJI_0075.JPG resection inliers: 199 / 255
+[INFO] DJI_0208.JPG resection inliers: 163 / 230
+[INFO] DJI_0112.JPG resection inliers: 173 / 243
+[INFO] DJI_0209.JPG resection inliers: 150 / 224
+[INFO] DJI_0113.JPG resection inliers: 156 / 233
+[INFO] DJI_0210.JPG resection inliers: 152 / 221
+[INFO] DJI_0211.JPG resection inliers: 167 / 238
+[INFO] DJI_0212.JPG resection inliers: 191 / 273
+[INFO] DJI_0071.JPG resection inliers: 195 / 257
+[INFO] DJI_0072.JPG resection inliers: 191 / 265
+[INFO] DJI_0073.JPG resection inliers: 169 / 255
+[INFO] DJI_0222.JPG resection inliers: 131 / 222
+[INFO] DJI_0221.JPG resection inliers: 128 / 218
+[INFO] DJI_0223.JPG resection inliers: 162 / 250
+[INFO] DJI_0224.JPG resection inliers: 155 / 248
+[INFO] DJI_0225.JPG resection inliers: 161 / 249
+[INFO] DJI_0219.JPG resection inliers: 124 / 205
+[INFO] DJI_0218.JPG resection inliers: 129 / 206
+[INFO] DJI_0217.JPG resection inliers: 120 / 209
+[INFO] DJI_0054.JPG resection inliers: 140 / 176
+[INFO] DJI_0216.JPG resection inliers: 106 / 201
+[INFO] DJI_0215.JPG resection inliers: 114 / 203
+[INFO] DJI_0214.JPG resection inliers: 133 / 223
+[INFO] DJI_0098.JPG resection inliers: 297 / 324
+[INFO] DJI_0095.JPG resection inliers: 296 / 321
+[INFO] DJI_0083.JPG resection inliers: 309 / 326
+[INFO] DJI_0088.JPG resection inliers: 288 / 305
+[INFO] DJI_0152.JPG resection inliers: 284 / 308
+[INFO] DJI_0082.JPG resection inliers: 284 / 303
+[INFO] DJI_0060.JPG resection inliers: 252 / 278
+[INFO] DJI_0062.JPG resection inliers: 265 / 279
+[INFO] DJI_0189.JPG resection inliers: 243 / 301
+[INFO] DJI_0192.JPG resection inliers: 264 / 305
+[INFO] DJI_0166.JPG resection inliers: 258 / 277
+[INFO] DJI_0167.JPG resection inliers: 263 / 275
+[INFO] DJI_0171.JPG resection inliers: 237 / 268
+[INFO] DJI_0194.JPG resection inliers: 266 / 305
+[INFO] DJI_0161.JPG resection inliers: 240 / 282
+[INFO] DJI_0170.JPG resection inliers: 240 / 265
+[INFO] DJI_0169.JPG resection inliers: 260 / 278
+[INFO] DJI_0178.JPG resection inliers: 261 / 278
+[INFO] DJI_0177.JPG resection inliers: 255 / 285
+[INFO] DJI_0179.JPG resection inliers: 265 / 291
+[INFO] DJI_0180.JPG resection inliers: 234 / 270
+[INFO] DJI_0181.JPG resection inliers: 246 / 278
+[INFO] DJI_0182.JPG resection inliers: 236 / 268
+[INFO] DJI_0187.JPG resection inliers: 227 / 294
+[INFO] DJI_0207.JPG resection inliers: 212 / 286
+[INFO] DJI_0093.JPG resection inliers: 228 / 266
+[INFO] DJI_0220.JPG resection inliers: 205 / 292
+[INFO] DJI_0204.JPG resection inliers: 220 / 285
+[INFO] DJI_0175.JPG resection inliers: 214 / 252
+[INFO] DJI_0174.JPG resection inliers: 201 / 256
+[INFO] DJI_0206.JPG resection inliers: 207 / 273
+[INFO] DJI_0200.JPG resection inliers: 131 / 264
+[INFO] DJI_0114.JPG resection inliers: 180 / 270
+[INFO] DJI_0074.JPG resection inliers: 180 / 270
+[INFO] DJI_0213.JPG resection inliers: 140 / 244
+[INFO] DJI_0135.JPG resection inliers: 170 / 200
+[INFO] Bundle adjustment step 1/2
+[INFO] Bundle adjustment step 2/2
+[INFO] Reconstruction 0: 172 images, 10573 points
+[INFO] 1 partial reconstructions in total.
+[INFO] Export reconstruction stats
+[INFO] running "/code/SuperBuild/install/bin/opensfm/bin/opensfm" compute_statistics --diagram_max_points 100000 "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/opensfm"
+[INFO] running "/code/SuperBuild/install/bin/opensfm/bin/opensfm" export_geocoords --reconstruction --proj "+proj=utm +zone=17 +datum=WGS84 +units=m +no_defs +type=crs" --offset-x 333191.0 --offset-y 3102929.0 "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/opensfm"
+[INFO] Updating /var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/opensfm/config.yaml
+[INFO] undistorted_image_max_size: 4000
+[INFO] depthmap_resolution: 4000
+[INFO] Undistorting /var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/opensfm ...
+[INFO] Undistorting image DJI_0137.JPG
+[INFO] Undistorting image DJI_0203.JPG
+[INFO] Undistorting image DJI_0184.JPG
+[INFO] Undistorting image DJI_0057.JPG
+[INFO] Undistorting image DJI_0114.JPG
+[INFO] Undistorting image DJI_0058.JPG
+[INFO] Undistorting image DJI_0109.JPG
+[INFO] Undistorting image DJI_0065.JPG
+[INFO] Undistorting image DJI_0197.JPG
+[INFO] Undistorting image DJI_0064.JPG
+[INFO] Undistorting image DJI_0071.JPG
+[INFO] Undistorting image DJI_0066.JPG
+[INFO] Undistorting image DJI_0100.JPG
+[INFO] Undistorting image DJI_0163.JPG
+[INFO] Undistorting image DJI_0120.JPG
+[INFO] Undistorting image DJI_0180.JPG
+[INFO] Undistorting image DJI_0059.JPG
+[INFO] Undistorting image DJI_0141.JPG
+[INFO] Undistorting image DJI_0102.JPG
+[INFO] Undistorting image DJI_0125.JPG
+[INFO] Undistorting image DJI_0067.JPG
+[INFO] Undistorting image DJI_0148.JPG
+[INFO] Undistorting image DJI_0099.JPG
+[INFO] Undistorting image DJI_0215.JPG
+[INFO] Undistorting image DJI_0132.JPG
+[INFO] Undistorting image DJI_0107.JPG
+[INFO] Undistorting image DJI_0080.JPG
+[INFO] Undistorting image DJI_0151.JPG
+[INFO] Undistorting image DJI_0101.JPG
+[INFO] Undistorting image DJI_0143.JPG
+[INFO] Undistorting image DJI_0129.JPG
+[INFO] Undistorting image DJI_0202.JPG
+[INFO] Undistorting image DJI_0150.JPG
+[INFO] Undistorting image DJI_0152.JPG
+[INFO] Undistorting image DJI_0149.JPG
+[INFO] Undistorting image DJI_0108.JPG
+[INFO] Undistorting image DJI_0106.JPG
+[INFO] Undistorting image DJI_0142.JPG
+[INFO] Undistorting image DJI_0209.JPG
+[INFO] Undistorting image DJI_0094.JPG
+[INFO] Undistorting image DJI_0177.JPG
+[INFO] Undistorting image DJI_0105.JPG
+[INFO] Undistorting image DJI_0116.JPG
+[INFO] Undistorting image DJI_0147.JPG
+[INFO] Undistorting image DJI_0172.JPG
+[INFO] Undistorting image DJI_0128.JPG
+[INFO] Undistorting image DJI_0085.JPG
+[INFO] Undistorting image DJI_0104.JPG
+[INFO] Undistorting image DJI_0098.JPG
+[INFO] Undistorting image DJI_0103.JPG
+[INFO] Undistorting image DJI_0173.JPG
+[INFO] Undistorting image DJI_0078.JPG
+[INFO] Undistorting image DJI_0123.JPG
+[INFO] Undistorting image DJI_0127.JPG
+[INFO] Undistorting image DJI_0073.JPG
+[INFO] Undistorting image DJI_0169.JPG
+[INFO] Undistorting image DJI_0140.JPG
+[INFO] Undistorting image DJI_0086.JPG
+[INFO] Undistorting image DJI_0144.JPG
+[INFO] Undistorting image DJI_0134.JPG
+[INFO] Undistorting image DJI_0055.JPG
+[INFO] Undistorting image DJI_0200.JPG
+[INFO] Undistorting image DJI_0158.JPG
+[INFO] Undistorting image DJI_0145.JPG
+[INFO] Undistorting image DJI_0194.JPG
+[INFO] Undistorting image DJI_0153.JPG
+[INFO] Undistorting image DJI_0111.JPG
+[INFO] Undistorting image DJI_0089.JPG
+[INFO] Undistorting image DJI_0136.JPG
+[INFO] Undistorting image DJI_0118.JPG
+[INFO] Undistorting image DJI_0210.JPG
+[INFO] Undistorting image DJI_0126.JPG
+[INFO] Undistorting image DJI_0068.JPG
+[INFO] Undistorting image DJI_0092.JPG
+[INFO] Undistorting image DJI_0218.JPG
+[INFO] Undistorting image DJI_0219.JPG
+[INFO] Undistorting image DJI_0160.JPG
+[INFO] Undistorting image DJI_0159.JPG
+[INFO] Undistorting image DJI_0077.JPG
+[INFO] Undistorting image DJI_0208.JPG
+[INFO] Undistorting image DJI_0190.JPG
+[INFO] Undistorting image DJI_0138.JPG
+[INFO] Undistorting image DJI_0110.JPG
+[INFO] Undistorting image DJI_0211.JPG
+[INFO] Undistorting image DJI_0095.JPG
+[INFO] Undistorting image DJI_0212.JPG
+[INFO] Undistorting image DJI_0214.JPG
+[INFO] Undistorting image DJI_0188.JPG
+[INFO] Undistorting image DJI_0222.JPG
+[INFO] Undistorting image DJI_0205.JPG
+[INFO] Undistorting image DJI_0072.JPG
+[INFO] Undistorting image DJI_0195.JPG
+[INFO] Undistorting image DJI_0175.JPG
+[INFO] Undistorting image DJI_0167.JPG
+[INFO] Undistorting image DJI_0117.JPG
+[INFO] Undistorting image DJI_0088.JPG
+[INFO] Undistorting image DJI_0083.JPG
+[INFO] Undistorting image DJI_0198.JPG
+[INFO] Undistorting image DJI_0225.JPG
+[INFO] Undistorting image DJI_0075.JPG
+[INFO] Undistorting image DJI_0162.JPG
+[INFO] Undistorting image DJI_0223.JPG
+[INFO] Undistorting image DJI_0076.JPG
+[INFO] Undistorting image DJI_0185.JPG
+[INFO] Undistorting image DJI_0183.JPG
+[INFO] Undistorting image DJI_0206.JPG
+[INFO] Undistorting image DJI_0164.JPG
+[INFO] Undistorting image DJI_0216.JPG
+[INFO] Undistorting image DJI_0221.JPG
+[INFO] Undistorting image DJI_0220.JPG
+[INFO] Undistorting image DJI_0115.JPG
+[INFO] Undistorting image DJI_0069.JPG
+[INFO] Undistorting image DJI_0204.JPG
+[INFO] Undistorting image DJI_0119.JPG
+[INFO] Undistorting image DJI_0056.JPG
+[INFO] Undistorting image DJI_0196.JPG
+[INFO] Undistorting image DJI_0171.JPG
+[INFO] Undistorting image DJI_0133.JPG
+[INFO] Undistorting image DJI_0170.JPG
+[INFO] Undistorting image DJI_0191.JPG
+[INFO] Undistorting image DJI_0087.JPG
+[INFO] Undistorting image DJI_0181.JPG
+[INFO] Undistorting image DJI_0186.JPG
+[INFO] Undistorting image DJI_0079.JPG
+[INFO] Undistorting image DJI_0156.JPG
+[INFO] Undistorting image DJI_0199.JPG
+[INFO] Undistorting image DJI_0097.JPG
+[INFO] Undistorting image DJI_0090.JPG
+[INFO] Undistorting image DJI_0155.JPG
+[INFO] Undistorting image DJI_0168.JPG
+[INFO] Undistorting image DJI_0201.JPG
+[INFO] Undistorting image DJI_0070.JPG
+[INFO] Undistorting image DJI_0063.JPG
+[INFO] Undistorting image DJI_0091.JPG
+[INFO] Undistorting image DJI_0139.JPG
+[INFO] Undistorting image DJI_0135.JPG
+[INFO] Undistorting image DJI_0176.JPG
+[INFO] Undistorting image DJI_0187.JPG
+[INFO] Undistorting image DJI_0178.JPG
+[INFO] Undistorting image DJI_0182.JPG
+[INFO] Undistorting image DJI_0207.JPG
+[INFO] Undistorting image DJI_0062.JPG
+[INFO] Undistorting image DJI_0093.JPG
+[INFO] Undistorting image DJI_0174.JPG
+[INFO] Undistorting image DJI_0166.JPG
+[INFO] Undistorting image DJI_0192.JPG
+[INFO] Undistorting image DJI_0074.JPG
+[INFO] Undistorting image DJI_0193.JPG
+[INFO] Undistorting image DJI_0189.JPG
+[INFO] Undistorting image DJI_0054.JPG
+[INFO] Undistorting image DJI_0060.JPG
+[INFO] Undistorting image DJI_0179.JPG
+[INFO] Undistorting image DJI_0124.JPG
+[INFO] Undistorting image DJI_0082.JPG
+[INFO] Undistorting image DJI_0224.JPG
+[INFO] Undistorting image DJI_0096.JPG
+[INFO] Undistorting image DJI_0061.JPG
+[INFO] Undistorting image DJI_0165.JPG
+[INFO] Undistorting image DJI_0084.JPG
+[INFO] Undistorting image DJI_0154.JPG
+[INFO] Undistorting image DJI_0213.JPG
+[INFO] Undistorting image DJI_0122.JPG
+[INFO] Undistorting image DJI_0081.JPG
+[INFO] Undistorting image DJI_0161.JPG
+[INFO] Undistorting image DJI_0131.JPG
+[INFO] Undistorting image DJI_0130.JPG
+[INFO] Undistorting image DJI_0157.JPG
+[INFO] Undistorting image DJI_0112.JPG
+[INFO] Undistorting image DJI_0113.JPG
+[INFO] Undistorting image DJI_0217.JPG
+[INFO] Undistorting image DJI_0121.JPG
+[INFO] Undistorting image DJI_0146.JPG
+[INFO] running "/code/SuperBuild/install/bin/opensfm/bin/opensfm" export_visualsfm --points "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/opensfm"
+[INFO] running "/code/SuperBuild/install/bin/opensfm/bin/opensfm" export_ply --no-cameras --point-num-views "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/opensfm"
+[INFO] Finished opensfm stage
+[INFO] Running odm_filterpoints stage
+[INFO] Filtering /var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/opensfm/reconstruction.ply (statistical, meanK 16, standard deviation 5)
+[INFO] Boundary [(7.5994863517116755, -261.39885522425175), (2.8090669967932627, -261.431435670238), (-38.75878983025905, -261.3300678636879), (-42.69152425037464, -261.2906441902742), (-84.48402814537985, -260.55461418488994), (-97.66105577693088, -259.98698356794193), (-110.79215994739207, -258.7499043527059), (-165.2985350023373, -252.21220081020147), (-178.5446097989916, -250.27529431693256), (-191.67303710902343, -247.65718418778852), (-204.6488088396145, -244.36485184170306), (-217.4373239672277, -240.4070765688084), (-230.00448080449132, -235.79441212071106), (-242.31676793500083, -230.53915856825188), (-254.3413535745931, -224.65532950218767), (-266.04617312032497, -218.15861466433853), (-277.40001465316163, -211.06633810978383), (-288.3726021674811, -203.39741201000288), (-298.9346763047506, -195.17228622362018), (-309.05807237589033, -186.41289376327768), (-318.71579546516296, -177.14259231137112), (-327.8820924142492, -167.3861019317992), (-336.53252049547154, -157.16943915514275), (-344.64401259011356, -146.51984760072082), (-352.1949386994238, -135.46572532970458), (-359.16516362223774, -124.03654912114143), (-365.5361006479361, -112.26279586693272), (-371.2907611189876, -100.17586130322888), (-376.4137997328653, -87.80797629244626), (-380.8915554617415, -75.19212087476626), (-384.7120879806462, -62.361936326138675), (-387.8652095074649, -49.351635448634624), (-390.3425119694439, -36.1959113413468), (-392.1373894241988, -22.929844885598868), (-393.2450556749827, -9.588811201509088), (-393.6625570334145, 3.791614684741944), (-393.77976460871287, 25.618159112986177), (-393.73390532511985, 32.08101679896936), (-392.90965650364524, 74.21233360329643), (-392.2807161391247, 87.88586627924815), (-390.9309376410092, 101.50714227790013), (-388.86408401688095, 115.03818724583834), (-386.08591738704126, 128.4412783817388), (-382.60418292024406, 141.6790496041067), (-378.4285872412147, 154.71459572017193), (-373.5707713700249, 167.51157531654462), (-368.04427826806204, 180.03431207081303), (-361.8645150823868, 192.24789421493188), (-355.0487101924955, 204.11827186401933), (-347.6158651796286, 215.6123519418761), (-339.5867018531426, 226.6980904424563), (-330.983604480396, 237.34458176186308), (-321.830557382782, 247.522144861985), (-312.15307807014324, 257.2024060143158), (-301.9781461014645, 266.3583779046312), (-291.3341278693988, 274.96453486941755), (-280.250697518175, 282.9968840572983), (-268.75875421630917, 290.4330323189497), (-232.2290241603041, 312.7248371699825), (-220.66929164982866, 319.3771039135754), (-208.7827311793808, 325.4260499975644), (-196.6008040548768, 330.85566509189084), (-184.1557533578016, 335.65157811157405), (-171.4805186042795, 339.8010952505283), (-158.60864856065018, 343.293233581353), (-145.57421244692523, 346.1187501247041), (-132.41170976223657, 348.270166314207), (-119.15597897215048, 349.7417877879925), (-105.8421052978374, 350.5297194644809), (-92.50532785290852, 350.6318758483976), (29.71039816591656, 348.4235945912078), (43.075131164165214, 347.8368923892267), (56.39180437166942, 346.5615405663848), (69.62495721824234, 344.60093521885574), (82.73935153742786, 341.960297184065), (95.70006540132454, 338.646658138372), (108.47258611320285, 334.66884187143296), (121.02290211006766, 330.03744079126045), (133.31759353145026, 324.76478771679103), (145.32392121170415, 318.8649230385199), (157.00991386041278, 312.35355732915923), (168.3444531977293, 305.2480295090936), (179.297356818337, 297.56726067652926), (189.83945856319042, 289.331703719683), (199.94268618524075, 280.5632888567634), (209.580136102275, 271.28536523738876), (218.7261450375081, 261.5226387665607), (227.35635835764697, 251.30110631603748), (235.44779492617818, 240.64798649866134), (242.97890829888638, 229.59164718771353), (249.92964409955312, 218.16152997827157), (256.2814934219932, 206.3880717875436), (262.01754211686784, 194.302623804193), (267.12251583184116, 181.9373680059798), (271.58282068540575, 169.32523146178573), (275.38657946523745, 156.49979865318164), (278.52366325608455, 143.49522204045206), (280.98571841145167, 130.34613112127408), (282.76618879835587, 117.08754021627828), (283.86033325549215, 103.75475522968918), (284.10800455423305, 99.3427066267468), (284.5149483414134, 84.27983126742765), (284.40366029774304, 30.17305276961997), (284.38818381907186, 27.823847041931003), (284.2967620227719, 19.601998497731984), (284.0066534973448, -4.916851948015392), (283.4767062376486, -18.697735604364425), (282.21465402742615, -32.43093707645312), (280.22406849690014, -46.077591160312295), (277.510583038209, -59.59907758468762), (274.08187686331803, -72.9571303022094), (269.9476532713161, -86.11394578870386), (265.11961218813667, -99.03229002282023), (259.61141705547925, -111.67560386145487), (253.43865616305266, -124.00810650363564), (246.61879853339633, -135.99489674763754), (239.17114448430948, -147.60205176565796), (231.1167710085283, -158.7967231036164), (222.47847212554188, -169.5472296429798), (213.28069437399972, -179.82314726058394), (203.549467627774, -189.59539492754266), (193.3123314306722, -198.8363170097582), (182.5982570592896, -207.51976153440773), (171.43756553379353, -215.62115419982), (159.8618418085971, -223.117567921523), (147.90384538675426, -229.98778771609068), (135.5974176096497, -236.2123707397841), (122.97738588578068, -241.77370131202042), (110.07946512813214, -246.65604076953605), (96.94015668076463, -250.84557200502604), (83.59664501907537, -254.33043857105076), (70.08669251721585, -257.1007782337256), (56.44853257975774, -259.1487508821301), (42.72076144075254, -260.46856071799994), (28.942228935367893, -261.05647265631706), (7.5994863517116755, -261.39885522425175)]
+[INFO] running "/code/SuperBuild/install/bin/FPCFilter" --input "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/opensfm/reconstruction.ply" --output "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_filterpoints/point_cloud.ply" --concurrency 1 --meank 16 --std 5 --stats "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_filterpoints/point_cloud_stats.json" --boundary "/tmp/tmpux9l9ht8.boundary.json"
+input = /var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/opensfm/reconstruction.ply
+output = /var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_filterpoints/point_cloud.ply
+stats = /var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_filterpoints/point_cloud_stats.json
+std = 5
+meanK = 16
+boundary = 136 polygon vertexes
+concurrency = 1
+verbose = no
+
+[INFO] Cropping
+[INFO] Done cropping in 0.01642s
+[INFO] Skipping sampling
+[INFO] Statistical filtering
+[INFO] Spacing estimation completed (0.89 meters)
+[INFO] Done in 0.04052s
+[INFO] Writing output
+[INFO] Done in 0.001254s
+[INFO] Filtering completed in 0.05829s
+[INFO] Finished odm_filterpoints stage
+[INFO] Running odm_meshing stage
+[INFO] Writing 2.5D mesh file in: /var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/odm_25dmesh.ply
+[INFO] 2.5D DSM resolution: 0.89
+[INFO] Created temporary directory: /var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/tmp
+[INFO] Creating DSM for 2.5D mesh
+[INFO] running renderdem "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_filterpoints/point_cloud.ply" --outdir "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/tmp" --output-type max --radiuses 1.398008730847458,1.9770829074804732,2.7960174616949165 --resolution 7.12 --max-tiles 0 --decimation 1 --classification -1 --tile-size 4096 --force
+Reading 10558 points
+Point cloud bounds are [minx: -158.822494507, maxx: 91.4957504272, miny: -70.9811782837, maxy: 135.092178345]
+Really low resolution DEM requested (36, 29) will set floor at 256 pixels. Resolution changed to 1.00125. The scale of this reconstruction might be off.
+DEM resolution is (256, 211), max tile size is 4096, will split DEM generation into 1 tiles
+r0.196595_x0_y0.tif
+r0.278027_x0_y0.tif
+r0.39319_x0_y0.tif
+[INFO] Generated 3 tiles
+[INFO] running gdalbuildvrt -input_file_list "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/tmp/tiles_list.txt" "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/tmp/tiles.vrt"
+0...10...20...30...40...50...60...70...80...90...100 - done.
+[INFO] running gdal_translate -co NUM_THREADS=1 -co BIGTIFF=IF_SAFER -co COMPRESS=DEFLATE --config GDAL_CACHEMAX 30.95% -outsize 10% 0 "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/tmp/tiles.vrt" "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/tmp/tiles.small.tif"
+0
+...10...
+20...30...40...50
+...
+60...
+70
+.
+.
+.
+80
+.
+.
+.90
+.
+..
+Input file size is 251, 206
+0...10...20...30...40...50...60...70...80...90...100 - done.
+[INFO] running gdalbuildvrt -resolution highest -r bilinear "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/tmp/merged.vrt" "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/tmp/tiles.small_filled.tif" "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/tmp/tiles.vrt"
+0...10...20...30...40...50...60...70...80...90...100 - done.
+[INFO] running gdal_translate -co NUM_THREADS=1 -co TILED=YES -co BIGTIFF=IF_SAFER -co COMPRESS=DEFLATE --config GDAL_CACHEMAX 30.95% "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/tmp/merged.vrt" "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/tmp/tiles.tif"
+Input file size is 251, 206
+0...10...20...30...40...50...60...70...80...90...100 - done.
+[INFO] running fastrasterfilter "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/tmp/tiles.tif" --output "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/tmp/mesh_dsm.tif" --window-size 512 --radius 4 --co TILED=YES --co PREDICTOR=3 --co BIGTIFF=IF_SAFER --co COMPRESS=DEFLATE
+Input: /var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/tmp/tiles.tif
+Size: 251x206
+Blocks: 1
+Smoothing...1... done
+Wrote /var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/tmp/mesh_dsm.tif
+[INFO] Completed smoothing to create /var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/tmp/mesh_dsm.tif in 0:00:00.100499
+[INFO] Completed mesh_dsm.tif in 0:00:00.666829
+[INFO] Sampling points from DSM: /var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/tmp/mesh_dsm.tif
+[INFO] running "/code/SuperBuild/install/bin/dem2points" -inputFile "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/tmp/mesh_dsm.tif" -outputFile "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/tmp/dsm_points.ply" -skirtHeightThreshold 1.5 -skirtIncrements 0.2 -skirtHeightCap 100 -verbose
+Running with parameters:
+--inputFile /var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/tmp/mesh_dsm.tif
+--outputFile /var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/tmp/dsm_points.ply
+--skirtHeightThreshold 1.500000
+--skirtIncrements 0.200000
+--skirtHeightCap 100.000000
+--verbose
+Raster Size is 251x206
+Extent is (-158.822495, 92.491255), (-70.981178, 135.276322)
+Read nodata value: -9999
+Calculating skirts and vertex count... 0 skirt points will be added
+Total vertices: 49894
+Sampling and writing to file... done!
+[INFO] running "/code/SuperBuild/install/bin/PoissonRecon" --in "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/tmp/dsm_points.ply" --out "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/odm_25dmesh.dirty.ply" --depth 11 --pointWeight 4 --samplesPerNode 1.0 --density --parallel 2 --tempDir "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing" --confidence
+[INFO] running "/code/SuperBuild/install/bin/OpenMVS/ReconstructMesh" -i "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/odm_25dmesh.dirty.ply" -o "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/odm_25dmesh.ply" --archive-type 3 --remove-spikes 0 --remove-spurious 20 --smooth 0 --target-face-num 400000 -v 0
+20:28:02 [App     ] OpenMVS x64 v2.2.0
+20:28:02 [App     ] Build date: Dec 23 2026, 23:16:13
+20:28:02 [App     ] CPU: 11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz (4 cores)
+20:28:02 [App     ] RAM: 3.73GB Physical Memory 1.00GB Virtual Memory
+20:28:02 [App     ] OS: Linux 6.18.33.2-microsoft-standard-WSL2 (x86_64)
+20:28:02 [App     ] Disk:
+20:28:02 [App     ] SSE & AVX compatible CPU & OS detected
+20:28:02 [App     ] Command line: ReconstructMesh -i /var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/odm_25dmesh.dirty.ply -o /var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/odm_25dmesh.ply --archive-type 3 --remove-spikes 0 --remove-spurious 20 --smooth 0 --target-face-num 400000 -v 0
+
+Decimated faces 16664 (100%, 354ms)
+20:28:05 [App     ] MEMORYINFO: {
+20:28:05 [App     ] 	VmPeak:	  195660 kB
+20:28:05 [App     ] 	VmSize:	  113768 kB
+20:28:05 [App     ] } ENDINFO
+[INFO] Finished odm_meshing stage
+[INFO] Running mvs_texturing stage
+[INFO] Writing MVS Textured file in: /var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_texturing_25d/odm_textured_model_geo.obj
+[INFO] running "/code/SuperBuild/install/bin/texrecon" "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/opensfm/undistorted/reconstruction.nvm" "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_meshing/odm_25dmesh.ply" "/var/www/data/c2aa1be4-d84a-428f-b8bb-a618ba20f07f/odm_texturing_25d/odm_textured_model_geo" -d gmi -o gauss_clamping -t none --no_intermediate_results   --nadir_mode  --num_threads=1 --max_texture_size=8192

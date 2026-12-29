@@ -1,0 +1,23 @@
+{
+  "nguon": {
+    "ten": "odm_orthophoto.tif",
+    "byte": 39964588,
+    "sha256": "46af75f0cb1fb97147b26ce0d72f2cd23d9f5faa1a74925456c4c469fa737221"
+  },
+  "model": {
+    "file": "best.pt",
+    "sha256": "399c1af4024975d5da4a101303b117c567535b71c2974509a3c732af81b15e26",
+    "ho_so": "chưa ghi nguồn gốc"
+  },
+  "tham_so": {
+    "canh_o": 640,
+    "buoc": 480,
+    "imgsz": 640,
+    "iou_nms": 0.5,
+    "conf": 0.25
+  },
+  "so_o": 80,
+  "so_khung": 213,
+  "sai_so_khu_hoi_px": 3.818422555923462e-08,
+  "ultralytics": "8.4.220"
+}

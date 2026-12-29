@@ -1,0 +1,64 @@
+{
+  "nguon": {
+    "ten": "odm_orthophoto.tif",
+    "byte": 39964588,
+    "sha256": "46af75f0cb1fb97147b26ce0d72f2cd23d9f5faa1a74925456c4c469fa737221"
+  },
+  "tham_so": {
+    "ghi_chu": "Giá trị khởi đầu, tính theo ô tô dài 4,5-6 m ở 5 cm/px (90-120 px). Xem lại theo độ phân giải thật khi có ảnh trực giao.",
+    "lop": [
+      "vehicle"
+    ],
+    "canh_o": 640,
+    "buoc": 480,
+    "ti_le_val": 0.3,
+    "dem_m": 10,
+    "ti_le_hop_le_toi_thieu": 0.2,
+    "imgsz": 640,
+    "conf": 0.25,
+    "iou_nms": 0.5,
+    "iou_ghep_nhan": 0.5,
+    "ti_le_trong_anh": 0.5,
+    "lop_bo_manh": [
+      "vehicle"
+    ],
+    "ti_le_manh": 0.7,
+    "vat_dai_nhat_m": 7
+  },
+  "cac_buoc": [
+    {
+      "buoc": "YOLO trả về",
+      "tong": 213,
+      "tung_lop": {
+        "building": 139,
+        "vehicle": 74
+      }
+    },
+    {
+      "buoc": "nằm trong ảnh >= 0.5",
+      "tong": 205,
+      "tung_lop": {
+        "building": 131,
+        "vehicle": 74
+      }
+    },
+    {
+      "buoc": "NMS từng lớp, IoU > 0.5",
+      "tong": 140,
+      "tung_lop": {
+        "building": 95,
+        "vehicle": 45
+      }
+    },
+    {
+      "buoc": "bỏ mảnh ở mép ô, giao / khung nhỏ > 0.7",
+      "tong": 137,
+      "tung_lop": {
+        "building": 95,
+        "vehicle": 42
+      }
+    }
+  ],
+  "cap_con_vuot_nguong": 0,
+  "luu_y": "Số khung sau lọc KHÔNG phải số vật thật, chưa kiểm chứng ngoài ảnh."
+}

@@ -1,0 +1,114 @@
+{
+  "nguon": {
+    "ten": "odm_orthophoto.tif",
+    "byte": 39964588,
+    "sha256": "46af75f0cb1fb97147b26ce0d72f2cd23d9f5faa1a74925456c4c469fa737221"
+  },
+  "thong_so_goc": {
+    "rong": 4695,
+    "cao": 3617,
+    "crs": "EPSG:32617",
+    "don_vi": "metre",
+    "transform": [
+      0.04999783410223576,
+      0.0,
+      333040.5138311201,
+      0.0,
+      -0.049997832810592224,
+      3103050.219342824
+    ],
+    "bounds": [
+      333040.5138311201,
+      3102869.377181548,
+      333275.2536622301,
+      3103050.219342824
+    ],
+    "do_phan_giai": [
+      0.04999783410223576,
+      0.049997832810592224
+    ],
+    "so_kenh": 4,
+    "kieu": "uint8",
+    "y_nghia_kenh": [
+      "red",
+      "green",
+      "blue",
+      "alpha"
+    ],
+    "nodata": null,
+    "nguon_mask": [
+      [
+        "per_dataset",
+        "alpha"
+      ],
+      [
+        "per_dataset",
+        "alpha"
+      ],
+      [
+        "per_dataset",
+        "alpha"
+      ],
+      [
+        "all_valid"
+      ]
+    ],
+    "muc_thu_nho": [
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "nen": "DEFLATE",
+    "the": {
+      "TIFFTAG_SOFTWARE": "ODX 3.8.9",
+      "TIFFTAG_DATETIME": "2018:04:29 12:17:53+00:00",
+      "AREA_OR_POINT": "Area"
+    },
+    "luoi_met": true,
+    "bounds_gps": [
+      -82.69860348481167,
+      28.0406532082087,
+      -82.6961905527345,
+      28.04231450311819
+    ],
+    "canh_bao": [],
+    "doi_chieu": {
+      "tam_anh_exif": {
+        "trong_vung_co_du_lieu": 172,
+        "tong": 172
+      },
+      "gcp": {
+        "trong_vung_co_du_lieu": 5,
+        "tong": 5
+      }
+    },
+    "pixel_hop_le": 14018560
+  },
+  "lam_viec": {
+    "file": "hien_thi_cog.tif",
+    "crs": "EPSG:32617",
+    "rong": 4695,
+    "cao": 3617,
+    "do_phan_giai_m": [
+      0.04999783410223576,
+      0.049997832810592224
+    ],
+    "m2_moi_pixel": 0.00249978335033531,
+    "pixel_hop_le": 14018560,
+    "dien_tich_hop_le_m2": 35043.362883676564
+  },
+  "cac_buoc": [
+    {
+      "viec": "chép RGB + mask thành RGBA rồi ghi COG",
+      "crs": "EPSG:32617",
+      "tuong_duong": "gdal_translate -of COG -co COMPRESS=DEFLATE -co PREDICTOR=YES -co OVERVIEW_RESAMPLING=AVERAGE odm_orthophoto.tif hien_thi_cog.tif"
+    }
+  ],
+  "ghi_chu": "Chạy bằng GDAL đi kèm rasterio; 'tuong_duong' là lệnh GDAL cho cùng thao tác, không phải lệnh đã gõ.",
+  "phien_ban": {
+    "rasterio": "1.4.4",
+    "gdal": "3.10.3"
+  }
+}

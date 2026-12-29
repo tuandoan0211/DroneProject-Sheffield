@@ -1,0 +1,2543 @@
+{
+  "so_anh": 172,
+  "giai_ma_duoc": 172,
+  "co_gps": 172,
+  "pham_vi_gps": {
+    "lon": {
+      "so_anh": 172,
+      "nho_nhat": -82.69850080555555,
+      "trung_vi": -82.69758059722223,
+      "lon_nhat": -82.69678097222223
+    },
+    "lat": {
+      "so_anh": 172,
+      "nho_nhat": 28.041191027777778,
+      "trung_vi": 28.041637208333334,
+      "lon_nhat": 28.042057638888892
+    }
+  },
+  "do_cao_va_goc": {
+    "cao_tuong_doi_m": {
+      "so_anh": 172,
+      "nho_nhat": 62.2,
+      "trung_vi": 62.5,
+      "lon_nhat": 62.8
+    },
+    "cao_tuyet_doi_m": {
+      "so_anh": 172,
+      "nho_nhat": -6.89,
+      "trung_vi": -6.4399999999999995,
+      "lon_nhat": -5.28
+    },
+    "goc_nghieng": {
+      "so_anh": 172,
+      "nho_nhat": -75.1,
+      "trung_vi": -75.1,
+      "lon_nhat": -75.0
+    }
+  },
+  "gcp": {
+    "crs": "EPSG:32617",
+    "so_diem": 5,
+    "so_quan_sat": 25,
+    "anh": [
+      "DJI_0065.JPG",
+      "DJI_0066.JPG",
+      "DJI_0067.JPG",
+      "DJI_0068.JPG",
+      "DJI_0081.JPG"
+    ],
+    "diem": [
+      {
+        "ten": "G1",
+        "x": 333158.2,
+        "y": 3102916.18,
+        "z": 3.0,
+        "lon": -82.69738761384797,
+        "lat": 28.041090320962823,
+        "so_anh": 5,
+        "trong_khu_bay": true
+      },
+      {
+        "ten": "G2",
+        "x": 333187.62,
+        "y": 3102954.46,
+        "z": 3.0,
+        "lon": -82.69709383526603,
+        "lat": 28.041439429496947,
+        "so_anh": 5,
+        "trong_khu_bay": true
+      },
+      {
+        "ten": "G3",
+        "x": 333212.74,
+        "y": 3102954.63,
+        "z": 3.0,
+        "lon": -82.69683838833582,
+        "lat": 28.04144412036216,
+        "so_anh": 5,
+        "trong_khu_bay": true
+      },
+      {
+        "ten": "G4",
+        "x": 333208.38,
+        "y": 3102906.46,
+        "z": 3.0,
+        "lon": -82.69687590702519,
+        "lat": 28.04100892161551,
+        "so_anh": 5,
+        "trong_khu_bay": true
+      },
+      {
+        "ten": "G5",
+        "x": 333189.33,
+        "y": 3102912.78,
+        "z": 3.0,
+        "lon": -82.69707054044405,
+        "lat": 28.041063554619523,
+        "so_anh": 5,
+        "trong_khu_bay": true
+      }
+    ],
+    "dien_tich_bao_loi_m2": 1709,
+    "dien_tich_bao_loi_tam_anh_m2": 15298,
+    "soat_homography": {
+      "DJI_0065.JPG": {
+        "lech_lon_nhat_px": 14.5
+      },
+      "DJI_0066.JPG": {
+        "lech_lon_nhat_px": 18.36
+      },
+      "DJI_0067.JPG": {
+        "lech_lon_nhat_px": 15.55
+      },
+      "DJI_0068.JPG": {
+        "lech_lon_nhat_px": 15.49
+      },
+      "DJI_0081.JPG": {
+        "lech_lon_nhat_px": 14.95
+      }
+    }
+  },
+  "hash": {
+    "so_file": 174,
+    "bang": "đã có, đem so",
+    "khac": []
+  },
+  "zip_khac": [],
+  "loi": [],
+  "canh_bao": [
+    "Mọi GCP có cùng Z: không kiểm soát được sai lệch độ cao theo địa hình.",
+    "GCP chỉ nằm trên 5/172 ảnh, bao 11.2% diện tích khu bay (bao lồi tâm ảnh)."
+  ],
+  "anh_chi_tiet": [
+    {
+      "ten": "DJI_0054.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041253222222224,
+      "lon": -82.69847422222223,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -5.68,
+      "goc_nghieng": -75.1,
+      "huong": 92.5
+    },
+    {
+      "ten": "DJI_0055.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04125027777778,
+      "lon": -82.69838313888889,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -5.68,
+      "goc_nghieng": -75.1,
+      "huong": 90.9
+    },
+    {
+      "ten": "DJI_0056.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041248055555556,
+      "lon": -82.69829986111111,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.1,
+      "huong": 90.2
+    },
+    {
+      "ten": "DJI_0057.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041248972222224,
+      "lon": -82.69821727777779,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.0,
+      "huong": 89.8
+    },
+    {
+      "ten": "DJI_0058.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04124913888889,
+      "lon": -82.69813361111112,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -5.68,
+      "goc_nghieng": -75.0,
+      "huong": 90.1
+    },
+    {
+      "ten": "DJI_0059.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041248972222224,
+      "lon": -82.69805058333334,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.0,
+      "huong": 89.4
+    },
+    {
+      "ten": "DJI_0060.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041249472222223,
+      "lon": -82.69796875,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 89.9
+    },
+    {
+      "ten": "DJI_0061.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041248722222225,
+      "lon": -82.69788730555555,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.1,
+      "huong": 89.5
+    },
+    {
+      "ten": "DJI_0062.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04124763888889,
+      "lon": -82.6978045,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -5.68,
+      "goc_nghieng": -75.1,
+      "huong": 89.0
+    },
+    {
+      "ten": "DJI_0063.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041248111111113,
+      "lon": -82.69772222222223,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 89.6
+    },
+    {
+      "ten": "DJI_0064.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041249333333337,
+      "lon": -82.69763827777778,
+      "cao_tuong_doi_m": 62.3,
+      "cao_tuyet_doi_m": -5.78,
+      "goc_nghieng": -75.1,
+      "huong": 89.6
+    },
+    {
+      "ten": "DJI_0065.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041247305555558,
+      "lon": -82.69755716666667,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 89.3
+    },
+    {
+      "ten": "DJI_0066.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041249055555557,
+      "lon": -82.69747525000001,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 89.5
+    },
+    {
+      "ten": "DJI_0067.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041250611111113,
+      "lon": -82.69739411111111,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 89.6
+    },
+    {
+      "ten": "DJI_0068.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04124841666667,
+      "lon": -82.6973093888889,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 89.4
+    },
+    {
+      "ten": "DJI_0069.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041250166666668,
+      "lon": -82.69722705555556,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 88.7
+    },
+    {
+      "ten": "DJI_0070.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041248194444446,
+      "lon": -82.69714452777778,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.1,
+      "huong": 87.9
+    },
+    {
+      "ten": "DJI_0071.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04124941666667,
+      "lon": -82.69706219444444,
+      "cao_tuong_doi_m": 62.7,
+      "cao_tuyet_doi_m": -5.38,
+      "goc_nghieng": -75.1,
+      "huong": 88.3
+    },
+    {
+      "ten": "DJI_0072.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041247722222224,
+      "lon": -82.69698302777778,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 89.3
+    },
+    {
+      "ten": "DJI_0073.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041249972222225,
+      "lon": -82.69691141666667,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.0,
+      "huong": 87.9
+    },
+    {
+      "ten": "DJI_0074.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041453166666667,
+      "lon": -82.69692308333333,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 89.3
+    },
+    {
+      "ten": "DJI_0075.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041445194444446,
+      "lon": -82.69701405555556,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 95.5
+    },
+    {
+      "ten": "DJI_0076.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041444472222224,
+      "lon": -82.69709655555556,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -5.68,
+      "goc_nghieng": -75.1,
+      "huong": 91.6
+    },
+    {
+      "ten": "DJI_0077.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04144516666667,
+      "lon": -82.69717536111112,
+      "cao_tuong_doi_m": 62.7,
+      "cao_tuyet_doi_m": -5.38,
+      "goc_nghieng": -75.1,
+      "huong": 90.3
+    },
+    {
+      "ten": "DJI_0078.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041442611111112,
+      "lon": -82.69726088888889,
+      "cao_tuong_doi_m": 62.7,
+      "cao_tuyet_doi_m": -5.38,
+      "goc_nghieng": -75.1,
+      "huong": 95.8
+    },
+    {
+      "ten": "DJI_0079.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041444083333335,
+      "lon": -82.69733911111112,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.0,
+      "huong": 90.5
+    },
+    {
+      "ten": "DJI_0080.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041443166666667,
+      "lon": -82.69742555555555,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -5.68,
+      "goc_nghieng": -75.0,
+      "huong": 92.8
+    },
+    {
+      "ten": "DJI_0081.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04144502777778,
+      "lon": -82.69750919444445,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.0,
+      "huong": 90.9
+    },
+    {
+      "ten": "DJI_0082.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04144638888889,
+      "lon": -82.69759058333334,
+      "cao_tuong_doi_m": 62.7,
+      "cao_tuyet_doi_m": -5.38,
+      "goc_nghieng": -75.0,
+      "huong": 90.4
+    },
+    {
+      "ten": "DJI_0083.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041445472222225,
+      "lon": -82.69767480555556,
+      "cao_tuong_doi_m": 62.7,
+      "cao_tuyet_doi_m": -5.38,
+      "goc_nghieng": -75.1,
+      "huong": 91.7
+    },
+    {
+      "ten": "DJI_0084.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041442333333336,
+      "lon": -82.69775858333334,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.0,
+      "huong": 92.3
+    },
+    {
+      "ten": "DJI_0085.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041444333333335,
+      "lon": -82.69784038888889,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 91.5
+    },
+    {
+      "ten": "DJI_0086.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041442055555557,
+      "lon": -82.69792002777778,
+      "cao_tuong_doi_m": 62.3,
+      "cao_tuyet_doi_m": -5.78,
+      "goc_nghieng": -75.0,
+      "huong": 91.6
+    },
+    {
+      "ten": "DJI_0087.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041444583333334,
+      "lon": -82.698003,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -5.68,
+      "goc_nghieng": -75.0,
+      "huong": 90.8
+    },
+    {
+      "ten": "DJI_0088.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041443333333333,
+      "lon": -82.69808291666666,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 90.8
+    },
+    {
+      "ten": "DJI_0089.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041443833333336,
+      "lon": -82.69816336111111,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.0,
+      "huong": 91.0
+    },
+    {
+      "ten": "DJI_0090.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04144325,
+      "lon": -82.69824711111112,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.0,
+      "huong": 90.4
+    },
+    {
+      "ten": "DJI_0091.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041445500000002,
+      "lon": -82.69833130555556,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.0,
+      "huong": 90.6
+    },
+    {
+      "ten": "DJI_0092.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041443111111114,
+      "lon": -82.69841486111112,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.0,
+      "huong": 91.2
+    },
+    {
+      "ten": "DJI_0093.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041444833333333,
+      "lon": -82.69848719444445,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 90.7
+    },
+    {
+      "ten": "DJI_0094.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041648861111113,
+      "lon": -82.69848536111111,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.1,
+      "huong": 88.5
+    },
+    {
+      "ten": "DJI_0095.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041639333333336,
+      "lon": -82.69839655555556,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 88.6
+    },
+    {
+      "ten": "DJI_0096.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041640222222224,
+      "lon": -82.6983103888889,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 89.3
+    },
+    {
+      "ten": "DJI_0097.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04163916666667,
+      "lon": -82.69823130555557,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 89.7
+    },
+    {
+      "ten": "DJI_0098.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04163766666667,
+      "lon": -82.69814586111112,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 87.5
+    },
+    {
+      "ten": "DJI_0099.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04163766666667,
+      "lon": -82.6980646388889,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.1,
+      "huong": 88.6
+    },
+    {
+      "ten": "DJI_0100.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04163902777778,
+      "lon": -82.69798094444445,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.1,
+      "huong": 88.8
+    },
+    {
+      "ten": "DJI_0101.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04163952777778,
+      "lon": -82.69789986111111,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.1,
+      "huong": 89.4
+    },
+    {
+      "ten": "DJI_0102.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041640750000003,
+      "lon": -82.69781780555556,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.1,
+      "huong": 89.2
+    },
+    {
+      "ten": "DJI_0103.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04163738888889,
+      "lon": -82.69773522222222,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 89.0
+    },
+    {
+      "ten": "DJI_0104.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04163863888889,
+      "lon": -82.69765336111111,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 89.4
+    },
+    {
+      "ten": "DJI_0105.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04163802777778,
+      "lon": -82.69757061111112,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.1,
+      "huong": 88.8
+    },
+    {
+      "ten": "DJI_0106.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041639444444446,
+      "lon": -82.69749055555556,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 89.7
+    },
+    {
+      "ten": "DJI_0107.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041638694444448,
+      "lon": -82.69740680555556,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 89.6
+    },
+    {
+      "ten": "DJI_0108.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04164116666667,
+      "lon": -82.69732386111112,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.1,
+      "huong": 89.3
+    },
+    {
+      "ten": "DJI_0109.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041639694444445,
+      "lon": -82.69724383333333,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.1,
+      "huong": 89.2
+    },
+    {
+      "ten": "DJI_0110.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041637027777778,
+      "lon": -82.697159,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.1,
+      "huong": 88.3
+    },
+    {
+      "ten": "DJI_0111.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041638583333334,
+      "lon": -82.69707752777778,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 89.2
+    },
+    {
+      "ten": "DJI_0112.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04163986111111,
+      "lon": -82.69699122222222,
+      "cao_tuong_doi_m": 62.7,
+      "cao_tuyet_doi_m": -5.38,
+      "goc_nghieng": -75.1,
+      "huong": 85.3
+    },
+    {
+      "ten": "DJI_0113.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.0416415,
+      "lon": -82.69691480555556,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.1,
+      "huong": 89.0
+    },
+    {
+      "ten": "DJI_0114.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041843972222225,
+      "lon": -82.69692802777779,
+      "cao_tuong_doi_m": 62.7,
+      "cao_tuyet_doi_m": -5.38,
+      "goc_nghieng": -75.0,
+      "huong": 89.5
+    },
+    {
+      "ten": "DJI_0115.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041834722222223,
+      "lon": -82.6970165,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.0,
+      "huong": 90.5
+    },
+    {
+      "ten": "DJI_0116.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04183411111111,
+      "lon": -82.69709852777778,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 90.1
+    },
+    {
+      "ten": "DJI_0117.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04183613888889,
+      "lon": -82.69718280555556,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.1,
+      "huong": 91.2
+    },
+    {
+      "ten": "DJI_0118.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041831694444447,
+      "lon": -82.69726822222222,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 91.5
+    },
+    {
+      "ten": "DJI_0119.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04183588888889,
+      "lon": -82.69735063888889,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -5.58,
+      "goc_nghieng": -75.1,
+      "huong": 91.4
+    },
+    {
+      "ten": "DJI_0120.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041831833333337,
+      "lon": -82.69742986111112,
+      "cao_tuong_doi_m": 62.3,
+      "cao_tuyet_doi_m": -5.78,
+      "goc_nghieng": -75.1,
+      "huong": 90.5
+    },
+    {
+      "ten": "DJI_0121.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04183263888889,
+      "lon": -82.69750875,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.0,
+      "huong": 90.3
+    },
+    {
+      "ten": "DJI_0122.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041833194444447,
+      "lon": -82.69759994444445,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.0,
+      "huong": 93.3
+    },
+    {
+      "ten": "DJI_0123.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041834833333336,
+      "lon": -82.69767241666668,
+      "cao_tuong_doi_m": 62.8,
+      "cao_tuyet_doi_m": -5.28,
+      "goc_nghieng": -75.1,
+      "huong": 90.2
+    },
+    {
+      "ten": "DJI_0124.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041834611111113,
+      "lon": -82.69775522222223,
+      "cao_tuong_doi_m": 62.7,
+      "cao_tuyet_doi_m": -5.38,
+      "goc_nghieng": -75.1,
+      "huong": 89.9
+    },
+    {
+      "ten": "DJI_0125.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041834444444447,
+      "lon": -82.69784555555556,
+      "cao_tuong_doi_m": 62.7,
+      "cao_tuyet_doi_m": -5.38,
+      "goc_nghieng": -75.0,
+      "huong": 89.8
+    },
+    {
+      "ten": "DJI_0126.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041833111111114,
+      "lon": -82.69792741666667,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.1,
+      "huong": 91.6
+    },
+    {
+      "ten": "DJI_0127.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04183655555556,
+      "lon": -82.69800972222222,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.0,
+      "huong": 90.6
+    },
+    {
+      "ten": "DJI_0128.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041831444444448,
+      "lon": -82.69808991666667,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.1,
+      "huong": 93.1
+    },
+    {
+      "ten": "DJI_0129.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041836083333337,
+      "lon": -82.69817627777778,
+      "cao_tuong_doi_m": 62.8,
+      "cao_tuyet_doi_m": -5.28,
+      "goc_nghieng": -75.1,
+      "huong": 92.5
+    },
+    {
+      "ten": "DJI_0130.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.0418355,
+      "lon": -82.69825861111111,
+      "cao_tuong_doi_m": 62.7,
+      "cao_tuyet_doi_m": -5.38,
+      "goc_nghieng": -75.1,
+      "huong": 91.8
+    },
+    {
+      "ten": "DJI_0131.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041833972222225,
+      "lon": -82.6983351388889,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.0,
+      "huong": 91.0
+    },
+    {
+      "ten": "DJI_0132.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041832000000003,
+      "lon": -82.69841833333334,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.0,
+      "huong": 92.3
+    },
+    {
+      "ten": "DJI_0133.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041833222222223,
+      "lon": -82.69850080555555,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.1,
+      "huong": 90.9
+    },
+    {
+      "ten": "DJI_0134.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041834361111114,
+      "lon": -82.69849625,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -5.48,
+      "goc_nghieng": -75.1,
+      "huong": 90.5
+    },
+    {
+      "ten": "DJI_0135.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04121075,
+      "lon": -82.6981096388889,
+      "cao_tuong_doi_m": 62.3,
+      "cao_tuyet_doi_m": -6.79,
+      "goc_nghieng": -75.0,
+      "huong": 178.2
+    },
+    {
+      "ten": "DJI_0136.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041284944444445,
+      "lon": -82.69810311111111,
+      "cao_tuong_doi_m": 62.3,
+      "cao_tuyet_doi_m": -6.79,
+      "goc_nghieng": -75.0,
+      "huong": 175.4
+    },
+    {
+      "ten": "DJI_0137.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04135966666667,
+      "lon": -82.69810641666668,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -6.69,
+      "goc_nghieng": -75.1,
+      "huong": 177.1
+    },
+    {
+      "ten": "DJI_0138.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041434583333334,
+      "lon": -82.69810475,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.1,
+      "huong": 173.5
+    },
+    {
+      "ten": "DJI_0139.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041508,
+      "lon": -82.69810822222223,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -6.49,
+      "goc_nghieng": -75.0,
+      "huong": 178.4
+    },
+    {
+      "ten": "DJI_0140.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041579916666667,
+      "lon": -82.69810191666667,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -6.49,
+      "goc_nghieng": -75.0,
+      "huong": 178.6
+    },
+    {
+      "ten": "DJI_0141.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04165163888889,
+      "lon": -82.69810780555557,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -6.49,
+      "goc_nghieng": -75.0,
+      "huong": 175.6
+    },
+    {
+      "ten": "DJI_0142.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041723861111112,
+      "lon": -82.69810536111112,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.0,
+      "huong": 176.0
+    },
+    {
+      "ten": "DJI_0143.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041796583333333,
+      "lon": -82.69810511111112,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -6.49,
+      "goc_nghieng": -75.1,
+      "huong": 175.7
+    },
+    {
+      "ten": "DJI_0144.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041868194444447,
+      "lon": -82.69810847222223,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -6.49,
+      "goc_nghieng": -75.1,
+      "huong": 177.6
+    },
+    {
+      "ten": "DJI_0145.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04194013888889,
+      "lon": -82.69810366666667,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -6.49,
+      "goc_nghieng": -75.0,
+      "huong": 173.8
+    },
+    {
+      "ten": "DJI_0146.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.042014222222225,
+      "lon": -82.69811033333333,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.1,
+      "huong": 175.3
+    },
+    {
+      "ten": "DJI_0147.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.042043250000003,
+      "lon": -82.69810677777778,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.0,
+      "huong": 178.2
+    },
+    {
+      "ten": "DJI_0148.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.042040083333337,
+      "lon": -82.697874,
+      "cao_tuong_doi_m": 62.7,
+      "cao_tuyet_doi_m": -6.39,
+      "goc_nghieng": -75.0,
+      "huong": 178.2
+    },
+    {
+      "ten": "DJI_0149.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041955083333335,
+      "lon": -82.69788625000001,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -6.69,
+      "goc_nghieng": -75.1,
+      "huong": 178.7
+    },
+    {
+      "ten": "DJI_0150.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041880611111115,
+      "lon": -82.69788711111111,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.0,
+      "huong": 179.1
+    },
+    {
+      "ten": "DJI_0151.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041807805555557,
+      "lon": -82.69788563888889,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.0,
+      "huong": 179.1
+    },
+    {
+      "ten": "DJI_0152.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041734972222223,
+      "lon": -82.69788075000001,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.1,
+      "huong": 179.9
+    },
+    {
+      "ten": "DJI_0153.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041663916666668,
+      "lon": -82.69788816666667,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.1,
+      "huong": 178.8
+    },
+    {
+      "ten": "DJI_0154.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04158675,
+      "lon": -82.69788452777779,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -6.49,
+      "goc_nghieng": -75.1,
+      "huong": -179.6
+    },
+    {
+      "ten": "DJI_0155.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041515194444447,
+      "lon": -82.69788311111111,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.0,
+      "huong": 179.6
+    },
+    {
+      "ten": "DJI_0156.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041441416666668,
+      "lon": -82.69788586111112,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.0,
+      "huong": 179.5
+    },
+    {
+      "ten": "DJI_0157.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04137052777778,
+      "lon": -82.69788622222222,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -6.69,
+      "goc_nghieng": -75.0,
+      "huong": 179.0
+    },
+    {
+      "ten": "DJI_0158.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041295,
+      "lon": -82.69788366666667,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.1,
+      "huong": 178.6
+    },
+    {
+      "ten": "DJI_0159.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041225694444446,
+      "lon": -82.69788533333333,
+      "cao_tuong_doi_m": 62.3,
+      "cao_tuyet_doi_m": -6.79,
+      "goc_nghieng": -75.1,
+      "huong": -179.4
+    },
+    {
+      "ten": "DJI_0160.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041191027777778,
+      "lon": -82.6978838888889,
+      "cao_tuong_doi_m": 62.3,
+      "cao_tuyet_doi_m": -6.79,
+      "goc_nghieng": -75.1,
+      "huong": -178.0
+    },
+    {
+      "ten": "DJI_0161.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.0412065,
+      "lon": -82.69765569444445,
+      "cao_tuong_doi_m": 62.2,
+      "cao_tuyet_doi_m": -6.89,
+      "goc_nghieng": -75.0,
+      "huong": 175.1
+    },
+    {
+      "ten": "DJI_0162.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04128341666667,
+      "lon": -82.69766283333334,
+      "cao_tuong_doi_m": 62.2,
+      "cao_tuyet_doi_m": -6.89,
+      "goc_nghieng": -75.0,
+      "huong": 178.7
+    },
+    {
+      "ten": "DJI_0163.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04135836111111,
+      "lon": -82.69766458333334,
+      "cao_tuong_doi_m": 62.3,
+      "cao_tuyet_doi_m": -6.79,
+      "goc_nghieng": -75.1,
+      "huong": 178.4
+    },
+    {
+      "ten": "DJI_0164.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04143238888889,
+      "lon": -82.69766461111111,
+      "cao_tuong_doi_m": 62.3,
+      "cao_tuyet_doi_m": -6.79,
+      "goc_nghieng": -75.1,
+      "huong": 178.3
+    },
+    {
+      "ten": "DJI_0165.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041505694444446,
+      "lon": -82.69766347222223,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.1,
+      "huong": 177.2
+    },
+    {
+      "ten": "DJI_0166.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041579611111114,
+      "lon": -82.69767041666667,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -6.69,
+      "goc_nghieng": -75.0,
+      "huong": 177.8
+    },
+    {
+      "ten": "DJI_0167.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04165202777778,
+      "lon": -82.69766391666667,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.0,
+      "huong": 173.5
+    },
+    {
+      "ten": "DJI_0168.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041717944444446,
+      "lon": -82.69766791666667,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.0,
+      "huong": 178.1
+    },
+    {
+      "ten": "DJI_0169.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041793277777778,
+      "lon": -82.69767252777778,
+      "cao_tuong_doi_m": 62.7,
+      "cao_tuyet_doi_m": -6.39,
+      "goc_nghieng": -75.0,
+      "huong": 177.1
+    },
+    {
+      "ten": "DJI_0170.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04187761111111,
+      "lon": -82.69766777777778,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -6.69,
+      "goc_nghieng": -75.1,
+      "huong": 176.5
+    },
+    {
+      "ten": "DJI_0171.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041945472222224,
+      "lon": -82.69766936111111,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -6.49,
+      "goc_nghieng": -75.0,
+      "huong": 177.5
+    },
+    {
+      "ten": "DJI_0172.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04201816666667,
+      "lon": -82.69766380555556,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.0,
+      "huong": 175.6
+    },
+    {
+      "ten": "DJI_0173.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.042047972222225,
+      "lon": -82.69766527777779,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -6.49,
+      "goc_nghieng": -75.0,
+      "huong": 178.6
+    },
+    {
+      "ten": "DJI_0174.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.0420465,
+      "lon": -82.69743647222222,
+      "cao_tuong_doi_m": 62.8,
+      "cao_tuyet_doi_m": -6.29,
+      "goc_nghieng": -75.0,
+      "huong": 178.2
+    },
+    {
+      "ten": "DJI_0175.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041962166666668,
+      "lon": -82.6974505,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.1,
+      "huong": 177.9
+    },
+    {
+      "ten": "DJI_0176.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041885305555557,
+      "lon": -82.69745030555556,
+      "cao_tuong_doi_m": 62.7,
+      "cao_tuyet_doi_m": -6.39,
+      "goc_nghieng": -75.0,
+      "huong": 179.2
+    },
+    {
+      "ten": "DJI_0177.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041809305555557,
+      "lon": -82.69744791666668,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -6.49,
+      "goc_nghieng": -75.0,
+      "huong": 179.5
+    },
+    {
+      "ten": "DJI_0178.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041737111111114,
+      "lon": -82.69744472222223,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.1,
+      "huong": 179.3
+    },
+    {
+      "ten": "DJI_0179.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04166441666667,
+      "lon": -82.69744969444444,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -6.49,
+      "goc_nghieng": -75.1,
+      "huong": 178.9
+    },
+    {
+      "ten": "DJI_0180.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041590833333334,
+      "lon": -82.69744330555557,
+      "cao_tuong_doi_m": 62.7,
+      "cao_tuyet_doi_m": -6.39,
+      "goc_nghieng": -75.1,
+      "huong": -177.9
+    },
+    {
+      "ten": "DJI_0181.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041520472222224,
+      "lon": -82.69744436111111,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -6.69,
+      "goc_nghieng": -75.0,
+      "huong": 179.7
+    },
+    {
+      "ten": "DJI_0182.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041447722222223,
+      "lon": -82.69744133333333,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.1,
+      "huong": 179.6
+    },
+    {
+      "ten": "DJI_0183.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041371805555556,
+      "lon": -82.6974405,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -6.49,
+      "goc_nghieng": -75.1,
+      "huong": 179.3
+    },
+    {
+      "ten": "DJI_0184.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041299305555558,
+      "lon": -82.69744141666666,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.1,
+      "huong": -179.7
+    },
+    {
+      "ten": "DJI_0185.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04122741666667,
+      "lon": -82.69744344444445,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -6.69,
+      "goc_nghieng": -75.0,
+      "huong": 179.8
+    },
+    {
+      "ten": "DJI_0186.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041191361111114,
+      "lon": -82.69744675,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -6.69,
+      "goc_nghieng": -75.1,
+      "huong": 179.6
+    },
+    {
+      "ten": "DJI_0187.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04119977777778,
+      "lon": -82.69721700000001,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.1,
+      "huong": 177.0
+    },
+    {
+      "ten": "DJI_0188.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04128488888889,
+      "lon": -82.6972261388889,
+      "cao_tuong_doi_m": 62.2,
+      "cao_tuyet_doi_m": -6.89,
+      "goc_nghieng": -75.1,
+      "huong": 178.4
+    },
+    {
+      "ten": "DJI_0189.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041358944444447,
+      "lon": -82.69722452777778,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -6.69,
+      "goc_nghieng": -75.1,
+      "huong": 176.7
+    },
+    {
+      "ten": "DJI_0190.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041430722222223,
+      "lon": -82.69722825000001,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -6.69,
+      "goc_nghieng": -75.0,
+      "huong": 178.3
+    },
+    {
+      "ten": "DJI_0191.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041504222222223,
+      "lon": -82.69722486111111,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.1,
+      "huong": 177.3
+    },
+    {
+      "ten": "DJI_0192.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041577694444445,
+      "lon": -82.69722847222222,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.0,
+      "huong": 178.3
+    },
+    {
+      "ten": "DJI_0193.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041650972222225,
+      "lon": -82.69722711111112,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.1,
+      "huong": 177.4
+    },
+    {
+      "ten": "DJI_0194.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041722500000002,
+      "lon": -82.69722786111112,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.0,
+      "huong": 178.6
+    },
+    {
+      "ten": "DJI_0195.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041795583333336,
+      "lon": -82.69722711111112,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.0,
+      "huong": 177.8
+    },
+    {
+      "ten": "DJI_0196.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041869472222224,
+      "lon": -82.69722627777779,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.0,
+      "huong": 176.7
+    },
+    {
+      "ten": "DJI_0197.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04194313888889,
+      "lon": -82.69722730555556,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.1,
+      "huong": 177.4
+    },
+    {
+      "ten": "DJI_0198.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04201788888889,
+      "lon": -82.69722980555557,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.0,
+      "huong": 178.6
+    },
+    {
+      "ten": "DJI_0199.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.042052333333334,
+      "lon": -82.69722597222223,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -6.49,
+      "goc_nghieng": -75.0,
+      "huong": 179.0
+    },
+    {
+      "ten": "DJI_0200.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.042049916666667,
+      "lon": -82.69699819444445,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -6.49,
+      "goc_nghieng": -75.1,
+      "huong": 177.7
+    },
+    {
+      "ten": "DJI_0201.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041964,
+      "lon": -82.69700597222223,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -6.69,
+      "goc_nghieng": -75.0,
+      "huong": 178.1
+    },
+    {
+      "ten": "DJI_0202.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041889333333334,
+      "lon": -82.69700680555556,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -6.69,
+      "goc_nghieng": -75.1,
+      "huong": 178.4
+    },
+    {
+      "ten": "DJI_0203.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04181241666667,
+      "lon": -82.697006,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -6.69,
+      "goc_nghieng": -75.1,
+      "huong": 177.9
+    },
+    {
+      "ten": "DJI_0204.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04174230555556,
+      "lon": -82.69700641666667,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -6.49,
+      "goc_nghieng": -75.0,
+      "huong": 179.5
+    },
+    {
+      "ten": "DJI_0205.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.0416695,
+      "lon": -82.69700336111111,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.0,
+      "huong": -179.9
+    },
+    {
+      "ten": "DJI_0206.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04159913888889,
+      "lon": -82.69700805555556,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -6.69,
+      "goc_nghieng": -75.0,
+      "huong": 179.3
+    },
+    {
+      "ten": "DJI_0207.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041524000000003,
+      "lon": -82.69700336111111,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -6.69,
+      "goc_nghieng": -75.0,
+      "huong": 179.8
+    },
+    {
+      "ten": "DJI_0208.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041452333333336,
+      "lon": -82.69700694444445,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.1,
+      "huong": 179.6
+    },
+    {
+      "ten": "DJI_0209.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041380194444447,
+      "lon": -82.69700313888889,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.0,
+      "huong": 179.5
+    },
+    {
+      "ten": "DJI_0210.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041305694444446,
+      "lon": -82.69700416666667,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -6.69,
+      "goc_nghieng": -75.0,
+      "huong": 179.3
+    },
+    {
+      "ten": "DJI_0211.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041234694444444,
+      "lon": -82.69700416666667,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.1,
+      "huong": 179.1
+    },
+    {
+      "ten": "DJI_0212.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041194694444446,
+      "lon": -82.69700719444445,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -6.69,
+      "goc_nghieng": -75.1,
+      "huong": 179.1
+    },
+    {
+      "ten": "DJI_0213.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041202333333334,
+      "lon": -82.69678213888889,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.0,
+      "huong": 176.4
+    },
+    {
+      "ten": "DJI_0214.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041280833333335,
+      "lon": -82.6967858888889,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -6.69,
+      "goc_nghieng": -75.0,
+      "huong": 179.1
+    },
+    {
+      "ten": "DJI_0215.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04135727777778,
+      "lon": -82.69678763888889,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -6.69,
+      "goc_nghieng": -75.1,
+      "huong": 179.0
+    },
+    {
+      "ten": "DJI_0216.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041427666666667,
+      "lon": -82.69678233333333,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -6.69,
+      "goc_nghieng": -75.0,
+      "huong": 177.4
+    },
+    {
+      "ten": "DJI_0217.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041503666666667,
+      "lon": -82.69678097222223,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -6.69,
+      "goc_nghieng": -75.1,
+      "huong": 176.2
+    },
+    {
+      "ten": "DJI_0218.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041577361111113,
+      "lon": -82.6967863888889,
+      "cao_tuong_doi_m": 62.4,
+      "cao_tuyet_doi_m": -6.69,
+      "goc_nghieng": -75.1,
+      "huong": 178.1
+    },
+    {
+      "ten": "DJI_0219.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04164825,
+      "lon": -82.69678350000001,
+      "cao_tuong_doi_m": 62.3,
+      "cao_tuyet_doi_m": -6.79,
+      "goc_nghieng": -75.0,
+      "huong": 178.7
+    },
+    {
+      "ten": "DJI_0220.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041727805555556,
+      "lon": -82.69678733333333,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.1,
+      "huong": 178.7
+    },
+    {
+      "ten": "DJI_0221.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.04180063888889,
+      "lon": -82.69678666666667,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.0,
+      "huong": 176.2
+    },
+    {
+      "ten": "DJI_0222.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041869944444446,
+      "lon": -82.69678972222222,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -6.49,
+      "goc_nghieng": -75.1,
+      "huong": 178.4
+    },
+    {
+      "ten": "DJI_0223.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.041943194444446,
+      "lon": -82.69679297222223,
+      "cao_tuong_doi_m": 62.5,
+      "cao_tuyet_doi_m": -6.59,
+      "goc_nghieng": -75.0,
+      "huong": 178.2
+    },
+    {
+      "ten": "DJI_0224.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.042016305555556,
+      "lon": -82.69678625,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -6.49,
+      "goc_nghieng": -75.0,
+      "huong": 176.0
+    },
+    {
+      "ten": "DJI_0225.JPG",
+      "loi": [],
+      "co": [
+        4000,
+        3000
+      ],
+      "lat": 28.042057638888892,
+      "lon": -82.696788,
+      "cao_tuong_doi_m": 62.6,
+      "cao_tuyet_doi_m": -6.49,
+      "goc_nghieng": -75.0,
+      "huong": 177.9
+    }
+  ]
+}

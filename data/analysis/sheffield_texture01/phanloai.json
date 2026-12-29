@@ -1,0 +1,90 @@
+{
+  "nguon": {
+    "ten": "odm_orthophoto.tif",
+    "byte": 39964588,
+    "sha256": "46af75f0cb1fb97147b26ce0d72f2cd23d9f5faa1a74925456c4c469fa737221"
+  },
+  "crs": "EPSG:32617",
+  "m2_moi_pixel": 0.00249978335033531,
+  "nguong_vari_dung": 0.02,
+  "nguong_otsu": 0.419,
+  "da_chon_nguong_tay": true,
+  "tham_so": {
+    "nguong_vari_tay": null,
+    "hue_thuc_vat_toi_da": 55,
+    "sat_thuc_vat_toi_thieu": 65,
+    "hsv_dat_thap": [
+      5,
+      40,
+      70
+    ],
+    "hsv_dat_cao": [
+      25,
+      255,
+      255
+    ],
+    "ban_kinh_lam_sach_m": 0.15,
+    "exg": 35,
+    "ket_cau": true,
+    "ban_kinh_px": 3
+  },
+  "tong": {
+    "so_pixel": 14018560,
+    "m2": 35043.3629,
+    "ha": 3.504336,
+    "phan_tram": 100.0
+  },
+  "loai": [
+    {
+      "ma": 1,
+      "ten": "Thực vật",
+      "so_pixel": 7353057,
+      "m2": 18381.0495,
+      "ha": 1.838105,
+      "phan_tram": 52.4523
+    },
+    {
+      "ma": 2,
+      "ten": "Đất",
+      "so_pixel": 1664412,
+      "m2": 4160.6694,
+      "ha": 0.416067,
+      "phan_tram": 11.8729
+    },
+    {
+      "ma": 3,
+      "ten": "Khác",
+      "so_pixel": 5001091,
+      "m2": 12501.644,
+      "ha": 1.250164,
+      "phan_tram": 35.6748
+    }
+  ],
+  "neu_dung_otsu": [
+    {
+      "ma": 1,
+      "ten": "Thực vật",
+      "so_pixel": 0,
+      "m2": 0.0,
+      "ha": 0.0,
+      "phan_tram": 0.0
+    },
+    {
+      "ma": 2,
+      "ten": "Đất",
+      "so_pixel": 3112454,
+      "m2": 7780.4607,
+      "ha": 0.778046,
+      "phan_tram": 22.2024
+    },
+    {
+      "ma": 3,
+      "ten": "Khác",
+      "so_pixel": 10906106,
+      "m2": 27262.9022,
+      "ha": 2.72629,
+      "phan_tram": 77.7976
+    }
+  ],
+  "do_chinh_xac": "chưa kiểm mẫu, xem scripts/kiem_mau.py"
+}

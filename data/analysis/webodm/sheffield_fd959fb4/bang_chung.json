@@ -1,0 +1,80 @@
+{
+  "file": {
+    "stats.json": "stats.json",
+    "ground_control_points.geojson": "ground_control_points.geojson",
+    "report.pdf": "report.pdf",
+    "log.json": "log.json",
+    "task_output.txt": "task_output.txt",
+    "odm_orthophoto.tif": "odm_orthophoto.tif"
+  },
+  "canh_bao": [
+    "Không có điểm kiểm tra độc lập (CHK-): chưa biết độ chính xác tuyệt đối."
+  ],
+  "has_gcp": true,
+  "anh_ghep_duoc": 172,
+  "anh_ban_dau": 172,
+  "gsd_trung_binh_cm": 2.592408114115014,
+  "sai_so_khop_trung_binh_m": 0.4307247586405287,
+  "diem": [
+    {
+      "id": "GCP-1",
+      "role": "gcp",
+      "error": {
+        "x": -0.07968420563310019,
+        "y": -0.10110129891707231,
+        "z": -0.2295614239856687
+      },
+      "n_inliers": 5,
+      "n_total": 5
+    },
+    {
+      "id": "GCP-2",
+      "role": "gcp",
+      "error": {
+        "x": -0.41009933437103374,
+        "y": -0.16749921884582264,
+        "z": 0.10714344457914216
+      },
+      "n_inliers": 5,
+      "n_total": 5
+    },
+    {
+      "id": "GCP-3",
+      "role": "gcp",
+      "error": {
+        "x": 0.015618556266822736,
+        "y": -0.12851611942389596,
+        "z": 0.40970218066349773
+      },
+      "n_inliers": 5,
+      "n_total": 5
+    },
+    {
+      "id": "GCP-4",
+      "role": "gcp",
+      "error": {
+        "x": -0.37079079964900785,
+        "y": -0.0702707584365001,
+        "z": -0.15301292679546474
+      },
+      "n_inliers": 5,
+      "n_total": 5
+    },
+    {
+      "id": "GCP-5",
+      "role": "gcp",
+      "error": {
+        "x": 0.5843698750292988,
+        "y": 0.1255989745562438,
+        "z": 0.00827806021226829
+      },
+      "n_inliers": 5,
+      "n_total": 5
+    }
+  ],
+  "so_diem_trong_geojson": 5,
+  "log_so_lan_danh_dau": 25,
+  "gcp_da_dung": true,
+  "so_diem_khong_che": 5,
+  "so_diem_kiem_tra_doc_lap": 0
+}

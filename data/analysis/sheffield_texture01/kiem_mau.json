@@ -1,0 +1,63 @@
+{
+  "nguon": {
+    "ten": "odm_orthophoto.tif",
+    "byte": 39964588,
+    "sha256": "46af75f0cb1fb97147b26ce0d72f2cd23d9f5faa1a74925456c4c469fa737221"
+  },
+  "da_dien": 100,
+  "tong_diem": 100,
+  "ma_tran": [
+    [
+      48,
+      4,
+      8
+    ],
+    [
+      1,
+      6,
+      4
+    ],
+    [
+      0,
+      1,
+      28
+    ]
+  ],
+  "do_chinh_xac": 0.82,
+  "khoang_95": [
+    0.7333,
+    0.883
+  ],
+  "tung_lop": [
+    {
+      "ma": 1,
+      "ten": "Thực vật",
+      "mau_nguoi_gan": 60,
+      "may_doan": 49,
+      "dung": 48,
+      "tim_dung": 0.8,
+      "doan_dung": 0.9796,
+      "it_mau": false
+    },
+    {
+      "ma": 2,
+      "ten": "Đất",
+      "mau_nguoi_gan": 11,
+      "may_doan": 11,
+      "dung": 6,
+      "tim_dung": 0.5455,
+      "doan_dung": 0.5455,
+      "it_mau": false
+    },
+    {
+      "ma": 3,
+      "ten": "Khác",
+      "mau_nguoi_gan": 29,
+      "may_doan": 40,
+      "dung": 28,
+      "tim_dung": 0.9655,
+      "doan_dung": 0.7,
+      "it_mau": false
+    }
+  ]
+}

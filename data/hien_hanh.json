@@ -1,0 +1,44 @@
+{
+  "anh": {
+    "file": "processed/sheffield_fd959fb4/hien_thi_cog.tif",
+    "nguon_sha256": "46af75f0cb1fb97147b26ce0d72f2cd23d9f5faa1a74925456c4c469fa737221",
+    "luc": "2026-12-29T03:41:22",
+    "thong_tin": "processed/sheffield_fd959fb4/thong_tin.json",
+    "bounds_gps": [
+      -82.69860348481167,
+      28.0406532082087,
+      -82.6961905527345,
+      28.04231450311819
+    ]
+  },
+  "lam_viec": {
+    "file": "processed/sheffield_fd959fb4/hien_thi_cog.tif",
+    "nguon_sha256": "46af75f0cb1fb97147b26ce0d72f2cd23d9f5faa1a74925456c4c469fa737221",
+    "luc": "2026-12-29T03:41:22",
+    "thong_tin": "processed/sheffield_fd959fb4/thong_tin.json"
+  },
+  "vari": {
+    "file": "analysis/sheffield_fd959fb4_vari/VARI_cog.tif",
+    "nguon_sha256": "46af75f0cb1fb97147b26ce0d72f2cd23d9f5faa1a74925456c4c469fa737221",
+    "luc": "2026-12-29T03:41:26",
+    "p2": -0.148,
+    "p98": 0.323
+  },
+  "phan_loai": {
+    "file": "analysis/sheffield_texture01/PHANLOAI_cog.tif",
+    "nguon_sha256": "46af75f0cb1fb97147b26ce0d72f2cd23d9f5faa1a74925456c4c469fa737221",
+    "luc": "2026-12-29T09:26:18",
+    "thong_ke": "analysis/sheffield_texture01/phanloai.json"
+  },
+  "yolo": {
+    "file": "yolo/sheffield_fd959fb4_waterbury/khung.geojson",
+    "nguon_sha256": "46af75f0cb1fb97147b26ce0d72f2cd23d9f5faa1a74925456c4c469fa737221",
+    "luc": "2026-12-29T03:41:58",
+    "model": {
+      "file": "best.pt",
+      "sha256": "399c1af4024975d5da4a101303b117c567535b71c2974509a3c732af81b15e26",
+      "ho_so": "chưa ghi nguồn gốc"
+    },
+    "conf_toi_thieu": 0.25
+  }
+}

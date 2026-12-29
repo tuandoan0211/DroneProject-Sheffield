@@ -1,0 +1,11 @@
+{
+  "nguon": {
+    "ten": "odm_orthophoto.tif",
+    "byte": 39964588,
+    "sha256": "46af75f0cb1fb97147b26ce0d72f2cd23d9f5faa1a74925456c4c469fa737221"
+  },
+  "crs": "EPSG:32617",
+  "so_diem": 100,
+  "seed": 42,
+  "nua_khung_m": 5
+}
