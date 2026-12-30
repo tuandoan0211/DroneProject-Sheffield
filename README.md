@@ -7,7 +7,7 @@
 3. Mở http://localhost:5510 hoặc cổng hiện trong cửa sổ lệnh. TiTiler dùng cổng ưu tiên 8090. Nền OpenStreetMap cần Internet.
 4. Chọn Ảnh gốc để xem GCP, YOLO để xem khung và tọa độ, VARI để xem sắc xanh, Lớp phủ để so sánh diện tích. Nhấn Ctrl+C ở cửa sổ lệnh để dừng.
 
-## Bốn thư mục
+## Các thư mục
 
 | Thư mục | Nội dung |
 |---|---|
@@ -15,6 +15,7 @@
 | models | best.pt từ dự án Waterbury và thông tin nguồn. Bản đồ đọc kết quả có sẵn. |
 | scripts | Kiểm tra đầu vào, xử lý ảnh, chạy YOLO, chuyển tọa độ và lọc khung. |
 | webgis | HTML, CSS, JavaScript, Leaflet và công cụ vẽ. |
+| bao_cao | Báo cáo dạng notebook, đã lưu sẵn hình và kết quả. |
 
 ## Cài đặt trên máy khác
 
