@@ -14,7 +14,7 @@
   },
   "phan_loai": {
     "ghi_chu": "Bản trình diễn dùng --nguong 0.02 --exg 35 --ket-cau.",
-    "nguong_vari_tay": null,
+    "nguong_vari_tay": 0.02,
     "hue_thuc_vat_toi_da": 55,
     "sat_thuc_vat_toi_thieu": 65,
     "hsv_dat_thap": [
@@ -35,10 +35,11 @@
     "nua_khung_m": 5
   },
   "yolo": {
-    "ghi_chu": "Giá trị khởi đầu, tính theo ô tô dài 4,5-6 m ở 5 cm/px (90-120 px). Xem lại theo độ phân giải thật khi có ảnh trực giao.",
+    "ghi_chu": "Ảnh được thu về m_moi_px trước khi nhận diện. Đã so bằng mắt 5, 7.5, 10, 15 và 20 cm/px trên Sheffield, chưa có nhãn để đo.",
     "lop": [
       "vehicle"
     ],
+    "m_moi_px": 0.15,
     "canh_o": 640,
     "buoc": 480,
     "ti_le_val": 0.3,
@@ -50,9 +51,16 @@
     "iou_ghep_nhan": 0.5,
     "ti_le_trong_anh": 0.5,
     "lop_bo_manh": [
-      "vehicle"
+      "vehicle",
+      "building"
     ],
     "ti_le_manh": 0.7,
+    "m2_toi_thieu": {
+      "vehicle": 3
+    },
+    "xanh_lam_toi_da": {
+      "building": 0.15
+    },
     "vat_dai_nhat_m": 7
   },
   "web": {

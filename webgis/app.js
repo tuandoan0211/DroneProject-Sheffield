@@ -376,7 +376,7 @@ async function capNhat() {
   $("huongDan").hidden = Boolean(boundsAnh);
   $("huongDan").innerHTML = a?.loi ? `<h2>Ảnh trực giao đang lỗi</h2>${an(a.loi)}` : api.tiff
     ? `<h2>Đã có ${an(api.tiff)}, chưa xử lý</h2><ol><li>Chạy <code>python scripts/tao_cog.py</code></li><li>Trang này tự cập nhật khi xong</li></ol>`
-    : `<h2>Chưa có ảnh trực giao</h2><ol><li>Ghép 172 ảnh và file GCP bằng WebODM, xem <code>docs/WEBODM.md</code></li><li>Lưu GeoTIFF vào <code>data/orthophoto/odm_orthophoto.tif</code></li><li>Chạy <code>python scripts/tao_cog.py</code></li></ol>`;
+    : `<h2>Chưa có ảnh trực giao</h2><ol><li>Ghép 172 ảnh và file GCP bằng WebODM, xem <code>README.md</code></li><li>Lưu GeoTIFF vào <code>data/orthophoto/odm_orthophoto.tif</code></li><li>Chạy <code>python scripts/tao_cog.py</code></li></ol>`;
   $("ghiAnh").textContent = boundsAnh ? "" : "Chưa có ảnh drone để hiện.";
   if (lanDau && !boundsAnh && lopKhuBay) $("lopKhuBay").checked = true; // chưa có ảnh thì hiện vị trí chụp
   if (lanDau || String(boundsAnh?.toBBoxString()) !== truoc) veToanKhu();

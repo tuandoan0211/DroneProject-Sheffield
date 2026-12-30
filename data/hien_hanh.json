@@ -31,13 +31,15 @@
     "thong_ke": "analysis/sheffield_texture01/phanloai.json"
   },
   "yolo": {
-    "file": "yolo/sheffield_fd959fb4_waterbury/khung.geojson",
+    "file": "yolo/sheffield_15cm02/khung.geojson",
     "nguon_sha256": "46af75f0cb1fb97147b26ce0d72f2cd23d9f5faa1a74925456c4c469fa737221",
-    "luc": "2026-12-29T03:41:58",
+    "luc": "2026-12-30T21:18:11",
     "model": {
       "file": "best.pt",
       "sha256": "399c1af4024975d5da4a101303b117c567535b71c2974509a3c732af81b15e26",
-      "ho_so": "chưa ghi nguồn gốc"
+      "ho_so": {
+        "ghi_chu": "Checkpoint Waterbury dùng thử trên Sheffield. Chưa đánh giá độc lập trên Sheffield."
+      }
     },
     "conf_toi_thieu": 0.25
   }

@@ -1,4 +1,4 @@
-"""C5: bỏ khung ngoài ảnh, bỏ khung trùng (NMS) và bỏ mảnh vật bị cắt ở mép ô.
+"""C5: bỏ khung ngoài ảnh, khung trùng (NMS), mảnh vật bị cắt ở mép ô, khung quá nhỏ và "nhà" màu xanh lam.
 
 Chạy: python scripts/loc_box.py --lan <tên lần chạy của nhan_dien.py>
 Ra:   data/yolo/<lần>/khung.geojson, loc_box.json (số khung trước/sau từng bước)
@@ -8,6 +8,7 @@ Mọi phép đo trên lưới mét. IoU = giao / hợp. Tỉ lệ mảnh = giao 
 import argparse
 from collections import Counter
 
+import cv2
 import numpy as np
 import shapely
 from pyproj import Transformer
@@ -16,14 +17,12 @@ from rasterio.windows import Window, from_bounds
 from shapely.geometry import shape
 
 import chung
-from chung import cau_hinh, dat_hien_hanh, doc_json, ghi_json, mat_na, mo_anh_lam_viec
+from chung import cau_hinh, dat_hien_hanh, doc_json, ghi_json, kenh_rgb, mat_na, mo_anh_lam_viec
+
 
 def iou(a, b):
     giao = a.intersection(b).area
     return giao / (a.area + b.area - giao) if giao else 0.0
-
-
-
 
 
 def ti_le_trong_anh(anh, hinh):
@@ -63,6 +62,21 @@ def bo_manh(box, lop_ap_dung, nguong):
     return giu
 
 
+def bo_nho(box, m2_toi_thieu):
+    """Bỏ khung nhỏ hơn diện tích tối thiểu của lớp. Lớp không khai báo thì giữ hết."""
+    return [b for b in box if b["hinh"].area >= m2_toi_thieu.get(b["lop"], 0)]
+
+
+def ti_le_xanh_lam(anh, hinh):
+    """Phần khung có màu xanh lam đủ đậm (sân sơn, bể bơi). Hue của OpenCV chạy 0-179."""
+    w = from_bounds(*hinh.bounds, transform=anh.transform).round_offsets().round_lengths()
+    w = w.intersection(Window(0, 0, anh.width, anh.height))
+    rgb = anh.read(kenh_rgb(anh), window=w).transpose(1, 2, 0)
+    trong = geometry_mask([hinh], rgb.shape[:2], anh.window_transform(w), invert=True)
+    h, s, v = cv2.cvtColor(rgb, cv2.COLOR_RGB2HSV)[trong].T
+    return float(((h >= 80) & (h <= 125) & (s >= 60) & (v > 60)).mean()) if h.size else 0.0
+
+
 def cap_vuot(box, nguong):
     return sum(a["lop"] == b["lop"] and iou(a["hinh"], b["hinh"]) > nguong
                for i, a in enumerate(box) for b in box[i + 1:])
@@ -85,12 +99,18 @@ def main():
         box = [{"f": f, "hinh": shapely.transform(shape(f["geometry"]), ve_met, interleaved=False),
                 **{k: f["properties"][k] for k in ("lop", "tin_cay", "sat_mep")}} for f in tho["features"]]
         trong = [b for b in box if ti_le_trong_anh(anh, b["hinh"]) >= ch["ti_le_trong_anh"]]
-    sau_nms = nms(trong, ch["iou_nms"])
-    cuoi = bo_manh(sau_nms, ch["lop_bo_manh"], ch["ti_le_manh"])
+        sau_nms = nms(trong, ch["iou_nms"])
+        sau_manh = bo_manh(sau_nms, ch["lop_bo_manh"], ch["ti_le_manh"])
+        sau_nho = bo_nho(sau_manh, ch["m2_toi_thieu"])
+        # Chỉ xét lớp có khai báo: ô tô xanh lam là bình thường, mái nhà xanh lam thì hiếm
+        lam = ch["xanh_lam_toi_da"]
+        cuoi = [b for b in sau_nho if b["lop"] not in lam or ti_le_xanh_lam(anh, b["hinh"]) <= lam[b["lop"]]]
     buoc = [{"buoc": t, "tong": len(b), "tung_lop": dict(Counter(x["lop"] for x in b))} for t, b in [
         ("YOLO trả về", box), (f"nằm trong ảnh >= {ch['ti_le_trong_anh']}", trong),
         (f"NMS từng lớp, IoU > {ch['iou_nms']}", sau_nms),
-        (f"bỏ mảnh ở mép ô, giao / khung nhỏ > {ch['ti_le_manh']}", cuoi)]]
+        (f"bỏ mảnh ở mép ô, giao / khung nhỏ > {ch['ti_le_manh']}", sau_manh),
+        ("bỏ khung nhỏ hơn " + ", ".join(f"{k} {v} m2" for k, v in ch["m2_toi_thieu"].items()), sau_nho),
+        ("bỏ khung xanh lam hơn " + ", ".join(f"{k} {v}" for k, v in lam.items()), cuoi)]]
     con = cap_vuot(cuoi, ch["iou_nms"])
     for b in buoc:
         print(f"{b['buoc']:<48}{b['tong']:>5}  {b['tung_lop']}")

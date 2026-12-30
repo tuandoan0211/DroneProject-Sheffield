@@ -1,0 +1,88 @@
+{
+  "nguon": {
+    "ten": "odm_orthophoto.tif",
+    "byte": 39964588,
+    "sha256": "46af75f0cb1fb97147b26ce0d72f2cd23d9f5faa1a74925456c4c469fa737221"
+  },
+  "tham_so": {
+    "ghi_chu": "Ảnh được thu về m_moi_px trước khi nhận diện. Đã so bằng mắt 5, 7.5, 10, 15 và 20 cm/px trên Sheffield, chưa có nhãn để đo.",
+    "lop": [
+      "vehicle"
+    ],
+    "m_moi_px": 0.15,
+    "canh_o": 640,
+    "buoc": 480,
+    "ti_le_val": 0.3,
+    "dem_m": 10,
+    "ti_le_hop_le_toi_thieu": 0.2,
+    "imgsz": 640,
+    "conf": 0.25,
+    "iou_nms": 0.5,
+    "iou_ghep_nhan": 0.5,
+    "ti_le_trong_anh": 0.5,
+    "lop_bo_manh": [
+      "vehicle",
+      "building"
+    ],
+    "ti_le_manh": 0.7,
+    "m2_toi_thieu": {
+      "vehicle": 3
+    },
+    "xanh_lam_toi_da": {
+      "building": 0.15
+    },
+    "vat_dai_nhat_m": 7
+  },
+  "cac_buoc": [
+    {
+      "buoc": "YOLO trả về",
+      "tong": 126,
+      "tung_lop": {
+        "building": 50,
+        "vehicle": 76
+      }
+    },
+    {
+      "buoc": "nằm trong ảnh >= 0.5",
+      "tong": 126,
+      "tung_lop": {
+        "building": 50,
+        "vehicle": 76
+      }
+    },
+    {
+      "buoc": "NMS từng lớp, IoU > 0.5",
+      "tong": 65,
+      "tung_lop": {
+        "building": 32,
+        "vehicle": 33
+      }
+    },
+    {
+      "buoc": "bỏ mảnh ở mép ô, giao / khung nhỏ > 0.7",
+      "tong": 61,
+      "tung_lop": {
+        "building": 29,
+        "vehicle": 32
+      }
+    },
+    {
+      "buoc": "bỏ khung nhỏ hơn vehicle 3 m2",
+      "tong": 61,
+      "tung_lop": {
+        "building": 29,
+        "vehicle": 32
+      }
+    },
+    {
+      "buoc": "bỏ khung xanh lam hơn building 0.15",
+      "tong": 57,
+      "tung_lop": {
+        "building": 25,
+        "vehicle": 32
+      }
+    }
+  ],
+  "cap_con_vuot_nguong": 0,
+  "luu_y": "Số khung sau lọc KHÔNG phải số vật thật, chưa kiểm chứng ngoài ảnh."
+}

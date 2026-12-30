@@ -47,4 +47,4 @@ python scripts/nhan_dien.py --weights models/best.pt --lan thu01
 python scripts/loc_box.py --lan thu01
 ```
 
-137 khung là dự đoán. Kết quả phân loại 82/100 dùng lại mẫu chỉnh quy tắc. Cỏ khô dễ bị nhầm thành đất. Chưa kiểm định độc lập độ chính xác trên Sheffield.
+57 khung (25 nhà, 32 xe) là dự đoán, chạy ở 15 cm/px. Lớp nhà còn nhầm sân thể thao và bể bơi. Các ngưỡng lọc được chọn trên chính ảnh này. Kết quả phân loại 82/100 dùng lại mẫu chỉnh quy tắc. Cỏ khô dễ bị nhầm thành đất. Chưa kiểm định độc lập độ chính xác trên Sheffield.

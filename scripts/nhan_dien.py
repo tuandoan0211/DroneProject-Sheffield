@@ -8,9 +8,21 @@ import argparse
 from pathlib import Path
 
 import numpy as np
+from affine import Affine
+from rasterio.enums import Resampling
+from rasterio.vrt import WarpedVRT
 
 from chung import cau_hinh, doc_json, ghi_json, lan_chay, mo_anh_lam_viec, sha256
 from o_anh import DoiToaDo, cat_o, o_sang_anh
+
+
+def thu_nho(anh, m_moi_px):
+    """Ảnh ảo ở độ phân giải thô hơn. Ở 5 cm/px một ô 640 px chỉ rộng 32 m, nhà bị cắt khúc
+    và model dễ nhầm. Lưới ảo có affine riêng nên đổi pixel sang GPS vẫn đúng."""
+    k = max(1.0, m_moi_px / anh.res[0])
+    rong, cao = int(np.ceil(anh.width / k)), int(np.ceil(anh.height / k))
+    return WarpedVRT(anh, crs=anh.crs, transform=anh.transform @ Affine.scale(k), width=rong, height=cao,
+                     resampling=Resampling.average)
 
 
 def sat_mep(goc, tt, anh_rong, anh_cao, le=3):
@@ -54,7 +66,7 @@ def main():
     conf = ch["conf"] if a.conf is None else a.conf
     ho_so = Path(a.weights).with_suffix(".json")
     model, muc, so_o, sai_lon = YOLO(a.weights), [], 0, 0.0
-    with anh:
+    with anh, thu_nho(anh, ch["m_moi_px"]) as anh:
         doi = DoiToaDo(anh)
         for tt, hinh, hop_le in cat_o(anh, (0, 0, anh.width, anh.height), ch["canh_o"], ch["buoc"]):
             if not hop_le:
@@ -74,7 +86,7 @@ def main():
     ghi_json(ra / "nhan_dien.json", {
         "nguon": nguon, "model": {"file": Path(a.weights).name, "sha256": sha256(a.weights),
                                   "ho_so": doc_json(ho_so) if ho_so.exists() else "chưa ghi nguồn gốc"},
-        "tham_so": {k: ch[k] for k in ("canh_o", "buoc", "imgsz", "iou_nms")} | {"conf": conf},
+        "tham_so": {k: ch[k] for k in ("m_moi_px", "canh_o", "buoc", "imgsz", "iou_nms")} | {"conf": conf},
         "so_o": so_o, "so_khung": len(muc), "sai_so_khu_hoi_px": sai_lon, "ultralytics": ultralytics.__version__})
     print(f"{so_o} ô, {len(muc)} khung chưa lọc, sai số khứ hồi lớn nhất {sai_lon:.6f} px\n"
           f"Bước tiếp: python scripts/loc_box.py --lan {ra.name}")
